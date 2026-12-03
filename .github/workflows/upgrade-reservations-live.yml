@@ -36,7 +36,9 @@ jobs:
           npx --yes wrangler@4 d1 time-travel info purpose-reservations-production-db --config wrangler.production.toml
           npx --yes wrangler@4 d1 execute purpose-reservations-production-db --remote --config wrangler.production.toml --command "SELECT COUNT(*) AS reservations FROM reservations; SELECT COUNT(*) AS tables FROM dining_tables;"
       - name: Apply additive migration to existing production database
-        run: npx --yes wrangler@4 d1 execute purpose-reservations-production-db --remote --config wrangler.production.toml --file migrations/0007_reservation_blocks.sql
+        run: |
+          npx --yes wrangler@4 d1 execute purpose-reservations-production-db --remote --config wrangler.production.toml --file migrations/0007_reservation_blocks.sql
+          npx --yes wrangler@4 d1 execute purpose-reservations-production-db --remote --config wrangler.production.toml --file migrations/0008_thali_capacity_20.sql
       - name: Deploy to existing production Worker
         run: npx --yes wrangler@4 deploy --config wrangler.production.toml
       - name: Verify live endpoints without bookings or emails
