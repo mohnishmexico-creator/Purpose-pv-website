@@ -1,0 +1,6 @@
+name = "purpose-photo-manager"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+[[r2_buckets]]
+binding = "PHOTOS"
+bucket_name = "purpose-pv-photos"
