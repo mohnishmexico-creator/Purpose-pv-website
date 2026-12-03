@@ -479,7 +479,7 @@ export default {
     if(thaliCount>0&&!isThursday) return json({error:"Thali reservations are available on Thursdays only."},400);
     const tables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1 ORDER BY id").all();
     const all=await assignedBookings(env.DB,date,date);
-    const times=["17:00","17:30","18:00","18:30","19:00","19:30","20:00"];
+    const times=["17:00","17:30","18:00","18:30","19:00","19:30","20:00","20:15","20:30","20:45","21:00"];
     const now=pvDateTime();
     const available_times=[];
     const thali_remaining={};
