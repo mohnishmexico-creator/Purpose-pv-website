@@ -350,7 +350,7 @@ export default {
     if(weekday===4&&thaliCount>0){
       const used=await env.DB.prepare("SELECT COALESCE(SUM(thali_count),0) AS used FROM reservations WHERE reservation_date=? AND substr(start_time,1,2)=? AND status IN ('requested','confirmed','seated')").bind(date,time.slice(0,2)).first();
       if(exceedsThaliLimit(used?.used||0,thaliCount))
-        return json({error:"Only 12 Thali guests are available in this hour. Please reduce the Thali count or choose another hour."},409);
+        return json({error:"Only 20 Thali guests are available in this hour. Please reduce the Thali count or choose another hour."},409);
     }
     const id=crypto.randomUUID(),code=crypto.randomUUID().slice(0,8).toUpperCase();
     try{
@@ -365,7 +365,7 @@ export default {
       const detail=String(e?.message||e||"");
       if(detail.includes("RESERVATION_BLOCKED"))return json({error:"Reservations are blocked during this period."},409);
       if(detail.includes("TABLE_TIME_CONFLICT"))return json({error:"That table was just booked. Please choose another time."},409);
-      if(detail.includes("THALI_HOURLY_LIMIT"))return json({error:"Only 12 Thali guests are available in this hour."},409);
+      if(detail.includes("THALI_HOURLY_LIMIT"))return json({error:"Only 20 Thali guests are available in this hour."},409);
       console.error("Phone reservation save failed:",e);
       return json({error:"Phone reservation could not be saved."},500);
     }
@@ -436,7 +436,7 @@ export default {
       }
       return json({
         error:detail.includes("THALI_HOURLY_LIMIT")
-          ?"This would exceed the 12 Thali guests per hour limit."
+          ?"This would exceed the 20 Thali guests per hour limit."
           :"Walk-in could not be saved.",
         debug_error:detail,
         attempted_table_ids:tableIds,
@@ -500,7 +500,7 @@ export default {
       available_times.push(t);
     }
     return json({date,party_size:party,thali_count:thaliCount,available_times,
-      thali_hourly_limit:isThursday?12:null,thali_remaining,kitchen_last_order:"21:30",
+      thali_hourly_limit:isThursday?20:null,thali_remaining,kitchen_last_order:"21:30",
       note:"All reservations have 120-minute seating. Last available arrival is 8:00 pm; last kitchen order is at 9:30 pm."});
   }
   if(url.pathname==="/api/reservations" && req.method==="POST"){
@@ -529,7 +529,7 @@ export default {
     if(!tableIds) return json({error:"No table combination is available at that time. Please choose another time."},409);
     if(weekday===4&&thaliCount>0){
       const used=await env.DB.prepare("SELECT COALESCE(SUM(thali_count),0) AS used FROM reservations WHERE reservation_date=? AND substr(start_time,1,2)=? AND status IN ('requested','confirmed','seated')").bind(reservation_date,start_time.slice(0,2)).first();
-      if(exceedsThaliLimit(used?.used||0,thaliCount)) return json({error:"Only 12 Thali guests are available in this hour. Please reduce the Thali count or choose another hour."},409);
+      if(exceedsThaliLimit(used?.used||0,thaliCount)) return json({error:"Only 20 Thali guests are available in this hour. Please reduce the Thali count or choose another hour."},409);
     }
     const id=crypto.randomUUID(),code=crypto.randomUUID().slice(0,8).toUpperCase();
     try{
@@ -543,7 +543,7 @@ export default {
     }catch(e){
       if(String(e).includes("RESERVATION_BLOCKED"))return json({error:"Reservations are blocked during this period."},409);
       if(String(e).includes("TABLE_TIME_CONFLICT")) return json({error:"That table was just booked. Please choose another time."},409);
-      if(String(e).includes("THALI_HOURLY_LIMIT")) return json({error:"Only 12 Thali guests are available in this hour. Please choose another hour or reduce the Thali count."},409);
+      if(String(e).includes("THALI_HOURLY_LIMIT")) return json({error:"Only 20 Thali guests are available in this hour. Please choose another hour or reduce the Thali count."},409);
       return json({error:"Booking could not be saved. Please try again."},500);
     }
     const recipient=email.trim();
@@ -631,7 +631,7 @@ export default {
     }catch(e){
       if(String(e).includes("RESERVATION_BLOCKED"))return json({error:"Reservations are blocked during this period."},409);
       if(String(e).includes("TABLE_TIME_CONFLICT")) return json({error:"That table is already assigned to an overlapping reservation."},409);
-      if(String(e).includes("THALI_HOURLY_LIMIT")) return json({error:"This change would exceed the 12 Thali guests per hour limit."},409);
+      if(String(e).includes("THALI_HOURLY_LIMIT")) return json({error:"This change would exceed the 20 Thali guests per hour limit."},409);
       throw e;
     }
     const r=await env.DB.prepare("SELECT id,confirmation_code,guest_name,party_size,reservation_date,start_time,duration_minutes,end_date,end_time,status FROM reservations WHERE id=?").bind(id).first();
