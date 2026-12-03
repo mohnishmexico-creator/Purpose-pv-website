@@ -1,4 +1,4 @@
-export const THALI_HOURLY_LIMIT = 12;
+export const THALI_HOURLY_LIMIT = 20;
 export function thaliRemaining(used){
   return Math.max(0,THALI_HOURLY_LIMIT-Math.max(0,Number(used)||0));
 }
