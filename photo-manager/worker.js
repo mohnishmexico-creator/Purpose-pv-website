@@ -26,6 +26,8 @@ export default {async fetch(req,env){
  for(const v of pending){const o=await env.PHOTOS.get(v.key);await env.PHOTOS.put(o.key,o.body,{httpMetadata:{contentType:"video/mp4"},customMetadata:{...o.customMetadata,published:"yes"}});}
  return json({published:drafts.length,videos:pending.length});
  }
+ if(p==="/chef-portrait"&&req.method==="GET"){const o=await env.PHOTOS.get("chef/portrait");if(!o)return json({error:"Not found"},404);return new Response(o.body,{headers:{...headers,"Content-Type":"image/webp"}});}
+ if(p==="/admin/chef-upload"&&req.method==="POST"){if(req.headers.get("Origin")!==u.origin)return json({error:"Origin rejected"},403);if(Number(req.headers.get("Content-Length"))>3000000)return json({error:"Too large"},413);const b=await req.arrayBuffer(),v=new Uint8Array(b);if(b.byteLength>3000000||b.byteLength<16||String.fromCharCode(...v.slice(0,4))!=="RIFF"||String.fromCharCode(...v.slice(8,12))!=="WEBP")return json({error:"WebP required"},400);await env.PHOTOS.put("chef/portrait",b,{httpMetadata:{contentType:"image/webp"}});return json({ok:true});}
  if(p==="/health")return json({ok:true,configured:!!env.PHOTO_ADMIN_TOKEN});
  if(p==="/photos"&&req.method==="GET"){
  const list=await env.PHOTOS.list({prefix:"photo/",include:["customMetadata"],limit:1000});
