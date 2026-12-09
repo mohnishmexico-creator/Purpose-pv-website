@@ -53,3 +53,5 @@ jobs:
             sleep 5
           done
           exit 1
+
+# Publish submitted catering videos
