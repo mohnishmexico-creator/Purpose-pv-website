@@ -16,7 +16,8 @@ export default {async fetch(req,env){
  if(!env.PHOTO_MIGRATION_TOKEN||req.headers.get("Authorization")!=="Bearer "+env.PHOTO_MIGRATION_TOKEN)return json({error:"Unauthorized"},401);
  const l=await env.PHOTOS.list({prefix:"photo/",include:["customMetadata"],limit:1000});
  const drafts=l.objects.filter(o=>o.customMetadata?.published==="no").sort((a,b)=>Number(a.customMetadata.order)-Number(b.customMetadata.order));
- if(l.truncated||drafts.length!==3)return json({error:"Expected exactly three drafts",count:drafts.length},409);
+ if(l.truncated||drafts.length<3)return json({error:"Expected at least three drafts",count:drafts.length},409);
+ drafts.splice(0,drafts.length-3);
  for(let i=0;i<drafts.length;i++){const o=await env.PHOTOS.get(drafts[i].key);await env.PHOTOS.put(o.key,o.body,{httpMetadata:{contentType:"image/webp"},customMetadata:{...o.customMetadata,published:"yes",section:i===0?"before-gallery":"gallery",alt:"Purpose PV dining room"}});}
  return json({published:3});
  }
