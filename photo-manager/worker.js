@@ -12,6 +12,14 @@ async function authorized(req,env){
 export default {async fetch(req,env){
  const u=new URL(req.url),p=u.pathname;
  if(p==="/")return new Response(dashboard,{headers:{...headers,"Content-Type":"text/html;charset=utf-8","Content-Security-Policy":"default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' blob:; connect-src 'self'; frame-ancestors 'none'","Referrer-Policy":"no-referrer"}});
+ if(p==="/internal/publish-three"&&req.method==="POST"){
+ if(!env.PHOTO_MIGRATION_TOKEN||req.headers.get("Authorization")!=="Bearer "+env.PHOTO_MIGRATION_TOKEN)return json({error:"Unauthorized"},401);
+ const l=await env.PHOTOS.list({prefix:"photo/",include:["customMetadata"],limit:1000});
+ const drafts=l.objects.filter(o=>o.customMetadata?.published==="no").sort((a,b)=>Number(a.customMetadata.order)-Number(b.customMetadata.order));
+ if(l.truncated||drafts.length!==3)return json({error:"Expected exactly three drafts",count:drafts.length},409);
+ for(let i=0;i<drafts.length;i++){const o=await env.PHOTOS.get(drafts[i].key);await env.PHOTOS.put(o.key,o.body,{httpMetadata:{contentType:"image/webp"},customMetadata:{...o.customMetadata,published:"yes",section:i===0?"before-gallery":"gallery",alt:"Purpose PV dining room"}});}
+ return json({published:3});
+ }
  if(p==="/health")return json({ok:true,configured:!!env.PHOTO_ADMIN_TOKEN});
  if(p==="/photos"&&req.method==="GET"){
  const list=await env.PHOTOS.list({prefix:"photo/",include:["customMetadata"],limit:1000});
