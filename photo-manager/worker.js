@@ -21,7 +21,10 @@ export default {async fetch(req,env){
  const recent=drafts.filter(o=>Number(o.customMetadata.order)>lastPublished);
  drafts.splice(0,drafts.length,...recent);
  for(let i=0;i<drafts.length;i++){const o=await env.PHOTOS.get(drafts[i].key);await env.PHOTOS.put(o.key,o.body,{httpMetadata:{contentType:"image/webp"},customMetadata:{...o.customMetadata,published:"yes",section:"gallery",alt:"Purpose PV"}});}
- return json({published:drafts.length});
+ const videos=await env.PHOTOS.list({prefix:"video/",include:["customMetadata"],limit:1000});
+ const pending=videos.objects.filter(o=>o.customMetadata?.published==="no").sort((a,b)=>Number(b.customMetadata.order)-Number(a.customMetadata.order)).slice(0,2);
+ for(const v of pending){const o=await env.PHOTOS.get(v.key);await env.PHOTOS.put(o.key,o.body,{httpMetadata:{contentType:"video/mp4"},customMetadata:{...o.customMetadata,published:"yes"}});}
+ return json({published:drafts.length,videos:pending.length});
  }
  if(p==="/health")return json({ok:true,configured:!!env.PHOTO_ADMIN_TOKEN});
  if(p==="/photos"&&req.method==="GET"){
@@ -32,6 +35,23 @@ export default {async fetch(req,env){
  const o=await env.PHOTOS.get("photo/"+p.slice(7));
  if(!o||o.customMetadata?.published!=="yes")return json({error:"Not found"},404);
  return new Response(o.body,{headers:{...headers,"Content-Type":"image/webp"}});
+ }
+ if(p==="/catering-videos"&&req.method==="GET"){
+ const l=await env.PHOTOS.list({prefix:"video/",include:["customMetadata"],limit:1000});
+ return Response.json(l.objects.filter(o=>o.customMetadata?.published==="yes").sort((a,b)=>Number(b.customMetadata.order)-Number(a.customMetadata.order)).slice(0,2).reverse().map(o=>({id:o.key.slice(6)})),{headers:{...headers,"Access-Control-Allow-Origin":"*"}});
+ }
+ if(/^\/video\/[a-f0-9-]+$/.test(p)&&["GET","HEAD"].includes(req.method)){
+ const key="video/"+p.slice(7),meta=await env.PHOTOS.head(key);if(!meta||meta.customMetadata?.published!=="yes")return json({error:"Not found"},404);
+ const h={...headers,"Content-Type":"video/mp4","Accept-Ranges":"bytes","Content-Length":String(meta.size)};
+ if(req.method==="HEAD")return new Response(null,{headers:h});
+ const range=req.headers.get("Range");if(range){const m=range.match(/^bytes=(\d+)-(\d*)$/);if(!m)return new Response(null,{status:416,headers:{"Content-Range":"bytes */"+meta.size}});const start=Number(m[1]),end=Math.min(meta.size-1,m[2]?Number(m[2]):meta.size-1);if(start>end)return new Response(null,{status:416,headers:{"Content-Range":"bytes */"+meta.size}});const o=await env.PHOTOS.get(key,{range:{offset:start,length:end-start+1}});return new Response(o.body,{status:206,headers:{...h,"Content-Length":String(end-start+1),"Content-Range":"bytes "+start+"-"+end+"/"+meta.size}});}
+ const o=await env.PHOTOS.get(key);return new Response(o.body,{headers:h});
+ }
+ if(p==="/admin/video-upload"&&req.method==="POST"){
+ if(req.headers.get("Origin")!==u.origin)return json({error:"Origin rejected"},403);
+ const n=Number(req.headers.get("Content-Length"));if(n>50000000)return json({error:"Maximum 50 MB"},413);
+ const b=await req.arrayBuffer(),v=new Uint8Array(b);if(b.byteLength>50000000||b.byteLength<16||String.fromCharCode(...v.slice(4,8))!=="ftyp")return json({error:"MP4 required, maximum 50 MB"},400);
+ const id=crypto.randomUUID();await env.PHOTOS.put("video/"+id,b,{httpMetadata:{contentType:"video/mp4"},customMetadata:{published:"no",order:String(Date.now())}});return json({id});
  }
  if(!p.startsWith("/admin/"))return json({error:"Not found"},404);
  if(!(p==="/admin/upload"&&req.method==="POST")&&!await authorized(req,env))return json({error:"Unauthorized"},401);
