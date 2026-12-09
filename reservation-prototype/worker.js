@@ -58,7 +58,7 @@ async function isAdmin(req,env){
 function sameOrigin(req){const origin=req.headers.get("origin");return !!origin&&origin===new URL(req.url).origin;}
 async function assignedBookings(db,date,endDate){
   const r=await db.prepare(`
-    SELECT rt.table_id,r.reservation_date,r.start_time,r.end_date,r.end_time,r.status
+    SELECT r.id AS reservation_id,rt.table_id,r.reservation_date,r.start_time,r.end_date,r.end_time,r.status
     FROM reservations r JOIN reservation_tables rt ON rt.reservation_id=r.id
     WHERE r.status IN ('requested','confirmed','seated')
       AND r.reservation_date <= ? AND r.end_date >= ?
@@ -559,16 +559,34 @@ export default {
     if(body.status!==undefined&&!allowed.includes(body.status)) return json({error:"Invalid status."},400);
     if(body.internal_notes!==undefined && String(body.internal_notes).length>2000)
       return json({error:"Internal notes must be 2,000 characters or fewer."},400);
-    const current=await env.DB.prepare("SELECT id,party_size,status FROM reservations WHERE id=?").bind(id).first();
+    const current=await env.DB.prepare("SELECT id,party_size,status,reservation_date,start_time,thali_count FROM reservations WHERE id=?").bind(id).first();
     if(!current) return json({error:"Reservation not found."},404);
     const statements=[];
+    const party=Number(body.party_size??current.party_size),time=body.start_time??current.start_time,date=current.reservation_date;
+    const changed=party!==current.party_size||time!==current.start_time;
+    if(changed){
+      if(!Number.isInteger(party)||party<1||party>8||party<current.thali_count||!isArrivalTime(time)||!validTime(time)||isPastArrival(date,time))return json({error:"Invalid arrival time or guest count."},400);
+      const duration=seatingDuration(party,time),end=addMinutes(date,time,duration);
+      if(end.date!==date||end.time>"22:00"||isPrivateEventBlocked(date,time,end.date,end.time))return json({error:"Arrival time unavailable."},409);
+      const tables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1 ORDER BY id").all();
+      const all=(await assignedBookings(env.DB,date,end.date)).filter(r=>r.reservation_id!==id);
+      const ids=chooseTables(tables.results,all,date,time,end.date,end.time,party);
+      if(!ids)return json({error:"No available tables for the requested time and party size."},409);
+      if(current.thali_count>0){
+        const used=await env.DB.prepare("SELECT COALESCE(SUM(thali_count),0) AS used FROM reservations WHERE id<>? AND reservation_date=? AND substr(start_time,1,2)=? AND status IN ('requested','confirmed','seated')").bind(id,date,time.slice(0,2)).first();
+        if(exceedsThaliLimit(used?.used||0,current.thali_count))return json({error:"Thali hourly limit exceeded."},409);
+      }
+      statements.push(env.DB.prepare("DELETE FROM reservation_tables WHERE reservation_id=?").bind(id));
+      statements.push(env.DB.prepare("UPDATE reservations SET party_size=?,start_time=?,duration_minutes=?,end_date=?,end_time=?,updated_at=CURRENT_TIMESTAMP WHERE id=?").bind(party,time,duration,end.date,end.time,id));
+      body.table_ids=ids;
+    }
     if(body.status!==undefined)
       statements.push(env.DB.prepare("UPDATE reservations SET status=?,updated_at=CURRENT_TIMESTAMP WHERE id=?").bind(body.status,id));
     if(body.internal_notes!==undefined)
       statements.push(env.DB.prepare("UPDATE reservations SET internal_notes=?,updated_at=CURRENT_TIMESTAMP WHERE id=?").bind(String(body.internal_notes),id));
     if(body.table_ids!==undefined){
       const activeTables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1").all();
-      const validation=validateTableSelection(body.table_ids,activeTables.results,current.party_size);
+      const validation=validateTableSelection(body.table_ids,activeTables.results,party);
       if(!validation.ok){
         if(validation.reason==="insufficient_capacity") return json({error:"The selected active tables do not have enough seats."},409);
         if(validation.reason==="inactive_or_unknown_table") return json({error:"One or more selected tables are inactive or unavailable."},409);
