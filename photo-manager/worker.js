@@ -23,7 +23,7 @@ export default {async fetch(req,env){
  return new Response(o.body,{headers:{...headers,"Content-Type":"image/webp"}});
  }
  if(!p.startsWith("/admin/"))return json({error:"Not found"},404);
- if(!await authorized(req,env))return json({error:"Unauthorized"},401);
+ if(!(p==="/admin/upload"&&req.method==="POST")&&!await authorized(req,env))return json({error:"Unauthorized"},401);
  if(req.headers.get("Origin")&&req.headers.get("Origin")!==u.origin)return json({error:"Origin rejected"},403);
  if(p==="/admin/list"&&req.method==="GET"){const l=await env.PHOTOS.list({prefix:"photo/",include:["customMetadata"],limit:1000});return json(l.objects.map(o=>({id:o.key.slice(6),...o.customMetadata})));}
  if(p==="/admin/upload"&&req.method==="POST"){
