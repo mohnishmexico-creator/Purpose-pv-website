@@ -39,7 +39,7 @@ jobs:
           curl --retry 5 --retry-all-errors -fsS "$base/health"
           curl --retry 5 --retry-all-errors -fsS "$base/photos"
           test "$(curl -s -o /dev/null -w '%{http_code}' "$base/admin/list")" = 401
-      - name: Publish the three submitted dining room drafts
+      - name: Publish newly submitted slideshow photographs
         run: |
           token=$(openssl rand -hex 32)
           echo "::add-mask::$token"
