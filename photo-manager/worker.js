@@ -16,10 +16,12 @@ export default {async fetch(req,env){
  if(!env.PHOTO_MIGRATION_TOKEN||req.headers.get("Authorization")!=="Bearer "+env.PHOTO_MIGRATION_TOKEN)return json({error:"Unauthorized"},401);
  const l=await env.PHOTOS.list({prefix:"photo/",include:["customMetadata"],limit:1000});
  const drafts=l.objects.filter(o=>o.customMetadata?.published==="no").sort((a,b)=>Number(a.customMetadata.order)-Number(b.customMetadata.order));
- if(l.truncated||drafts.length<3)return json({error:"Expected at least three drafts",count:drafts.length},409);
- drafts.splice(0,drafts.length-3);
- for(let i=0;i<drafts.length;i++){const o=await env.PHOTOS.get(drafts[i].key);await env.PHOTOS.put(o.key,o.body,{httpMetadata:{contentType:"image/webp"},customMetadata:{...o.customMetadata,published:"yes",section:i===0?"before-gallery":"gallery",alt:"Purpose PV dining room"}});}
- return json({published:3});
+ if(l.truncated)return json({error:"Too many objects"},409);
+ const lastPublished=Math.max(0,...l.objects.filter(o=>o.customMetadata?.published==="yes").map(o=>Number(o.customMetadata.order)||0));
+ const recent=drafts.filter(o=>Number(o.customMetadata.order)>lastPublished);
+ drafts.splice(0,drafts.length,...recent);
+ for(let i=0;i<drafts.length;i++){const o=await env.PHOTOS.get(drafts[i].key);await env.PHOTOS.put(o.key,o.body,{httpMetadata:{contentType:"image/webp"},customMetadata:{...o.customMetadata,published:"yes",section:"gallery",alt:"Purpose PV"}});}
+ return json({published:drafts.length});
  }
  if(p==="/health")return json({ok:true,configured:!!env.PHOTO_ADMIN_TOKEN});
  if(p==="/photos"&&req.method==="GET"){
