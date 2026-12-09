@@ -23,12 +23,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Ensure photo storage exists
-        run: |
-          npx --yes wrangler@4 r2 bucket list > /tmp/buckets
-          if ! grep -q 'purpose-pv-photos' /tmp/buckets; then
-            npx --yes wrangler@4 r2 bucket create purpose-pv-photos
-          fi
       - name: Deploy isolated worker
         run: npx --yes wrangler@4 deploy
       - name: Configure admin secret if provided
