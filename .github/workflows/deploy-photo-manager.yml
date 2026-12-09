@@ -39,3 +39,10 @@ jobs:
           curl --retry 5 --retry-all-errors -fsS "$base/health"
           curl --retry 5 --retry-all-errors -fsS "$base/photos"
           test "$(curl -s -o /dev/null -w '%{http_code}' "$base/admin/list")" = 401
+      - name: Publish the three submitted dining room drafts
+        run: |
+          token=$(openssl rand -hex 32)
+          echo "::add-mask::$token"
+          printf '%s' "$token" | npx --yes wrangler@4 secret put PHOTO_MIGRATION_TOKEN
+          trap 'npx --yes wrangler@4 secret delete PHOTO_MIGRATION_TOKEN --force || true' EXIT
+          curl -fsS -X POST -H "Authorization: Bearer $token" https://purpose-photo-manager.mohnishmexico.workers.dev/internal/publish-three
