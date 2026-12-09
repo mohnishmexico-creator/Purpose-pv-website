@@ -1,0 +1,47 @@
+name: Deploy Purpose photo manager
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/deploy-photo-manager.yml', 'photo-manager/**']
+permissions:
+  contents: read
+concurrency:
+  group: purpose-photo-manager
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: photo-manager
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: "2541ff27a2bb36f951d9b3c6fbc0045a"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Ensure photo storage exists
+        run: |
+          npx --yes wrangler@4 r2 bucket list > /tmp/buckets
+          if ! grep -q 'purpose-pv-photos' /tmp/buckets; then
+            npx --yes wrangler@4 r2 bucket create purpose-pv-photos
+          fi
+      - name: Deploy isolated worker
+        run: npx --yes wrangler@4 deploy
+      - name: Configure admin secret if provided
+        env:
+          PHOTO_ADMIN_TOKEN: ${{ secrets.PHOTO_ADMIN_TOKEN }}
+        run: |
+          if [ -n "$PHOTO_ADMIN_TOKEN" ]; then
+            test "${#PHOTO_ADMIN_TOKEN}" -ge 32
+            printf '%s' "$PHOTO_ADMIN_TOKEN" | npx --yes wrangler@4 secret put PHOTO_ADMIN_TOKEN
+          fi
+      - name: Verify public health and storage
+        run: |
+          base=https://purpose-photo-manager.mohnishmexico.workers.dev
+          curl --retry 5 --retry-all-errors -fsS "$base/health"
+          curl --retry 5 --retry-all-errors -fsS "$base/photos"
+          test "$(curl -s -o /dev/null -w '%{http_code}' "$base/admin/list")" = 401
