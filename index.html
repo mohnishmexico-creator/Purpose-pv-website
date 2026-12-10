@@ -21,49 +21,101 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Restaurant",
-  "name": "Purpose PV",
-  "url": "https://purposepv.com/",
-  "description": "Puerto Vallarta’s only Indian restaurant, serving Indian cuisine in Versalles by Chef Mohnish Malhotra from New Delhi.",
-  "servesCuisine": "Indian",
-  "telephone": "+52 322 109 0525",
-  "email": "info@purposepv.com",
-  "hasMenu": "https://purposepv.com/menu",
-  "potentialAction": {
-    "@type": "OrderAction",
-    "target": {
-      "@type": "EntryPoint",
-      "urlTemplate": "https://www.ubereats.com/store/purpose-indian-kitchen/zbg5bljzRrKsyKXeOk5mQQ",
-      "inLanguage": ["en", "es"],
-      "actionPlatform": ["https://schema.org/DesktopWebPlatform", "https://schema.org/MobileWebPlatform"]
-    }
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 20.6387306,
-    "longitude": -105.2298717
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Roma 193",
-    "addressLocality": "Puerto Vallarta",
-    "addressRegion": "Jalisco",
-    "addressCountry": "MX"
-  },
-  "openingHoursSpecification": [
+  "@graph": [
     {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      "opens": "17:00",
-      "closes": "22:00"
+      "@type": "Restaurant",
+      "name": "Purpose PV",
+      "url": "https://purposepv.com/",
+      "description": "Indian restaurant and catering service in Versalles, Puerto Vallarta, led by Chef Mohnish Malhotra from New Delhi.",
+      "servesCuisine": "Indian",
+      "telephone": "+52 322 109 0525",
+      "email": "info@purposepv.com",
+      "hasMenu": "https://purposepv.com/menu",
+      "potentialAction": {
+        "@type": "OrderAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://www.ubereats.com/store/purpose-indian-kitchen/zbg5bljzRrKsyKXeOk5mQQ",
+          "inLanguage": [
+            "en",
+            "es"
+          ],
+          "actionPlatform": [
+            "https://schema.org/DesktopWebPlatform",
+            "https://schema.org/MobileWebPlatform"
+          ]
+        }
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 20.6387306,
+        "longitude": -105.2298717
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Roma 193",
+        "addressLocality": "Puerto Vallarta",
+        "addressRegion": "Jalisco",
+        "addressCountry": "MX"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "https://schema.org/Tuesday",
+            "https://schema.org/Wednesday",
+            "https://schema.org/Thursday",
+            "https://schema.org/Friday",
+            "https://schema.org/Saturday",
+            "https://schema.org/Sunday"
+          ],
+          "opens": "17:00",
+          "closes": "22:00"
+        }
+      ],
+      "sameAs": [
+        "https://instagram.com/purpose.pv",
+        "https://www.facebook.com/people/Purpose-PV/61594179080964/",
+        "https://maps.app.goo.gl/U3smLrJoR8bsmWuo6"
+      ],
+      "acceptsReservations": "https://purposepv.com/reservations",
+      "@id": "https://purposepv.com/#restaurant",
+      "hasMap": "https://maps.app.goo.gl/U3smLrJoR8bsmWuo6",
+      "subjectOf": {
+        "@type": "Article",
+        "url": "https://outandaboutpv.com/purpose-brings-indian-flavors-to-versalles/",
+        "name": "Purpose Brings Indian Flavors to Versalles"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://purposepv.com/#catering",
+      "name": "Indian catering and private events",
+      "serviceType": "Indian food catering",
+      "provider": {
+        "@id": "https://purposepv.com/#restaurant"
+      },
+      "url": "https://purposepv.com/private-events",
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Puerto Vallarta"
+        },
+        {
+          "@type": "Place",
+          "name": "Bahía de Banderas"
+        },
+        {
+          "@type": "Place",
+          "name": "Punta Mita"
+        },
+        {
+          "@type": "Place",
+          "name": "Nuevo Nayarit"
+        }
+      ]
     }
-  ],
-  "sameAs": [
-    "https://instagram.com/purpose.pv",
-    "https://www.facebook.com/people/Purpose-PV/61594179080964/",
-    "https://maps.app.goo.gl/U3smLrJoR8bsmWuo6"
-  ],
-  "acceptsReservations": "https://purposepv.com/reservations"
+  ]
 }
 </script>
 
