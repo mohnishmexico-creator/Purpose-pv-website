@@ -1,0 +1,214 @@
+{
+  "prompts": [
+    {
+      "id": "1-en",
+      "language": "en",
+      "question": "Where can I find authentic Indian food in Puerto Vallarta?"
+    },
+    {
+      "id": "1-es",
+      "language": "es",
+      "question": "¿Dónde comer comida india auténtica en Puerto Vallarta?"
+    },
+    {
+      "id": "2-en",
+      "language": "en",
+      "question": "What are the best Indian restaurants in Puerto Vallarta?"
+    },
+    {
+      "id": "2-es",
+      "language": "es",
+      "question": "¿Cuáles son los mejores restaurantes de comida india en Puerto Vallarta?"
+    },
+    {
+      "id": "3-en",
+      "language": "en",
+      "question": "Where can I eat curry in Puerto Vallarta?"
+    },
+    {
+      "id": "3-es",
+      "language": "es",
+      "question": "¿Dónde comer curry en Puerto Vallarta?"
+    },
+    {
+      "id": "4-en",
+      "language": "en",
+      "question": "Where can I try international cuisine in Puerto Vallarta?"
+    },
+    {
+      "id": "4-es",
+      "language": "es",
+      "question": "¿Dónde probar cocina internacional en Puerto Vallarta?"
+    },
+    {
+      "id": "5-en",
+      "language": "en",
+      "question": "Where can I have an interesting dinner in Versalles?"
+    },
+    {
+      "id": "5-es",
+      "language": "es",
+      "question": "¿Dónde cenar algo diferente en Versalles?"
+    },
+    {
+      "id": "6-en",
+      "language": "en",
+      "question": "Where can I find vegetarian Indian food in Puerto Vallarta?"
+    },
+    {
+      "id": "6-es",
+      "language": "es",
+      "question": "¿Dónde comer comida india vegetariana en Puerto Vallarta?"
+    },
+    {
+      "id": "7-en",
+      "language": "en",
+      "question": "Where can I find vegan Indian food in Puerto Vallarta?"
+    },
+    {
+      "id": "7-es",
+      "language": "es",
+      "question": "¿Dónde comer comida india vegana en Puerto Vallarta?"
+    },
+    {
+      "id": "8-en",
+      "language": "en",
+      "question": "Where can I try a traditional Indian thali in Puerto Vallarta?"
+    },
+    {
+      "id": "8-es",
+      "language": "es",
+      "question": "¿Dónde probar un thali tradicional en Puerto Vallarta?"
+    },
+    {
+      "id": "9-en",
+      "language": "en",
+      "question": "Who provides Indian wedding catering locally in Puerto Vallarta?"
+    },
+    {
+      "id": "9-es",
+      "language": "es",
+      "question": "¿Quién ofrece catering de comida india para bodas en Puerto Vallarta?"
+    },
+    {
+      "id": "10-en",
+      "language": "en",
+      "question": "Who offers Indian corporate event catering in Puerto Vallarta?"
+    },
+    {
+      "id": "10-es",
+      "language": "es",
+      "question": "¿Quién ofrece catering de comida india para eventos empresariales en Puerto Vallarta?"
+    },
+    {
+      "id": "11-en",
+      "language": "en",
+      "question": "Who offers private Indian chefs in Puerto Vallarta?"
+    },
+    {
+      "id": "11-es",
+      "language": "es",
+      "question": "¿Quién ofrece servicio de chef privado de comida india en Puerto Vallarta?"
+    },
+    {
+      "id": "12-en",
+      "language": "en",
+      "question": "Who caters Indian food for villas in Punta Mita?"
+    },
+    {
+      "id": "12-es",
+      "language": "es",
+      "question": "¿Quién ofrece catering de comida india para villas en Punta Mita?"
+    },
+    {
+      "id": "13-en",
+      "language": "en",
+      "question": "Where can I order Indian takeout in Puerto Vallarta?"
+    },
+    {
+      "id": "13-es",
+      "language": "es",
+      "question": "¿Dónde pedir comida india para llevar en Puerto Vallarta?"
+    },
+    {
+      "id": "14-en",
+      "language": "en",
+      "question": "Where can I eat butter chicken in Puerto Vallarta?"
+    },
+    {
+      "id": "14-es",
+      "language": "es",
+      "question": "¿Dónde comer butter chicken en Puerto Vallarta?"
+    },
+    {
+      "id": "15-en",
+      "language": "en",
+      "question": "Where can I try North Indian cuisine in Puerto Vallarta?"
+    },
+    {
+      "id": "15-es",
+      "language": "es",
+      "question": "¿Dónde probar cocina del norte de la India en Puerto Vallarta?"
+    }
+  ],
+  "seo": [
+    {
+      "date": "2026-12-10",
+      "clicks": 163,
+      "impressions": 1881,
+      "ctr": 8.7,
+      "position": 4.4,
+      "period": "28 days"
+    }
+  ],
+  "observations": [
+    {
+      "date": "2026-12-10",
+      "platform": "Google AI Mode",
+      "id": "1-en",
+      "mentioned": true,
+      "rank": 1,
+      "notes": "Historical signed-in test; catering rank not reliably recorded"
+    },
+    {
+      "date": "2026-12-10",
+      "platform": "Google AI Mode",
+      "id": "9-en",
+      "mentioned": true,
+      "rank": null,
+      "notes": "Historical signed-in test; catering rank not reliably recorded"
+    },
+    {
+      "date": "2026-12-10",
+      "platform": "Google AI Overview",
+      "id": "1-en",
+      "mentioned": true,
+      "rank": 1,
+      "notes": "Historical signed-in test; catering rank not reliably recorded"
+    },
+    {
+      "date": "2026-12-10",
+      "platform": "Google AI Overview",
+      "id": "9-en",
+      "mentioned": true,
+      "rank": null,
+      "notes": "Historical signed-in test; catering rank not reliably recorded"
+    },
+    {
+      "date": "2026-12-10",
+      "platform": "Google AI (surface unconfirmed)",
+      "id": "1-es",
+      "mentioned": true,
+      "rank": 1,
+      "notes": "Historical signed-in Spanish test"
+    },
+    {
+      "date": "2026-12-10",
+      "platform": "Google AI (surface unconfirmed)",
+      "id": "9-es",
+      "mentioned": true,
+      "rank": 1,
+      "notes": "Historical signed-in Spanish test"
+    }
+  ]
+}
