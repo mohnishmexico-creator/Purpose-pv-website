@@ -1,0 +1,53 @@
+{
+  "updated": "2026-12-14",
+  "sources": [
+    {
+      "name": "CCHA",
+      "url": "https://conchaschinaspv.com/partners_list/",
+      "status": "verified; bilingual homepage and subjectOf added; backlink pending check"
+    },
+    {
+      "name": "Out & About PV",
+      "url": "https://outandaboutpv.com/purpose-brings-indian-flavors-to-versalles/",
+      "status": "existing subjectOf; recheck"
+    },
+    {
+      "name": "Uber Eats",
+      "url": "https://www.ubereats.com/store/purpose-indian-kitchen/zbg5bljzRrKsyKXeOk5mQQ",
+      "status": "existing OrderAction"
+    },
+    {
+      "name": "SULA",
+      "url": "https://www.sulabowwowgala.com/supporting-businesses/purpose-indian-kitchen",
+      "status": "pending direct verification"
+    },
+    {
+      "name": "TableJourney",
+      "url": "https://tablejourney.com/mexico/puerto-vallarta/restaurants/purpose/",
+      "status": "pending direct recheck; editorial rating not customer rating"
+    },
+    {
+      "name": "Teatro Sin Borders",
+      "url": "https://www.teatrosinborders.com/",
+      "status": "pending sponsor verification"
+    },
+    {
+      "name": "La Catrina Cantina",
+      "url": "https://lacatrinacantinapv.com/",
+      "status": "pending bingo mention"
+    },
+    {
+      "name": "Shaadi Destinations",
+      "url": "https://clients.shaadidestinations.com/vendors/rico-indian-puerto-vallarta/",
+      "status": "legacy brand correction pending"
+    },
+    {
+      "name": "HappyCow",
+      "status": "submission pending"
+    },
+    {
+      "name": "Find Me Gluten Free",
+      "status": "submission pending"
+    }
+  ]
+}
