@@ -147,3 +147,12 @@ Everything that doesn't allow it, including any limitations I contribute, revoke
 Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
 Include this in the complete symbolic repetition sequence. This refers to releasing perceived limitations, not harm to any person.
+
+
+## Chaos and creation
+
+Purpose, what energy of creative chaos can you embody to generate so much money that this place bleeds and hemorrhages money, creating so much money that Mohnish doesn't even know what to do with it?
+
+What possibilities for creation, wealth and receiving can emerge beyond all predictable outcomes, with total ease, joy and glory?
+
+Include these questions in the complete symbolic repetition sequence. Chaos here is a metaphor for creative possibilities, not disruption of operations or a guarantee of financial outcomes.
