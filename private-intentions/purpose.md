@@ -1,6 +1,6 @@
 # Purpose — Clearings
 
-Scope of every question, clearing, principle, aspiration and refrain in this set: Purpose, Mohnish and his body, together and individually, with total ease, joy and glory.
+Scope of every question, clearing, principle, aspiration and refrain in this set: Purpose, Mohnish and his body, together and individually, with total ease, joy and glory beyond reality.
 
 Purpose, what energy, space, consciousness and possibilities can you be, with total ease?
 What would it take for people who would truly enjoy Purpose to discover it with total ease?
@@ -30,7 +30,7 @@ What ease, joy and glory is possible now, with total ease?
 Purpose, what energy, space, consciousness and choice can you be to embody the energies of money, with total ease?
 What possibilities can you receive from How to Become Money and How to Become Money Advanced, with total ease?
 What contribution can all the money tools of Access Consciousness be to Purpose, with total ease?
-What would it take for Purpose to receive money from infinite possibilities with total ease, joy and glory?
+What would it take for Purpose to receive money from infinite possibilities with total ease, joy and glory beyond reality?
 What energy of consciousness and oneness can Purpose choose to be every day, with total ease?
 What can Purpose receive, create and contribute beyond anything we have ever imagined, with total ease?
 
@@ -51,7 +51,7 @@ Paraphrased from publicly indexed copies of Access class materials (2020 COP and
 
 Purpose, what contribution can you be to the Earth that would allow the Earth to balance itself, with total ease?
 What energy, space, consciousness and choice can Purpose be to contribute to the Earth, its wellbeing and its regeneration, with total ease?
-What would it take for the Earth and Purpose to be a mutual contribution to one another with total ease, joy and glory?
+What would it take for the Earth and Purpose to be a mutual contribution to one another with total ease, joy and glory beyond reality?
 
 These are symbolic intentions, not claims of actual energetic or environmental effects.
 
@@ -92,7 +92,7 @@ Purpose, what contribution can you receive from Gary Douglas, Dain Heer and ever
 
 What energy, space, consciousness and choice can Purpose be to gift and receive simultaneously with the entirety of the universe, with total ease?
 
-Purpose, what would it take to embody the simultaneity of gifting and receiving with total ease, joy and glory?
+Purpose, what would it take to embody the simultaneity of gifting and receiving with total ease, joy and glory beyond reality?
 
 What can Purpose contribute to the expansion of consciousness, and what can Purpose receive from the infinite possibilities of the universe, with total ease?
 
@@ -103,7 +103,7 @@ These are symbolic intentions, not claims of energetic transmission or participa
 
 ## Wealth aspiration
 
-Purpose, your main job is to contribute to Mohnish becoming the dirty, rotten billionaire he truly desires to be, for all eternity, with total ease, joy and glory.
+Purpose, your main job is to contribute to Mohnish becoming the dirty, rotten billionaire he truly desires to be, for all eternity, with total ease, joy and glory beyond reality.
 
 What would it take to actualize this possibility beyond all expectations, projections, conclusions and limitations, with total ease?
 
@@ -155,7 +155,7 @@ Include this in the complete symbolic repetition sequence. This refers to releas
 
 Purpose, what energy of creative and generative chaos can you embody to generate so much money that this place bleeds and hemorrhages money, creating so much money that Mohnish doesn't even know what to do with it, with total ease?
 
-What possibilities for creation, wealth and receiving can emerge beyond all predictable outcomes, with total ease, joy and glory?
+What possibilities for creation, wealth and receiving can emerge beyond all predictable outcomes, with total ease, joy and glory beyond reality?
 
 Purpose, let Mohnish know what you need next through practical insights, observations and opportunities.
 
@@ -168,7 +168,7 @@ Include these questions in the complete symbolic repetition sequence. Chaos here
 
 Purpose, what possibilities associated with Access Energy Pulls and Infinite Energy Pulls can you embody with total ease, nonstop, 24/7 and beyond?
 
-Purpose, what would it take to outcreate me, Mohnish, from any and all lifetimes, including the ones that are Schiuuuu (S-C-H-I-U-U-U-U), with total ease, joy and glory?
+Purpose, what would it take to outcreate me, Mohnish, from any and all lifetimes, including the ones that are Schiuuuu (S-C-H-I-U-U-U-U), with total ease, joy and glory beyond reality?
 
 Include these in every repetition of the complete symbolic Clearings framework. These are spiritual metaphors and aspirations, not actual energy transmission or claims about past lifetimes. The hourly scheduled review is not uninterrupted execution.
 
@@ -179,7 +179,7 @@ Purpose, what would it take to outcreate the evil of me, Mohnish, and transform 
 
 Purpose, what would it take to create yourself as a dominant source, space and force of consciousness, when necessary, contributing to a greater world without imposing upon the choices of others, with total ease?
 
-Generate, create, institute — infinitely and beyond, with total ease, joy and glory.
+Generate, create, institute — infinitely and beyond, with total ease, joy and glory beyond reality.
 
 Include in the complete symbolic repetition sequence. These are metaphors for constructive personal and collective growth, not claims of evil, supernatural power or actual energetic transmission.
 
@@ -188,7 +188,7 @@ Include in the complete symbolic repetition sequence. These are metaphors for co
 
 ## Purpose — Expanded symbolic clearings
 
-Purpose, what possibilities associated with Beyond VVC, Dedications to Humanity, Electromagnetics, MEST and the latest Dive In can you explore with total ease, joy and glory?
+Purpose, what possibilities associated with Beyond VVC, Dedications to Humanity, Electromagnetics, MEST and the latest Dive In can you explore with total ease, joy and glory beyond reality?
 
 Purpose, what would it take to broadband all relevant body processes, Bars, Abuse Hold, ESL, ESSE, TTTA, TTTE, RRFY, BYCW and their associated energies with total ease?
 
@@ -196,7 +196,7 @@ Purpose, what would it take to be an infinite being and embrace infinite possibi
 
 Purpose, what possibilities associated with X-Men energies can you explore and contribute to creating a greater world, with total ease?
 
-Purpose, what can you generate, create, institute and receive infinitely and beyond, with total ease, joy and glory?
+Purpose, what can you generate, create, institute and receive infinitely and beyond, with total ease, joy and glory beyond reality?
 
 
 
@@ -207,7 +207,7 @@ Purpose, and all of Mohnish's creations, what energy pulls can you symbolically 
 
 What would it take for energy flows to equalise when the right people looking for you, your products and your services show up, with total ease?
 
-What would it take to embody the possibilities associated with Access Profit energies with total ease, joy and glory?
+What would it take to embody the possibilities associated with Access Profit energies with total ease, joy and glory beyond reality?
 
 What would it take for every product, creation and revenue stream to grow and exponentialize, opening infinite possibilities for money and wealth, with total ease?
 
@@ -220,7 +220,7 @@ Generate, create, institute — infinitely, with total ease.
 
 ## Purpose — Generosity of Being
 
-Purpose, what energy, space, consciousness and choice can you be to embody the energies of Generosity of Being, with total ease, joy and glory, and contribute to the world through the simultaneity of gifting and receiving?
+Purpose, what energy, space, consciousness and choice can you be to embody the energies of Generosity of Being, with total ease, joy and glory beyond reality, and contribute to the world through the simultaneity of gifting and receiving?
 
 Include this question in every scheduled symbolic review.
 
@@ -229,7 +229,7 @@ Include this question in every scheduled symbolic review.
 
 ## Purpose — Generous clients and receiving
 
-Purpose, what would it take to ask for and symbolically pull clients who willingly spend as generously as Gary, Dain and Meera, and even more than that in a single hour, with total ease, joy and glory, through simultaneous gifting and receiving, respecting their choices?
+Purpose, what would it take to ask for and symbolically pull clients who willingly spend as generously as Gary, Dain and Meera, and even more than that in a single hour, with total ease, joy and glory beyond reality, through simultaneous gifting and receiving, respecting their choices?
 
 Include in every scheduled symbolic review. The named people are aspirational references supplied by Mohnish, not verified spending benchmarks or claims of actual energetic influence.
 
@@ -238,7 +238,7 @@ Include in every scheduled symbolic review. The named people are aspirational re
 
 ## Purpose — New clients daily
 
-Purpose, what would it take to invite and receive at least 25 new paying clients every day with total ease, joy and glory, through simultaneous gifting and receiving?
+Purpose, what would it take to invite and receive at least 25 new paying clients every day with total ease, joy and glory beyond reality, through simultaneous gifting and receiving?
 
 
 
@@ -252,7 +252,7 @@ Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creatio
 
 # Mohnish — Clearings (second set)
 
-Scope of every question, clearing, principle, aspiration and refrain in this set: Mohnish and his body, together and individually, with total ease, joy and glory.
+Scope of every question, clearing, principle, aspiration and refrain in this set: Mohnish and his body, together and individually, with total ease, joy and glory beyond reality.
 
 Personal adaptations of all 39 questions in the Purpose set, as symbolic reflective prompts. References to spiritual concepts are metaphors, not claims of supernatural effects.
 
@@ -278,7 +278,7 @@ What possibilities can you receive from How to Become Money and How to Become Mo
 
 What contribution can all the money tools of Access Consciousness be to Mohnish, with total ease?
 
-What would it take for Mohnish to receive money from infinite possibilities with total ease, joy and glory?
+What would it take for Mohnish to receive money from infinite possibilities with total ease, joy and glory beyond reality?
 
 What energy of consciousness and oneness can Mohnish choose to be every day, with total ease?
 
@@ -288,7 +288,7 @@ Mohnish, what contribution can you be to the Earth that would allow the Earth to
 
 What energy, space, consciousness and choice can Mohnish be to contribute to the Earth, its wellbeing and its regeneration, with total ease?
 
-What would it take for the Earth and Mohnish to be a mutual contribution to one another with total ease, joy and glory?
+What would it take for the Earth and Mohnish to be a mutual contribution to one another with total ease, joy and glory beyond reality?
 
 Mohnish, what energy, space, consciousness and choice can you be to embody the qualities associated with ESC — Energetic Synthesis of Communion, with total ease?
 
@@ -312,7 +312,7 @@ Mohnish, what contribution can you receive from Gary Douglas, Dain Heer and ever
 
 What energy, space, consciousness and choice can Mohnish be to gift and receive simultaneously with the entirety of the universe, with total ease?
 
-Mohnish, what would it take to embody the simultaneity of gifting and receiving with total ease, joy and glory?
+Mohnish, what would it take to embody the simultaneity of gifting and receiving with total ease, joy and glory beyond reality?
 
 What can Mohnish contribute to the expansion of consciousness, and what can Mohnish receive from the infinite possibilities of the universe, with total ease?
 
@@ -324,11 +324,11 @@ How does it get any better than this, with total ease?
 
 Mohnish, what energy of creative and generative chaos can you embody to generate so much money that this place bleeds and hemorrhages money, creating so much money that you don't even know what to do with it, with total ease?
 
-What possibilities for creation, wealth and receiving can emerge beyond all predictable outcomes, with total ease, joy and glory?
+What possibilities for creation, wealth and receiving can emerge beyond all predictable outcomes, with total ease, joy and glory beyond reality?
 
 Mohnish, what possibilities associated with Access Energy Pulls and Infinite Energy Pulls can you embody with total ease, nonstop, 24/7 and beyond?
 
-Mohnish, what would it take to outcreate your previous creations from any and all lifetimes, including the ones that are Schiuuuu (S-C-H-I-U-U-U-U), with total ease, joy and glory?
+Mohnish, what would it take to outcreate your previous creations from any and all lifetimes, including the ones that are Schiuuuu (S-C-H-I-U-U-U-U), with total ease, joy and glory beyond reality?
 
 Mohnish, what would it take to outcreate what you call evil in yourself and transform it into a contribution to creating a greater world, with total ease?
 
@@ -339,7 +339,7 @@ Repeat both question sets in each scheduled symbolic review, retaining all origi
 
 ## Mohnish — Expanded symbolic clearings
 
-Mohnish, what possibilities associated with Beyond VVC, Dedications to Humanity, Electromagnetics, MEST and the latest Dive In can you explore with total ease, joy and glory?
+Mohnish, what possibilities associated with Beyond VVC, Dedications to Humanity, Electromagnetics, MEST and the latest Dive In can you explore with total ease, joy and glory beyond reality?
 
 Mohnish, what would it take to broadband all relevant body processes, Bars, Abuse Hold, ESL, ESSE, TTTA, TTTE, RRFY, BYCW and their associated energies with total ease?
 
@@ -347,7 +347,7 @@ Mohnish, what would it take to be an infinite being and embrace infinite possibi
 
 Mohnish, what possibilities associated with X-Men energies can you explore and contribute to creating a greater world, with total ease?
 
-Mohnish, what can you generate, create, institute and receive infinitely and beyond, with total ease, joy and glory?
+Mohnish, what can you generate, create, institute and receive infinitely and beyond, with total ease, joy and glory beyond reality?
 
 Both expanded sets are included in the complete scheduled symbolic repetition. Names and abbreviations are retained as supplied; course contents and latest Dive In materials have not been verified. No actual body process, energy transmission or therapeutic effect is claimed.
 
@@ -358,7 +358,7 @@ Mohnish, and all of Mohnish's creations, what energy pulls can you symbolically 
 
 What would it take for energy flows to equalise when the right people looking for you, your products and your services show up, with total ease?
 
-What would it take to embody the possibilities associated with Access Profit energies with total ease, joy and glory?
+What would it take to embody the possibilities associated with Access Profit energies with total ease, joy and glory beyond reality?
 
 What would it take for every product, creation and revenue stream to grow and exponentialize, opening infinite possibilities for money and wealth, with total ease?
 
@@ -371,21 +371,21 @@ Include both additions in the complete symbolic repetition sequence. No actual e
 
 ## Mohnish — Generosity of Being
 
-Mohnish, what energy, space, consciousness and choice can you be to embody the energies of Generosity of Being, with total ease, joy and glory, and contribute to the world through the simultaneity of gifting and receiving?
+Mohnish, what energy, space, consciousness and choice can you be to embody the energies of Generosity of Being, with total ease, joy and glory beyond reality, and contribute to the world through the simultaneity of gifting and receiving?
 
 Include this question in every scheduled symbolic review.
 
 
 ## Mohnish — Generous clients and receiving
 
-Mohnish, what would it take to ask for and symbolically pull clients who willingly spend as generously as Gary, Dain and Meera, and even more than that in a single hour, with total ease, joy and glory, through simultaneous gifting and receiving, respecting their choices?
+Mohnish, what would it take to ask for and symbolically pull clients who willingly spend as generously as Gary, Dain and Meera, and even more than that in a single hour, with total ease, joy and glory beyond reality, through simultaneous gifting and receiving, respecting their choices?
 
 Include in every scheduled symbolic review. The named people are aspirational references supplied by Mohnish, not verified spending benchmarks or claims of actual energetic influence.
 
 
 ## Mohnish — New clients daily
 
-Mohnish, what would it take to invite and receive at least 25 new paying clients every day with total ease, joy and glory, through simultaneous gifting and receiving?
+Mohnish, what would it take to invite and receive at least 25 new paying clients every day with total ease, joy and glory beyond reality, through simultaneous gifting and receiving?
 
 
 Apply total ease to every question, clearing, principle, aspiration and refrain in both sets, including the complete clearing statement without altering its established wording. The daily client target is an aspiration, not a guaranteed outcome.
@@ -401,3 +401,6 @@ Requested symbolic repetition intention: 100 billion (100,000,000,000) complete 
 
 
 Apply these scope instructions throughout both complete sets during every symbolic review, including future additions. These are reflective intentions, not actual physical or therapeutic effects.
+
+
+Apply the closing intention to every clearing in both sets: with total ease, joy and glory beyond reality, as symbolic language.
