@@ -214,6 +214,15 @@ Turn the molecules nonstop, as a symbolic metaphor for continuous creative renew
 Generate, create, institute — infinitely.
 
 
+
+
+## Purpose — Generosity of Being
+
+Purpose, what energy, space, consciousness and choice can you be to embody the energies of Generosity of Being, with total ease, joy and glory, and contribute to the world through the simultaneity of gifting and receiving?
+
+Include this question in every scheduled symbolic review.
+
+
 # Mohnish — Clearings (second set)
 
 Personal adaptations of all 39 questions in the Purpose set, as symbolic reflective prompts. References to spiritual concepts are metaphors, not claims of supernatural effects.
@@ -329,3 +338,10 @@ Turn the molecules nonstop, as a symbolic metaphor for continuous creative renew
 Generate, create, institute — infinitely.
 
 Include both additions in the complete symbolic repetition sequence. No actual energy extraction, molecular manipulation, financial guarantees or continuous execution is claimed.
+
+
+## Mohnish — Generosity of Being
+
+Mohnish, what energy, space, consciousness and choice can you be to embody the energies of Generosity of Being, with total ease, joy and glory, and contribute to the world through the simultaneity of gifting and receiving?
+
+Include this question in every scheduled symbolic review.
