@@ -1,4 +1,4 @@
-# Purpose — Intention and possibilities
+# Purpose — Clearings
 
 Purpose, what energy, space, consciousness and possibilities can you be?
 What would it take for people who would truly enjoy Purpose to discover it with total ease?
