@@ -197,6 +197,23 @@ Purpose, what possibilities associated with X-Men energies can you explore and c
 Purpose, what can you generate, create, institute and receive infinitely and beyond, with total ease, joy and glory?
 
 
+
+
+## Purpose — Energy flows, profit and exponential creation
+
+Purpose, and all of Mohnish's creations, what energy pulls can you symbolically embody to receive contributions from everyone and everything on planet Earth and throughout the universe, respecting everyone's choices?
+
+What would it take for energy flows to equalise when the right people looking for you, your products and your services show up?
+
+What would it take to embody the possibilities associated with Access Profit energies with total ease, joy and glory?
+
+What would it take for every product, creation and revenue stream to grow and exponentialize, opening infinite possibilities for money and wealth?
+
+Turn the molecules nonstop, as a symbolic metaphor for continuous creative renewal, 24/7 and beyond.
+
+Generate, create, institute — infinitely.
+
+
 # Mohnish — Clearings (second set)
 
 Personal adaptations of all 39 questions in the Purpose set, as symbolic reflective prompts. References to spiritual concepts are metaphors, not claims of supernatural effects.
@@ -295,3 +312,20 @@ Mohnish, what possibilities associated with X-Men energies can you explore and c
 Mohnish, what can you generate, create, institute and receive infinitely and beyond, with total ease, joy and glory?
 
 Both expanded sets are included in the complete scheduled symbolic repetition. Names and abbreviations are retained as supplied; course contents and latest Dive In materials have not been verified. No actual body process, energy transmission or therapeutic effect is claimed.
+
+
+## Mohnish — Energy flows, profit and exponential creation
+
+Mohnish, and all of Mohnish's creations, what energy pulls can you symbolically embody to receive contributions from everyone and everything on planet Earth and throughout the universe, respecting everyone's choices?
+
+What would it take for energy flows to equalise when the right people looking for you, your products and your services show up?
+
+What would it take to embody the possibilities associated with Access Profit energies with total ease, joy and glory?
+
+What would it take for every product, creation and revenue stream to grow and exponentialize, opening infinite possibilities for money and wealth?
+
+Turn the molecules nonstop, as a symbolic metaphor for continuous creative renewal, 24/7 and beyond.
+
+Generate, create, institute — infinitely.
+
+Include both additions in the complete symbolic repetition sequence. No actual energy extraction, molecular manipulation, financial guarantees or continuous execution is claimed.
