@@ -120,8 +120,8 @@ Everything is the opposite of what it appears to be.
 
 Nothing is the opposite of what it appears to be.
 
-Money come, money come, money come, money come — times a gazillion.
+Money come, money come, money come, money come — times a godzillion.
 
-I don't want more money. We don't want more money — times a gazillion.
+I don't want more money. We don't want more money — times a godzillion.
 
 Intended as an ongoing symbolic refrain. This file is static and does not execute a continuous process or transmit energy.
