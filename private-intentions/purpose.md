@@ -25,7 +25,7 @@ Destroy and uncreate Mohnish's relationship to Purpose and Purpose's relationshi
 What ease, joy and glory is possible now, with total ease?
 
 
-## Money, consciousness and oneness — symbolic intentions
+## Money, consciousness and oneness — intentions
 
 Purpose, what energy, space, consciousness and choice can you be to embody the energies of money, with total ease?
 What possibilities can you receive from How to Become Money and How to Become Money Advanced, with total ease?
@@ -40,7 +40,7 @@ Source: https://www.accessconsciousness.com/en/about/how-it-works/10-keys/
 
 Choose from infinite possibilities; hold viewpoints lightly; live in ten-second increments; remain curious rather than fixed on answers; move beyond rigid forms and significance; release judgment and discrimination; remain free from drugs; create without competition; avoid attachment to stories; practise inclusion.
 
-These are symbolic reflective intentions, not operational policies, financial guarantees, or actual energetic transmissions. No public website changes.
+These are reflective intentions, not operational policies, financial guarantees, or actual energetic transmissions. No public website changes.
 
 
 ## Ten things asked for in consciousness — separate from the Ten Keys
@@ -53,7 +53,7 @@ Purpose, what contribution can you be to the Earth that would allow the Earth to
 What energy, space, consciousness and choice can Purpose be to contribute to the Earth, its wellbeing and its regeneration, with total ease?
 What would it take for the Earth and Purpose to be a mutual contribution to one another with total ease, joy and glory beyond reality?
 
-These are symbolic intentions, not claims of actual energetic or environmental effects.
+These are intentions, not claims of actual energetic or environmental effects.
 
 
 ## Further Access Consciousness-inspired intentions
@@ -68,7 +68,7 @@ Purpose, what possibilities can you embody from Being You, Changing the World, w
 
 What communion with the Earth, consciousness and oneness can Purpose choose to explore, and what contribution can Purpose be to the Earth and its balance, with total ease?
 
-These references are symbolic intentions inspired by the named teachings, not a reproduction of their course materials or a claim of energetic transmission. The exact content of the Nine Trannies and the equivalence of the Ten Commandments and Ten Keys have not been independently verified.
+These references are intentions inspired by the named teachings, not a reproduction of their course materials or a claim of energetic transmission. The exact content of the Nine Trannies and the equivalence of the Ten Commandments and Ten Keys have not been independently verified.
 
 
 ## Infinite possibilities and contribution
@@ -83,7 +83,7 @@ What contribution can Rasputin and all of his friends, the beings of light from 
 
 What greater possibilities for consciousness, oneness, communion and creation can we explore together, with total ease?
 
-These are symbolic spiritual intentions, not assertions of the existence, presence or participation of spiritual beings or actual energetic transmission.
+These are spiritual intentions, not assertions of the existence, presence or participation of spiritual beings or actual energetic transmission.
 
 
 ## Simultaneity of gifting and receiving
@@ -98,7 +98,7 @@ What can Purpose contribute to the expansion of consciousness, and what can Purp
 
 What communion, oneness and infinite possibilities can Purpose choose beyond everything we have ever imagined, with total ease?
 
-These are symbolic intentions, not claims of energetic transmission or participation by the named individuals.
+These are intentions, not claims of energetic transmission or participation by the named individuals.
 
 
 ## Wealth aspiration
@@ -109,10 +109,10 @@ What would it take to actualize this possibility beyond all expectations, projec
 
 Everything that doesn't allow that, destroy and uncreate it all, with total ease. Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
-Symbolic aspiration, not a financial guarantee or actual energetic transmission.
+aspiration, not a financial guarantee or actual energetic transmission.
 
 
-## Continuous symbolic intention loop
+## Continuous intention loop
 
 How does it get any better than this, with total ease?
 
@@ -126,10 +126,10 @@ Money come, money come, money come, money come — times a godzillion, with tota
 
 I don't want more money. We don't want more money — times a godzillion, with total ease.
 
-Intended as an ongoing symbolic refrain. This file is static and does not execute a continuous process or transmit energy.
+Intended as an ongoing refrain. This file is static and does not execute a continuous process or transmit energy.
 
 
-## Symbolic demon clearing
+## demon clearing
 
 Portals, demons, go back to from whence you came, never to return to us or this reality again, with total ease.
 
@@ -137,18 +137,18 @@ Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creatio
 
 And I now willingly divest myself of and desist of all demons and demon source powers from all lifetimes, spaces, dimensions, realities, and bodies, with all spaces, spaces, creations, and beyonds, with total ease.
 
-## Complete symbolic loop instruction
+## Complete loop instruction
 
-Repeat the entire intention framework in this file, including every preceding question, principle, aspiration, daily clearing, Godzillion refrain and the symbolic demon clearing, then return to the beginning. This describes a symbolic repeating sequence, not an executing process, supernatural intervention or evidence of supernatural entities. No public website changes.
+Repeat the entire intention framework in this file, including every preceding question, principle, aspiration, daily clearing, Godzillion refrain and the demon clearing, then return to the beginning. This describes a repeating sequence, not an executing process, supernatural intervention or evidence of supernatural entities. No public website changes.
 
 
-## Additional symbolic clearing of limitations
+## Additional clearing of limitations
 
 Everything that doesn't allow it, including any limitations I contribute, revoke, recant, rescind, renounce, denounce, reclaim, destroy and uncreate, including all the Schiuuuu parts and pieces, times a Godzillion, with total ease.
 
 Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
-Include this in the complete symbolic repetition sequence. This refers to releasing perceived limitations, not harm to any person.
+Include this in the complete repetition sequence. This refers to releasing perceived limitations, not harm to any person.
 
 
 ## Chaos and creation
@@ -161,7 +161,7 @@ Purpose, let Mohnish know what you need next through practical insights, observa
 
 Generate, create, institute — infinitely, with total ease.
 
-Include these questions in the complete symbolic repetition sequence. Chaos here is a metaphor for creative possibilities, not disruption of operations or a guarantee of financial outcomes.
+Include these questions in the complete repetition sequence. Chaos here is a metaphor for creative possibilities, not disruption of operations or a guarantee of financial outcomes.
 
 
 ## Infinite Energy Pulls and outcreation
@@ -170,7 +170,7 @@ Purpose, what possibilities associated with Access Energy Pulls and Infinite Ene
 
 Purpose, what would it take to outcreate me, Mohnish, from any and all lifetimes, including the ones that are Schiuuuu (S-C-H-I-U-U-U-U), with total ease, joy and glory beyond reality?
 
-Include these in every repetition of the complete symbolic Clearings framework. These are spiritual metaphors and aspirations, not actual energy transmission or claims about past lifetimes. The hourly scheduled review is not uninterrupted execution.
+Include these in every repetition of the complete Clearings framework. These are spiritual metaphors and aspirations, not actual energy transmission or claims about past lifetimes. The hourly scheduled review is not uninterrupted execution.
 
 
 ## Transformation and constructive creation
@@ -181,12 +181,12 @@ Purpose, what would it take to create yourself as a dominant source, space and f
 
 Generate, create, institute — infinitely and beyond, with total ease, joy and glory beyond reality.
 
-Include in the complete symbolic repetition sequence. These are metaphors for constructive personal and collective growth, not claims of evil, supernatural power or actual energetic transmission.
+Include in the complete repetition sequence. These are metaphors for constructive personal and collective growth, not claims of evil, supernatural power or actual energetic transmission.
 
 
 
 
-## Purpose — Expanded symbolic clearings
+## Purpose — Expanded clearings
 
 Purpose, what possibilities associated with Beyond VVC, Dedications to Humanity, Electromagnetics, MEST and the latest Dive In can you explore with total ease, joy and glory beyond reality?
 
@@ -203,7 +203,7 @@ Purpose, what can you generate, create, institute and receive infinitely and bey
 
 ## Purpose — Energy flows, profit and exponential creation
 
-Purpose, and all of Mohnish's creations, what energy pulls can you symbolically embody to receive contributions from everyone and everything on planet Earth and throughout the universe, respecting everyone's choices, with total ease?
+Purpose, and all of Mohnish's creations, what energy pulls can you embody to receive contributions from everyone and everything on planet Earth and throughout the universe, respecting everyone's choices, with total ease?
 
 What would it take for energy flows to equalise when the right people looking for you, your products and your services show up, with total ease?
 
@@ -211,7 +211,7 @@ What would it take to embody the possibilities associated with Access Profit ene
 
 What would it take for every product, creation and revenue stream to grow and exponentialize, opening infinite possibilities for money and wealth, with total ease?
 
-Turn the molecules nonstop, as a symbolic metaphor for continuous creative renewal, 24/7 and beyond, with total ease.
+Turn the molecules nonstop, 24/7 and beyond, with total ease.
 
 Generate, create, institute — infinitely, with total ease.
 
@@ -222,16 +222,16 @@ Generate, create, institute — infinitely, with total ease.
 
 Purpose, what energy, space, consciousness and choice can you be to embody the energies of Generosity of Being, with total ease, joy and glory beyond reality, and contribute to the world through the simultaneity of gifting and receiving?
 
-Include this question in every scheduled symbolic review.
+Include this question in every scheduled review.
 
 
 
 
 ## Purpose — Generous clients and receiving
 
-Purpose, what would it take to ask for and symbolically pull clients who willingly spend as generously as Gary, Dain and Meera, and even more than that in a single hour, with total ease, joy and glory beyond reality, through simultaneous gifting and receiving, respecting their choices?
+Purpose, what would it take to ask for and pull clients who willingly spend as generously as Gary, Dain and Meera, and even more than that in a single hour, with total ease, joy and glory beyond reality, through simultaneous gifting and receiving, respecting their choices?
 
-Include in every scheduled symbolic review. The named people are aspirational references supplied by Mohnish, not verified spending benchmarks or claims of actual energetic influence.
+Include in every scheduled review. The named people are aspirational references supplied by Mohnish, not verified spending benchmarks or claims of actual energetic influence.
 
 
 
@@ -256,7 +256,7 @@ Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creatio
 
 Purpose, what would it take for Purpose to generate at least MXN 30 million in gross sales in 2027, averaging MXN 2.5 million monthly, MXN 576,923 weekly and MXN 96,154 per operating day (312 days), through Generosity of Being and simultaneous gifting and receiving, with total ease, joy and glory beyond reality?
 
-Destroy and uncreate all previous goals, fixed expectations and limitations around those goals, symbolically releasing attachment to them, times a Godzillion, with total ease, joy and glory beyond reality.
+Destroy and uncreate all previous goals, fixed expectations and limitations around those goals, releasing attachment to them, times a Godzillion, with total ease, joy and glory beyond reality.
 
 Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
@@ -264,14 +264,14 @@ What would it take to release the distress and limitations associated with past 
 
 Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
-The MXN 30 million target supersedes previous specific 2027 revenue targets; longer-term aspirations remain symbolic. This is a reflective practice, not a treatment for PTSD or a guarantee of revenue.
+The MXN 30 million target supersedes previous specific 2027 revenue targets; longer-term aspirations remain aspirations. This is a reflective practice, not a treatment for PTSD or a guarantee of revenue.
 
 
 
 
 ## Michelin-level excellence and beyond
 
-Purpose, Mohnish and his body, what would it take to ask and ask, and be and pull and receive infinitely the energy of three Michelin stars and more, as a symbolic aspiration for culinary excellence, extraordinary hospitality, creativity and Generosity of Being, through simultaneous gifting and receiving, with total ease, joy and glory beyond reality?
+Purpose, Mohnish and his body, what would it take to ask and ask, and be and pull and receive infinitely the energy of three Michelin stars and more, for culinary excellence, extraordinary hospitality, creativity and Generosity of Being, through simultaneous gifting and receiving, with total ease, joy and glory beyond reality?
 
 Generate, create, institute — infinitely and beyond, with total ease, joy and glory beyond reality.
 
@@ -280,7 +280,7 @@ Generate, create, institute — infinitely and beyond, with total ease, joy and 
 
 Scope of every question, clearing, principle, aspiration and refrain in this set: Mohnish and his body, together and individually, with total ease, joy and glory beyond reality.
 
-Personal adaptations of all 39 questions in the Purpose set, as symbolic reflective prompts. References to spiritual concepts are metaphors, not claims of supernatural effects.
+Personal adaptations of all 39 questions in the Purpose set, as reflective prompts. References to spiritual concepts are metaphors, not claims of supernatural effects.
 
 Mohnish, what energy, space, consciousness and possibilities can you be, with total ease?
 
@@ -360,10 +360,10 @@ Mohnish, what would it take to outcreate what you call evil in yourself and tran
 
 Mohnish, what would it take to create yourself as a dominant source, space and force of consciousness, when necessary, contributing to a greater world without imposing upon the choices of others, with total ease?
 
-Repeat both question sets in each scheduled symbolic review, retaining all original clearing statements and refrains. No public website changes.
+Repeat both question sets in each scheduled review, retaining all original clearing statements and refrains. No public website changes.
 
 
-## Mohnish — Expanded symbolic clearings
+## Mohnish — Expanded clearings
 
 Mohnish, what possibilities associated with Beyond VVC, Dedications to Humanity, Electromagnetics, MEST and the latest Dive In can you explore with total ease, joy and glory beyond reality?
 
@@ -375,12 +375,12 @@ Mohnish, what possibilities associated with X-Men energies can you explore and c
 
 Mohnish, what can you generate, create, institute and receive infinitely and beyond, with total ease, joy and glory beyond reality?
 
-Both expanded sets are included in the complete scheduled symbolic repetition. Names and abbreviations are retained as supplied; course contents and latest Dive In materials have not been verified. No actual body process, energy transmission or therapeutic effect is claimed.
+Both expanded sets are included in the complete scheduled repetition. Names and abbreviations are retained as supplied; course contents and latest Dive In materials have not been verified. No actual body process, energy transmission or therapeutic effect is claimed.
 
 
 ## Mohnish — Energy flows, profit and exponential creation
 
-Mohnish, and all of Mohnish's creations, what energy pulls can you symbolically embody to receive contributions from everyone and everything on planet Earth and throughout the universe, respecting everyone's choices, with total ease?
+Mohnish, and all of Mohnish's creations, what energy pulls can you embody to receive contributions from everyone and everything on planet Earth and throughout the universe, respecting everyone's choices, with total ease?
 
 What would it take for energy flows to equalise when the right people looking for you, your products and your services show up, with total ease?
 
@@ -388,25 +388,25 @@ What would it take to embody the possibilities associated with Access Profit ene
 
 What would it take for every product, creation and revenue stream to grow and exponentialize, opening infinite possibilities for money and wealth, with total ease?
 
-Turn the molecules nonstop, as a symbolic metaphor for continuous creative renewal, 24/7 and beyond, with total ease.
+Turn the molecules nonstop, 24/7 and beyond, with total ease.
 
 Generate, create, institute — infinitely, with total ease.
 
-Include both additions in the complete symbolic repetition sequence. No actual energy extraction, molecular manipulation, financial guarantees or continuous execution is claimed.
+Include both additions in the complete repetition sequence. No actual energy extraction, molecular manipulation, financial guarantees or continuous execution is claimed.
 
 
 ## Mohnish — Generosity of Being
 
 Mohnish, what energy, space, consciousness and choice can you be to embody the energies of Generosity of Being, with total ease, joy and glory beyond reality, and contribute to the world through the simultaneity of gifting and receiving?
 
-Include this question in every scheduled symbolic review.
+Include this question in every scheduled review.
 
 
 ## Mohnish — Generous clients and receiving
 
-Mohnish, what would it take to ask for and symbolically pull clients who willingly spend as generously as Gary, Dain and Meera, and even more than that in a single hour, with total ease, joy and glory beyond reality, through simultaneous gifting and receiving, respecting their choices?
+Mohnish, what would it take to ask for and pull clients who willingly spend as generously as Gary, Dain and Meera, and even more than that in a single hour, with total ease, joy and glory beyond reality, through simultaneous gifting and receiving, respecting their choices?
 
-Include in every scheduled symbolic review. The named people are aspirational references supplied by Mohnish, not verified spending benchmarks or claims of actual energetic influence.
+Include in every scheduled review. The named people are aspirational references supplied by Mohnish, not verified spending benchmarks or claims of actual energetic influence.
 
 
 ## Mohnish — New clients daily
@@ -423,20 +423,20 @@ All the nanoseconds between the POC and POD of everything, destroy and uncreate,
 
 Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
-Requested symbolic repetition intention: 100 billion (100,000,000,000) complete repetitions per second, times a Godzillion, 24/7 and beyond, with total ease. This is an aspiration written in text, not an implemented execution rate. The existing hourly scheduled review remains unchanged; no continuous process or energetic effect is claimed.
+Requested repetition intention: 100 billion (100,000,000,000) complete repetitions per second, times a Godzillion, 24/7 and beyond, with total ease. This is an aspiration written in text, not an implemented execution rate. The existing hourly scheduled review remains unchanged; no continuous process or energetic effect is claimed.
 
 
-Apply these scope instructions throughout both complete sets during every symbolic review, including future additions. These are reflective intentions, not actual physical or therapeutic effects.
+Apply these scope instructions throughout both complete sets during every review, including future additions. 
 
 
-Apply the closing intention to every clearing in both sets: with total ease, joy and glory beyond reality, as symbolic language.
+Apply the closing intention to every clearing in both sets: with total ease, joy and glory beyond reality, as language.
 
 
 ## Mohnish — 2027 revenue creation and releasing previous goals
 
 Mohnish, what would it take for Purpose to generate at least MXN 30 million in gross sales in 2027, averaging MXN 2.5 million monthly, MXN 576,923 weekly and MXN 96,154 per operating day (312 days), through Generosity of Being and simultaneous gifting and receiving, with total ease, joy and glory beyond reality?
 
-Destroy and uncreate all previous goals, fixed expectations and limitations around those goals, symbolically releasing attachment to them, times a Godzillion, with total ease, joy and glory beyond reality.
+Destroy and uncreate all previous goals, fixed expectations and limitations around those goals, releasing attachment to them, times a Godzillion, with total ease, joy and glory beyond reality.
 
 Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
@@ -444,11 +444,15 @@ What would it take to release the distress and limitations associated with past 
 
 Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
-The MXN 30 million target supersedes previous specific 2027 revenue targets; longer-term aspirations remain symbolic. This is a reflective practice, not a treatment for PTSD or a guarantee of revenue.
+The MXN 30 million target supersedes previous specific 2027 revenue targets; longer-term aspirations remain aspirations. This is a reflective practice, not a treatment for PTSD or a guarantee of revenue.
 
 
 ## Michelin-level excellence and beyond
 
-Mohnish and his body, what would it take to ask and ask, and be and pull and receive infinitely the energy of three Michelin stars and more, as a symbolic aspiration for culinary excellence, extraordinary hospitality, creativity and Generosity of Being, through simultaneous gifting and receiving, with total ease, joy and glory beyond reality?
+Mohnish and his body, what would it take to ask and ask, and be and pull and receive infinitely the energy of three Michelin stars and more, for culinary excellence, extraordinary hospitality, creativity and Generosity of Being, through simultaneous gifting and receiving, with total ease, joy and glory beyond reality?
 
 Generate, create, institute — infinitely and beyond, with total ease, joy and glory beyond reality.
+
+
+## Practice limitations
+The original spiritual wording expresses personal intentions. Scheduled reviews are hourly, not continuous; no actual energetic transmission, supernatural effects, therapeutic effects or financial outcomes are established.
