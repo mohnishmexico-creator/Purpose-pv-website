@@ -39,3 +39,16 @@ Source: https://www.accessconsciousness.com/en/about/how-it-works/10-keys/
 Choose from infinite possibilities; hold viewpoints lightly; live in ten-second increments; remain curious rather than fixed on answers; move beyond rigid forms and significance; release judgment and discrimination; remain free from drugs; create without competition; avoid attachment to stories; practise inclusion.
 
 These are symbolic reflective intentions, not operational policies, financial guarantees, or actual energetic transmissions. No public website changes.
+
+
+## Ten things asked for in consciousness — separate from the Ten Keys
+
+Paraphrased from publicly indexed copies of Access class materials (2020 COP and 2023 Body Class; not independently authenticated): unity without division; genuine justice; stewardship in partnership with Earth; principled public leadership; worldwide expansion of consciousness; possibilities beyond limitations; actualization of the nine processes referred to in the materials (meaning unverified); environmental awareness; joy in embodiment; riches and wealth for those willing to receive them.
+
+## Earth contribution
+
+Purpose, what contribution can you be to the Earth that would allow the Earth to balance itself?
+What energy, space, consciousness and choice can Purpose be to contribute to the Earth, its wellbeing and its regeneration?
+What would it take for the Earth and Purpose to be a mutual contribution to one another with total ease, joy and glory?
+
+These are symbolic intentions, not claims of actual energetic or environmental effects.
