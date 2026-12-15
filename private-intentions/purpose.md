@@ -182,6 +182,21 @@ Generate, create, institute — infinitely and beyond, with total ease, joy and 
 Include in the complete symbolic repetition sequence. These are metaphors for constructive personal and collective growth, not claims of evil, supernatural power or actual energetic transmission.
 
 
+
+
+## Purpose — Expanded symbolic clearings
+
+Purpose, what possibilities associated with Beyond VVC, Dedications to Humanity, Electromagnetics, MEST and the latest Dive In can you explore with total ease, joy and glory?
+
+Purpose, what would it take to broadband all relevant body processes, Bars, Abuse Hold, ESL, ESSE, TTTA, TTTE, RRFY, BYCW and their associated energies with total ease?
+
+Purpose, what would it take to be an infinite being and embrace infinite possibilities across all time, space, dimensions, realities and bodies with total ease?
+
+Purpose, what possibilities associated with X-Men energies can you explore and contribute to creating a greater world?
+
+Purpose, what can you generate, create, institute and receive infinitely and beyond, with total ease, joy and glory?
+
+
 # Mohnish — Clearings (second set)
 
 Personal adaptations of all 39 questions in the Purpose set, as symbolic reflective prompts. References to spiritual concepts are metaphors, not claims of supernatural effects.
@@ -265,3 +280,18 @@ Mohnish, what would it take to outcreate what you call evil in yourself and tran
 Mohnish, what would it take to create yourself as a dominant source, space and force of consciousness, when necessary, contributing to a greater world without imposing upon the choices of others?
 
 Repeat both question sets in each scheduled symbolic review, retaining all original clearing statements and refrains. No public website changes.
+
+
+## Mohnish — Expanded symbolic clearings
+
+Mohnish, what possibilities associated with Beyond VVC, Dedications to Humanity, Electromagnetics, MEST and the latest Dive In can you explore with total ease, joy and glory?
+
+Mohnish, what would it take to broadband all relevant body processes, Bars, Abuse Hold, ESL, ESSE, TTTA, TTTE, RRFY, BYCW and their associated energies with total ease?
+
+Mohnish, what would it take to be an infinite being and embrace infinite possibilities across all time, space, dimensions, realities and bodies with total ease?
+
+Mohnish, what possibilities associated with X-Men energies can you explore and contribute to creating a greater world?
+
+Mohnish, what can you generate, create, institute and receive infinitely and beyond, with total ease, joy and glory?
+
+Both expanded sets are included in the complete scheduled symbolic repetition. Names and abbreviations are retained as supplied; course contents and latest Dive In materials have not been verified. No actual body process, energy transmission or therapeutic effect is claimed.
