@@ -107,6 +107,17 @@
         "SEO",
         "GEO"
       ]
+    },
+    {
+      "name": "Visit Puerto Vallarta – Official restaurant directory (Spanish)",
+      "url": "https://visitapuertovallarta.com.mx/directorio/restaurantes",
+      "category": "Official destination tourism directory",
+      "status": "Verified 2026-12-15: Purpose Indian Kitchen & Catering listed at Roma 193, Versalles, Puerto Vallarta; website and Instagram links displayed; exact outbound target and English directory listing pending verification; logo replacement requested",
+      "monitor": [
+        "SEO",
+        "GEO"
+      ],
+      "verified_date": "2026-12-15"
     }
   ]
 }
