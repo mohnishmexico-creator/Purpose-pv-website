@@ -97,3 +97,14 @@ What can Purpose contribute to the expansion of consciousness, and what can Purp
 What communion, oneness and infinite possibilities can Purpose choose beyond everything we have ever imagined?
 
 These are symbolic intentions, not claims of energetic transmission or participation by the named individuals.
+
+
+## Wealth aspiration
+
+Purpose, your main job is to contribute to Mohnish becoming the dirty, rotten billionaire he truly desires to be, for all eternity, with total ease, joy and glory.
+
+What would it take to actualize this possibility beyond all expectations, projections, conclusions and limitations?
+
+Everything that doesn't allow that, destroy and uncreate it all. POD and POC.
+
+Symbolic aspiration, not a financial guarantee or actual energetic transmission.
