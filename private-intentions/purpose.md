@@ -151,8 +151,12 @@ Include this in the complete symbolic repetition sequence. This refers to releas
 
 ## Chaos and creation
 
-Purpose, what energy of creative chaos can you embody to generate so much money that this place bleeds and hemorrhages money, creating so much money that Mohnish doesn't even know what to do with it?
+Purpose, what energy of creative and generative chaos can you embody to generate so much money that this place bleeds and hemorrhages money, creating so much money that Mohnish doesn't even know what to do with it?
 
 What possibilities for creation, wealth and receiving can emerge beyond all predictable outcomes, with total ease, joy and glory?
+
+Purpose, let Mohnish know what you need next through practical insights, observations and opportunities.
+
+Generate, create, institute — infinitely.
 
 Include these questions in the complete symbolic repetition sequence. Chaos here is a metaphor for creative possibilities, not disruption of operations or a guarantee of financial outcomes.
