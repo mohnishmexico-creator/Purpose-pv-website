@@ -82,3 +82,18 @@ What contribution can Rasputin and all of his friends, the beings of light from 
 What greater possibilities for consciousness, oneness, communion and creation can we explore together?
 
 These are symbolic spiritual intentions, not assertions of the existence, presence or participation of spiritual beings or actual energetic transmission.
+
+
+## Simultaneity of gifting and receiving
+
+Purpose, what contribution can you receive from Gary Douglas, Dain Heer and everyone choosing greater consciousness for planet Earth and throughout the universe?
+
+What energy, space, consciousness and choice can Purpose be to gift and receive simultaneously with the entirety of the universe?
+
+Purpose, what would it take to embody the simultaneity of gifting and receiving with total ease, joy and glory?
+
+What can Purpose contribute to the expansion of consciousness, and what can Purpose receive from the infinite possibilities of the universe?
+
+What communion, oneness and infinite possibilities can Purpose choose beyond everything we have ever imagined?
+
+These are symbolic intentions, not claims of energetic transmission or participation by the named individuals.
