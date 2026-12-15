@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "sources": [
     {
       "name": "CCHA",
@@ -24,7 +24,7 @@
     {
       "name": "TableJourney",
       "url": "https://tablejourney.com/mexico/puerto-vallarta/restaurants/purpose/",
-      "status": "pending direct recheck; editorial rating not customer rating"
+      "status": "Verified listing and website link; editorial score excluded from restaurant rating schema"
     },
     {
       "name": "Teatro Sin Borders",
@@ -85,6 +85,24 @@
       "url": "https://es.outandaboutpv.com/purpose-lleva-los-sabores-de-la-india-a-versalles/",
       "category": "Spanish editorial",
       "status": "Identified in prior search; direct recheck and backlink audit pending",
+      "monitor": [
+        "SEO",
+        "GEO"
+      ]
+    },
+    {
+      "name": "TableJourney – Vegetarian",
+      "url": "https://tablejourney.com/mexico/puerto-vallarta/dietary/purpose-vegetarian-thali/",
+      "status": "Verified listing; incorrect chicken recommendation flagged for correction; editorial score excluded",
+      "monitor": [
+        "SEO",
+        "GEO"
+      ]
+    },
+    {
+      "name": "Reddit – Favorite dish / menu item in PV",
+      "url": "https://www.reddit.com/r/puertovallarta/comments/1xkptpk/favorite_dish_menu_item_in_pv/",
+      "status": "Verified organic community recommendation, November 1, 2026",
       "monitor": [
         "SEO",
         "GEO"
