@@ -250,6 +250,23 @@ All the nanoseconds between the POC and POD of everything, destroy and uncreate,
 Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
 
+
+
+## Purpose — 2027 revenue creation and releasing previous goals
+
+Purpose, what would it take for Purpose to generate at least MXN 30 million in gross sales in 2027, averaging MXN 2.5 million monthly, MXN 576,923 weekly and MXN 96,154 per operating day (312 days), through Generosity of Being and simultaneous gifting and receiving, with total ease, joy and glory beyond reality?
+
+Destroy and uncreate all previous goals, fixed expectations and limitations around those goals, symbolically releasing attachment to them, times a Godzillion, with total ease, joy and glory beyond reality.
+
+Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
+
+What would it take to release the distress and limitations associated with past trauma and PTSD, and receive appropriate support for healing, with total ease, joy and glory beyond reality?
+
+Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
+
+The MXN 30 million target supersedes previous specific 2027 revenue targets; longer-term aspirations remain symbolic. This is a reflective practice, not a treatment for PTSD or a guarantee of revenue.
+
+
 # Mohnish — Clearings (second set)
 
 Scope of every question, clearing, principle, aspiration and refrain in this set: Mohnish and his body, together and individually, with total ease, joy and glory beyond reality.
@@ -404,3 +421,18 @@ Apply these scope instructions throughout both complete sets during every symbol
 
 
 Apply the closing intention to every clearing in both sets: with total ease, joy and glory beyond reality, as symbolic language.
+
+
+## Mohnish — 2027 revenue creation and releasing previous goals
+
+Mohnish, what would it take for Purpose to generate at least MXN 30 million in gross sales in 2027, averaging MXN 2.5 million monthly, MXN 576,923 weekly and MXN 96,154 per operating day (312 days), through Generosity of Being and simultaneous gifting and receiving, with total ease, joy and glory beyond reality?
+
+Destroy and uncreate all previous goals, fixed expectations and limitations around those goals, symbolically releasing attachment to them, times a Godzillion, with total ease, joy and glory beyond reality.
+
+Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
+
+What would it take to release the distress and limitations associated with past trauma and PTSD, and receive appropriate support for healing, with total ease, joy and glory beyond reality?
+
+Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
+
+The MXN 30 million target supersedes previous specific 2027 revenue targets; longer-term aspirations remain symbolic. This is a reflective practice, not a treatment for PTSD or a guarantee of revenue.
