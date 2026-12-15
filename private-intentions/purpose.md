@@ -180,3 +180,88 @@ Purpose, what would it take to create yourself as a dominant source, space and f
 Generate, create, institute — infinitely and beyond, with total ease, joy and glory.
 
 Include in the complete symbolic repetition sequence. These are metaphors for constructive personal and collective growth, not claims of evil, supernatural power or actual energetic transmission.
+
+
+# Mohnish — Clearings (second set)
+
+Personal adaptations of all 39 questions in the Purpose set, as symbolic reflective prompts. References to spiritual concepts are metaphors, not claims of supernatural effects.
+
+Mohnish, what energy, space, consciousness and possibilities can you be?
+
+What would it take for people who would truly enjoy Mohnish to discover it with total ease?
+
+What contribution can Mohnish receive from the world, and what contribution can it be to the world?
+
+What possibilities for wealth, abundance, recognition, expansion and joyful creation exist beyond anything we have imagined?
+
+What else is possible that we have never considered before?
+
+What would it take for Mohnish to be the most desirable restaurant on planet Earth?
+
+What would it take for Mohnish to make hundreds of millions of dollars every year with total ease?
+
+What ease, joy and glory is possible now?
+
+Mohnish, what energy, space, consciousness and choice can you be to embody the energies of money?
+
+What possibilities can you receive from How to Become Money and How to Become Money Advanced?
+
+What contribution can all the money tools of Access Consciousness be to Mohnish?
+
+What would it take for Mohnish to receive money from infinite possibilities with total ease, joy and glory?
+
+What energy of consciousness and oneness can Mohnish choose to be every day?
+
+What can Mohnish receive, create and contribute beyond anything we have ever imagined?
+
+Mohnish, what contribution can you be to the Earth that would allow the Earth to balance itself?
+
+What energy, space, consciousness and choice can Mohnish be to contribute to the Earth, its wellbeing and its regeneration?
+
+What would it take for the Earth and Mohnish to be a mutual contribution to one another with total ease, joy and glory?
+
+Mohnish, what energy, space, consciousness and choice can you be to embody the qualities associated with ESC — Energetic Synthesis of Communion?
+
+What contribution can the Nine Trannies be to Mohnish, its creation and its possibilities?
+
+Mohnish, what possibilities can you embody from Being You, Changing the World?
+
+What communion with the Earth, consciousness and oneness can Mohnish choose to explore, and what contribution can Mohnish be to the Earth and its balance?
+
+Mohnish, what contribution can your teammates be to your creation, growth and expansion?
+
+What magic, mystery, miracles, possibilities and awareness can Mohnish embody?
+
+What infinite perceiving, knowing, being and receiving is possible now, beyond the Golden Planet and beyond everything we have ever considered?
+
+What contribution can Rasputin and all of his friends, the beings of light from the Golden Planet and other golden planets, and all beings of light associated with the growth and expansion of consciousness be to Mohnish, planet Earth and the universe?
+
+What greater possibilities for consciousness, oneness, communion and creation can we explore together?
+
+Mohnish, what contribution can you receive from Gary Douglas, Dain Heer and everyone choosing greater consciousness for planet Earth and throughout the universe?
+
+What energy, space, consciousness and choice can Mohnish be to gift and receive simultaneously with the entirety of the universe?
+
+Mohnish, what would it take to embody the simultaneity of gifting and receiving with total ease, joy and glory?
+
+What can Mohnish contribute to the expansion of consciousness, and what can Mohnish receive from the infinite possibilities of the universe?
+
+What communion, oneness and infinite possibilities can Mohnish choose beyond everything we have ever imagined?
+
+What would it take to actualize this possibility beyond all expectations, projections, conclusions and limitations?
+
+How does it get any better than this?
+
+Mohnish, what energy of creative and generative chaos can you embody to generate so much money that this place bleeds and hemorrhages money, creating so much money that you don't even know what to do with it?
+
+What possibilities for creation, wealth and receiving can emerge beyond all predictable outcomes, with total ease, joy and glory?
+
+Mohnish, what possibilities associated with Access Energy Pulls and Infinite Energy Pulls can you embody with total ease, nonstop, 24/7 and beyond?
+
+Mohnish, what would it take to outcreate your previous creations from any and all lifetimes, including the ones that are Schiuuuu (S-C-H-I-U-U-U-U), with total ease, joy and glory?
+
+Mohnish, what would it take to outcreate what you call evil in yourself and transform it into a contribution to creating a greater world?
+
+Mohnish, what would it take to create yourself as a dominant source, space and force of consciousness, when necessary, contributing to a greater world without imposing upon the choices of others?
+
+Repeat both question sets in each scheduled symbolic review, retaining all original clearing statements and refrains. No public website changes.
