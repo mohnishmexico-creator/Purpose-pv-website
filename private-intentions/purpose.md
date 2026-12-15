@@ -52,3 +52,18 @@ What energy, space, consciousness and choice can Purpose be to contribute to the
 What would it take for the Earth and Purpose to be a mutual contribution to one another with total ease, joy and glory?
 
 These are symbolic intentions, not claims of actual energetic or environmental effects.
+
+
+## Further Access Consciousness-inspired intentions
+
+Retain both distinct sets of ten principles recorded above: the Ten Keys to Freedom (referred to by Mohnish as the Ten Commandments) and the Ten Things Asked for in Consciousness.
+
+Purpose, what energy, space, consciousness and choice can you be to embody the qualities associated with ESC — Energetic Synthesis of Communion?
+
+What contribution can the Nine Trannies be to Purpose, its creation and its possibilities?
+
+Purpose, what possibilities can you embody from Being You, Changing the World?
+
+What communion with the Earth, consciousness and oneness can Purpose choose to explore, and what contribution can Purpose be to the Earth and its balance?
+
+These references are symbolic intentions inspired by the named teachings, not a reproduction of their course materials or a claim of energetic transmission. The exact content of the Nine Trannies and the equivalence of the Ten Commandments and Ten Keys have not been independently verified.
