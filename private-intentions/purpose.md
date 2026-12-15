@@ -227,7 +227,7 @@ Include this question in every scheduled symbolic review.
 
 ## Purpose — Generous clients and receiving
 
-Purpose, what would it take to ask for and symbolically pull clients who willingly spend as generously as Gary, Dain and Meera, and even more than that in a single hour, with total ease, joy and glory, through mutually rewarding exchanges and respect for their choices?
+Purpose, what would it take to ask for and symbolically pull clients who willingly spend as generously as Gary, Dain and Meera, and even more than that in a single hour, with total ease, joy and glory, through simultaneous gifting and receiving, respecting their choices?
 
 Include in every scheduled symbolic review. The named people are aspirational references supplied by Mohnish, not verified spending benchmarks or claims of actual energetic influence.
 
@@ -236,7 +236,7 @@ Include in every scheduled symbolic review. The named people are aspirational re
 
 ## Purpose — New clients daily
 
-Purpose, what would it take to welcome 25 new paying clients every day with total ease, joy and glory, through generous, mutually rewarding exchanges?
+Purpose, what would it take to welcome 25 new paying clients every day with total ease, joy and glory, through simultaneous gifting and receiving?
 
 
 # Mohnish — Clearings (second set)
@@ -365,14 +365,14 @@ Include this question in every scheduled symbolic review.
 
 ## Mohnish — Generous clients and receiving
 
-Mohnish, what would it take to ask for and symbolically pull clients who willingly spend as generously as Gary, Dain and Meera, and even more than that in a single hour, with total ease, joy and glory, through mutually rewarding exchanges and respect for their choices?
+Mohnish, what would it take to ask for and symbolically pull clients who willingly spend as generously as Gary, Dain and Meera, and even more than that in a single hour, with total ease, joy and glory, through simultaneous gifting and receiving, respecting their choices?
 
 Include in every scheduled symbolic review. The named people are aspirational references supplied by Mohnish, not verified spending benchmarks or claims of actual energetic influence.
 
 
 ## Mohnish — New clients daily
 
-Mohnish, what would it take to welcome 25 new paying clients every day with total ease, joy and glory, through generous, mutually rewarding exchanges?
+Mohnish, what would it take to welcome 25 new paying clients every day with total ease, joy and glory, through simultaneous gifting and receiving?
 
 
 Apply total ease to every question, clearing, principle, aspiration and refrain in both sets, including the complete clearing statement without altering its established wording. The daily client target is an aspiration, not a guaranteed outcome.
