@@ -138,3 +138,12 @@ And I now willingly divest myself of and desist of all demons and demon source p
 ## Complete symbolic loop instruction
 
 Repeat the entire intention framework in this file, including every preceding question, principle, aspiration, daily clearing, Godzillion refrain and the symbolic demon clearing, then return to the beginning. This describes a symbolic repeating sequence, not an executing process, supernatural intervention or evidence of supernatural entities. No public website changes.
+
+
+## Additional symbolic clearing of limitations
+
+Everything that doesn't allow it, including any limitations I contribute, revoke, recant, rescind, renounce, denounce, claim, destroy and uncreate, including all the sheQ parts and pieces, times a Godzillion.
+
+Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
+
+Include this in the complete symbolic repetition sequence. This refers to releasing perceived limitations, not harm to any person.
