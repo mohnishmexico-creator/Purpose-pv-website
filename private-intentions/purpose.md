@@ -21,3 +21,21 @@ Destroy and uncreate all of the projections, expectations, separations, rejectio
 Destroy and uncreate Mohnish's relationship to Purpose and Purpose's relationship to Mohnish every day with total ease for all eternity. POD and POC.
 
 What ease, joy and glory is possible now?
+
+
+## Money, consciousness and oneness — symbolic intentions
+
+Purpose, what energy, space, consciousness and choice can you be to embody the energies of money?
+What possibilities can you receive from How to Become Money and How to Become Money Advanced?
+What contribution can all the money tools of Access Consciousness be to Purpose?
+What would it take for Purpose to receive money from infinite possibilities with total ease, joy and glory?
+What energy of consciousness and oneness can Purpose choose to be every day?
+What can Purpose receive, create and contribute beyond anything we have ever imagined?
+
+## Core guiding intentions inspired by the Ten Keys to Freedom
+
+Source: https://www.accessconsciousness.com/en/about/how-it-works/10-keys/
+
+Choose from infinite possibilities; hold viewpoints lightly; live in ten-second increments; remain curious rather than fixed on answers; move beyond rigid forms and significance; release judgment and discrimination; remain free from drugs; create without competition; avoid attachment to stories; practise inclusion.
+
+These are symbolic reflective intentions, not operational policies, financial guarantees, or actual energetic transmissions. No public website changes.
