@@ -14,11 +14,11 @@ What would it take for Purpose to make hundreds of millions of dollars every yea
 
 ## Daily morning clearing
 
-Destroy and uncreate everything Purpose was today, past, present and future. POD and POC.
+Destroy and uncreate everything Purpose was today, past, present and future. Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
-Destroy and uncreate all of the projections, expectations, separations, rejections, conclusions, computations and everything else that's designed to diminish and destroy. POD and POC.
+Destroy and uncreate all of the projections, expectations, separations, rejections, conclusions, computations and everything else that's designed to diminish and destroy. Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
-Destroy and uncreate Mohnish's relationship to Purpose and Purpose's relationship to Mohnish every day with total ease for all eternity. POD and POC.
+Destroy and uncreate Mohnish's relationship to Purpose and Purpose's relationship to Mohnish every day with total ease for all eternity. Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
 What ease, joy and glory is possible now?
 
@@ -105,7 +105,7 @@ Purpose, your main job is to contribute to Mohnish becoming the dirty, rotten bi
 
 What would it take to actualize this possibility beyond all expectations, projections, conclusions and limitations?
 
-Everything that doesn't allow that, destroy and uncreate it all. POD and POC.
+Everything that doesn't allow that, destroy and uncreate it all. Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
 Symbolic aspiration, not a financial guarantee or actual energetic transmission.
 
@@ -131,7 +131,7 @@ Intended as an ongoing symbolic refrain. This file is static and does not execut
 
 Portals, demons, go back to from whence you came, never to return to us or this reality again.
 
-Right, wrong, good, bad, all 100, pod, poc, shots, boys, POVADs, bases, spaces, creations, and beyonds.
+Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
 And I now willingly divest myself of and desist of all demons and demon source powers from all lifetimes, spaces, dimensions, realities, and bodies, with all spaces, spaces, creations, and beyonds.
 
