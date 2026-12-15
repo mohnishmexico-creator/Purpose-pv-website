@@ -223,6 +223,15 @@ Purpose, what energy, space, consciousness and choice can you be to embody the e
 Include this question in every scheduled symbolic review.
 
 
+
+
+## Purpose — Generous clients and receiving
+
+Purpose, what would it take to ask for and symbolically pull clients who willingly spend as generously as Gary, Dain and Meera, and even more than that in a single hour, with total ease, joy and glory, through mutually rewarding exchanges and respect for their choices?
+
+Include in every scheduled symbolic review. The named people are aspirational references supplied by Mohnish, not verified spending benchmarks or claims of actual energetic influence.
+
+
 # Mohnish — Clearings (second set)
 
 Personal adaptations of all 39 questions in the Purpose set, as symbolic reflective prompts. References to spiritual concepts are metaphors, not claims of supernatural effects.
@@ -345,3 +354,10 @@ Include both additions in the complete symbolic repetition sequence. No actual e
 Mohnish, what energy, space, consciousness and choice can you be to embody the energies of Generosity of Being, with total ease, joy and glory, and contribute to the world through the simultaneity of gifting and receiving?
 
 Include this question in every scheduled symbolic review.
+
+
+## Mohnish — Generous clients and receiving
+
+Mohnish, what would it take to ask for and symbolically pull clients who willingly spend as generously as Gary, Dain and Meera, and even more than that in a single hour, with total ease, joy and glory, through mutually rewarding exchanges and respect for their choices?
+
+Include in every scheduled symbolic review. The named people are aspirational references supplied by Mohnish, not verified spending benchmarks or claims of actual energetic influence.
