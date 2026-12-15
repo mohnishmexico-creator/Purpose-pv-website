@@ -173,7 +173,7 @@ Include these in every repetition of the complete symbolic Clearings framework. 
 
 ## Transformation and constructive creation
 
-Purpose, what would it take to transform and utilize even the shadow aspects of Mohnish to create a greater world?
+Purpose, what would it take to outcreate the evil of me, Mohnish, and transform what I call evil into a contribution to creating a greater world?
 
 Purpose, what would it take to create yourself as a dominant source, space and force of consciousness, when necessary, contributing to a greater world without imposing upon the choices of others?
 
