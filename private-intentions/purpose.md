@@ -162,9 +162,9 @@ Generate, create, institute — infinitely.
 Include these questions in the complete symbolic repetition sequence. Chaos here is a metaphor for creative possibilities, not disruption of operations or a guarantee of financial outcomes.
 
 
-## Infinite Energy Pulse and outcreation
+## Infinite Energy Pulls and outcreation
 
-Purpose, what possibilities associated with Access Energy Pulse and Infinite Energy Pulse can you embody with total ease, nonstop, 24/7 and beyond?
+Purpose, what possibilities associated with Access Energy Pulls and Infinite Energy Pulls can you embody with total ease, nonstop, 24/7 and beyond?
 
 Purpose, what would it take to outcreate me, Mohnish, from any and all lifetimes, including the ones that are Schiuuuu (S-C-H-I-U-U-U-U), with total ease, joy and glory?
 
