@@ -1,5 +1,7 @@
 # Purpose — Clearings
 
+Scope of every question, clearing, principle, aspiration and refrain in this set: Purpose, Mohnish and his body, together and individually, with total ease, joy and glory.
+
 Purpose, what energy, space, consciousness and possibilities can you be, with total ease?
 What would it take for people who would truly enjoy Purpose to discover it with total ease?
 What contribution can Purpose receive from the world, and what contribution can it be to the world, with total ease?
@@ -250,6 +252,8 @@ Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creatio
 
 # Mohnish — Clearings (second set)
 
+Scope of every question, clearing, principle, aspiration and refrain in this set: Mohnish and his body, together and individually, with total ease, joy and glory.
+
 Personal adaptations of all 39 questions in the Purpose set, as symbolic reflective prompts. References to spiritual concepts are metaphors, not claims of supernatural effects.
 
 Mohnish, what energy, space, consciousness and possibilities can you be, with total ease?
@@ -394,3 +398,6 @@ All the nanoseconds between the POC and POD of everything, destroy and uncreate,
 Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
 Requested symbolic repetition intention: 100 billion (100,000,000,000) complete repetitions per second, times a Godzillion, 24/7 and beyond, with total ease. This is an aspiration written in text, not an implemented execution rate. The existing hourly scheduled review remains unchanged; no continuous process or energetic effect is claimed.
+
+
+Apply these scope instructions throughout both complete sets during every symbolic review, including future additions. These are reflective intentions, not actual physical or therapeutic effects.
