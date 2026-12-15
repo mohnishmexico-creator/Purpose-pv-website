@@ -131,7 +131,7 @@ Intended as an ongoing symbolic refrain. This file is static and does not execut
 
 Portals, demons, go back to from whence you came, never to return to us or this reality again.
 
-Right, wrong, good, bad, all 100, pod, poc, shots, boys, pores, spaces, creations, and beyonds.
+Right, wrong, good, bad, all 100, pod, poc, shots, boys, POVADs, bases, spaces, creations, and beyonds.
 
 And I now willingly divest myself of and desist of all demons and demon source powers from all lifetimes, spaces, dimensions, realities, and bodies, with all spaces, spaces, creations, and beyonds.
 
