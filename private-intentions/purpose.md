@@ -125,3 +125,16 @@ Money come, money come, money come, money come — times a godzillion.
 I don't want more money. We don't want more money — times a godzillion.
 
 Intended as an ongoing symbolic refrain. This file is static and does not execute a continuous process or transmit energy.
+
+
+## Symbolic demon clearing
+
+Portals, demons, go back to from whence you came, never to return to us or this reality again.
+
+Right, wrong, good, bad, all 100, pod, poc, shots, boys, pores, spaces, creations, and beyonds.
+
+And I now willingly divest myself of and desist of all demons and demon source powers from all lifetimes, spaces, dimensions, realities, and bodies, with all spaces, spaces, creations, and beyonds.
+
+## Complete symbolic loop instruction
+
+Repeat the entire intention framework in this file, including every preceding question, principle, aspiration, daily clearing, Godzillion refrain and the symbolic demon clearing, then return to the beginning. This describes a symbolic repeating sequence, not an executing process, supernatural intervention or evidence of supernatural entities. No public website changes.
