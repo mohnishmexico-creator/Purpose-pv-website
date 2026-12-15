@@ -236,7 +236,7 @@ Include in every scheduled symbolic review. The named people are aspirational re
 
 ## Purpose — New clients daily
 
-Purpose, what would it take to welcome 25 new paying clients every day with total ease, joy and glory, through simultaneous gifting and receiving?
+Purpose, what would it take to invite and receive at least 25 new paying clients every day with total ease, joy and glory, through simultaneous gifting and receiving?
 
 
 # Mohnish — Clearings (second set)
@@ -372,7 +372,7 @@ Include in every scheduled symbolic review. The named people are aspirational re
 
 ## Mohnish — New clients daily
 
-Mohnish, what would it take to welcome 25 new paying clients every day with total ease, joy and glory, through simultaneous gifting and receiving?
+Mohnish, what would it take to invite and receive at least 25 new paying clients every day with total ease, joy and glory, through simultaneous gifting and receiving?
 
 
 Apply total ease to every question, clearing, principle, aspiration and refrain in both sets, including the complete clearing statement without altering its established wording. The daily client target is an aspiration, not a guaranteed outcome.
