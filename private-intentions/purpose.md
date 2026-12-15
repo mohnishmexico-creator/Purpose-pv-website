@@ -142,7 +142,7 @@ Repeat the entire intention framework in this file, including every preceding qu
 
 ## Additional symbolic clearing of limitations
 
-Everything that doesn't allow it, including any limitations I contribute, revoke, recant, rescind, renounce, denounce, claim, destroy and uncreate, including all the sheQ parts and pieces, times a Godzillion.
+Everything that doesn't allow it, including any limitations I contribute, revoke, recant, rescind, renounce, denounce, reclaim, destroy and uncreate, including all the Shicuuuu parts and pieces, times a Godzillion.
 
 Right, wrong, good, bad, all 100, POC, POD, shorts, boys, POVADs, bases, creations and beyonds.
 
