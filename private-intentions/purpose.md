@@ -108,3 +108,20 @@ What would it take to actualize this possibility beyond all expectations, projec
 Everything that doesn't allow that, destroy and uncreate it all. POD and POC.
 
 Symbolic aspiration, not a financial guarantee or actual energetic transmission.
+
+
+## Continuous symbolic intention loop
+
+How does it get any better than this?
+
+All of life comes to us with ease, joy and glory.
+
+Everything is the opposite of what it appears to be.
+
+Nothing is the opposite of what it appears to be.
+
+Money come, money come, money come, money come — times a gazillion.
+
+I don't want more money. We don't want more money — times a gazillion.
+
+Intended as an ongoing symbolic refrain. This file is static and does not execute a continuous process or transmit energy.
