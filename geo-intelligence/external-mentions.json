@@ -49,6 +49,46 @@
       "name": "Find Me Gluten Free",
       "status": "Live reported by owner; exact listing URL supplied; website integration committed; independent listing details and backlink verification pending",
       "url": "https://www.findmeglutenfree.com/biz/purpose-pv/5903291494825984"
+    },
+    {
+      "name": "Wanderlog",
+      "url": "https://wanderlog.com/place/details/20640211/purpose-pv",
+      "category": "travel directory",
+      "status": "Identified in prior search; direct recheck and backlink audit pending",
+      "monitor": [
+        "SEO",
+        "GEO"
+      ]
+    },
+    {
+      "name": "Vallarta Pro",
+      "url": "https://vallarta.pro/places/1df37eff0f8894e6",
+      "category": "local directory",
+      "status": "Identified in prior search; direct recheck and backlink audit pending",
+      "monitor": [
+        "SEO",
+        "GEO"
+      ]
+    },
+    {
+      "name": "Tu Ciudad Hoy",
+      "url": "https://tuciudadhoy.com/giros/comer-y-beber/restaurantes-indios",
+      "category": "Spanish category directory",
+      "status": "Identified in prior search; direct recheck and backlink audit pending",
+      "monitor": [
+        "SEO",
+        "GEO"
+      ]
+    },
+    {
+      "name": "Out & About PV (Spanish)",
+      "url": "https://es.outandaboutpv.com/purpose-lleva-los-sabores-de-la-india-a-versalles/",
+      "category": "Spanish editorial",
+      "status": "Identified in prior search; direct recheck and backlink audit pending",
+      "monitor": [
+        "SEO",
+        "GEO"
+      ]
     }
   ]
 }
