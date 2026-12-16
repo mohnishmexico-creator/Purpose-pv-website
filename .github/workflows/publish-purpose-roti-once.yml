@@ -39,14 +39,14 @@ jobs:
         if: steps.window.outputs.allowed == 'true'
         id: publish
         env:
-          STAGED_COMMIT: 5deb641f0ebaae04456eec5ba15e997a6c53b546
+          STAGED_COMMIT: 7fc9a823c52ed5e46c0a906038d3197c353a0c21
           BASE_COMMIT: 215de7bdc3dd7fe17997a2505a4858719668483a
         shell: bash
         run: |
           set -euo pipefail
-          git fetch origin main menu-roti-2026-12-15
+          git fetch origin main menu-roti-food-only-2026-12-15
           git checkout -B main origin/main
-          test "$(git rev-parse origin/menu-roti-2026-12-15)" = "$STAGED_COMMIT"
+          test "$(git rev-parse origin/menu-roti-food-only-2026-12-15)" = "$STAGED_COMMIT"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if git log --format=%B --grep="cherry picked from commit $STAGED_COMMIT" -n 1 | grep -q "$STAGED_COMMIT"; then
@@ -92,8 +92,8 @@ jobs:
           grep -Eq 'Tandoori Roti con mantequilla.{0,65}\$110' /tmp/purpose-menu-es.html
           curl -fsSL --retry 4 "https://purposepv.com/PurposePV_Menu.pdf?roti=20261215" > /tmp/purpose-menu-en.pdf
           curl -fsSL --retry 4 "https://purposepv.com/PurposePV_Menu_ES.pdf?roti=20261215" > /tmp/purpose-menu-es.pdf
-          test "$(git hash-object /tmp/purpose-menu-en.pdf)" = "9a9609b462078e9b489f201e8845c1362b168f02"
-          test "$(git hash-object /tmp/purpose-menu-es.pdf)" = "41a3b763ef88f9b6f2b5709ba918302065a557e9"
+          test "$(git hash-object /tmp/purpose-menu-en.pdf)" = "c82e0871acfe05f573e8a96d2819b855ee1943a2"
+          test "$(git hash-object /tmp/purpose-menu-es.pdf)" = "419c3a6efdc5c4c871201622ebf9cee12bc1aa1b"
       - name: Disable this one-time scheduling workflow after verified success
         if: steps.window.outputs.allowed == 'true'
         env:
