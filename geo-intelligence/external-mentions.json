@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "sources": [
     {
       "name": "CCHA",
@@ -118,6 +118,17 @@
         "GEO"
       ],
       "verified_date": "2026-12-15"
+    },
+    {
+      "name": "TableJourney – A Thursday off the beach",
+      "url": "https://tablejourney.com/mexico/puerto-vallarta/itineraries/",
+      "category": "Tourist dining itinerary",
+      "status": "Verified 2026-12-17: recommends Thali Thursday at Purpose as the evening stop in a one-day itinerary away from the beachfront; identifies Roma 193 in Versalles and Chef Mohnish Malhotra from New Delhi. Same publisher as the existing restaurant and vegetarian listings; not a new independent publisher. Itinerary score excluded from restaurant rating schema; direct backlink from itinerary pending verification.",
+      "monitor": [
+        "SEO",
+        "GEO"
+      ],
+      "verified_date": "2026-12-17"
     }
   ]
 }
