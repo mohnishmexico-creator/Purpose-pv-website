@@ -8,9 +8,9 @@
   <url><loc>https://purposepv.com/bebidas</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://purposepv.com/private-events</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://purposepv.com/eventos-privados</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://purposepv.com/punta-mita-indian-food</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://purposepv.com/bahia-de-banderas-indian-restaurant</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://purposepv.com/nuevo-nayarit-indian-food</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://purposepv.com/punta-mita-indian-food</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://purposepv.com/bahia-de-banderas-indian-restaurant</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://purposepv.com/nuevo-nayarit-indian-food</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://purposepv.com/stories/</loc></url>
   <url><loc>https://purposepv.com/stories/indian-catering/</loc></url>
   <url><loc>https://purposepv.com/stories/thali-thursday/</loc></url>
@@ -27,4 +27,6 @@
   <url><loc>https://purposepv.com/es/comida-sin-gluten/</loc></url>
 <url><loc>https://purposepv.com/stories/hyatt-ziva-catering/</loc></url>
 <url><loc>https://purposepv.com/es/historias/catering-hyatt-ziva/</loc></url>
+  <url><loc>https://purposepv.com/halal-food-puerto-vallarta/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://purposepv.com/es/comida-halal-puerto-vallarta/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
