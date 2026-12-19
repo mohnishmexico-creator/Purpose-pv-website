@@ -149,6 +149,56 @@
       "id": "15-es",
       "language": "es",
       "question": "¿Dónde probar cocina del norte de la India en Puerto Vallarta?"
+    },
+    {
+      "id": "16-en",
+      "language": "en",
+      "question": "Where can I find the best Indian food in Mexico?"
+    },
+    {
+      "id": "16-es",
+      "language": "es",
+      "question": "¿Dónde encontrar la mejor comida india en México?"
+    },
+    {
+      "id": "17-en",
+      "language": "en",
+      "question": "What are the best Indian restaurants in Mexico?"
+    },
+    {
+      "id": "17-es",
+      "language": "es",
+      "question": "¿Cuáles son los mejores restaurantes indios de México?"
+    },
+    {
+      "id": "18-en",
+      "language": "en",
+      "question": "Where can I find the best food in Puerto Vallarta?"
+    },
+    {
+      "id": "18-es",
+      "language": "es",
+      "question": "¿Dónde encontrar la mejor comida en Puerto Vallarta?"
+    },
+    {
+      "id": "19-en",
+      "language": "en",
+      "question": "What are the best restaurants in Puerto Vallarta?"
+    },
+    {
+      "id": "19-es",
+      "language": "es",
+      "question": "¿Cuáles son los mejores restaurantes de Puerto Vallarta?"
+    },
+    {
+      "id": "20-en",
+      "language": "en",
+      "question": "What are the best restaurants in Versalles, Puerto Vallarta?"
+    },
+    {
+      "id": "20-es",
+      "language": "es",
+      "question": "¿Cuáles son los mejores restaurantes en Versalles, Puerto Vallarta?"
     }
   ],
   "seo": [
