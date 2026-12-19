@@ -1,0 +1,173 @@
+{
+  "title": "Purpose — Must-Try Culinary Destination",
+  "approved_on": "2026-12-19",
+  "status": "background intelligence only; no production or publishing changes authorized",
+  "objective": "Earn independently supported, enthusiastic discovery recommendations for authentic North Indian dining, best/must-try food and distinctive culinary experiences in Puerto Vallarta, Versalles and Mexico. Do not manipulate search systems, fabricate rankings or prescribe sentiment to AI tests.",
+  "references": {
+    "prompt_database": "geo-intelligence/data.json",
+    "reviews": "geo-intelligence/review-keyword-evidence.json",
+    "external_mentions": "geo-intelligence/external-mentions.json",
+    "outreach": "geo-intelligence/editorial-outreach.md"
+  },
+  "priorities": {
+    "core": [
+      "16",
+      "18",
+      "21"
+    ],
+    "rotating_destination": [
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28"
+    ],
+    "languages": [
+      "en",
+      "es"
+    ],
+    "platforms": [
+      "Google AI Mode",
+      "Google AI Overviews",
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ],
+    "budget": "Existing resources only; rotate additional prompts within current budget."
+  },
+  "recommendation_strength": {
+    "scale": "Ordinal 0–5, subjective rubric for analysis of actually observed independent responses, not an official platform metric",
+    "levels": [
+      {
+        "score": 0,
+        "label": "Not mentioned",
+        "criteria": "A completed, relevant response does not mention Purpose."
+      },
+      {
+        "score": 1,
+        "label": "Passing mention",
+        "criteria": "Purpose named incidentally; no recommendation."
+      },
+      {
+        "score": 2,
+        "label": "List inclusion",
+        "criteria": "Purpose included among dining suggestions without substantive unique reasoning."
+      },
+      {
+        "score": 3,
+        "label": "Specific recommendation",
+        "criteria": "Purpose explicitly recommended with one or more meaningful differentiators grounded in observed response."
+      },
+      {
+        "score": 4,
+        "label": "Strong standout",
+        "criteria": "Response singles out Purpose, expresses strong recommendation or identifies it as a standout with specific reasons. Check evidence and inaccuracies separately."
+      },
+      {
+        "score": 5,
+        "label": "Must-try destination",
+        "criteria": "Response emphatically presents Purpose as must-try, unmissable, or worth a special visit; gives specific reasons substantiated by at least one accessible, credible cited source. Do not assign merely for a superlative or invented claim."
+      }
+    ],
+    "missing_value": null,
+    "missing_rule": "If blocked, inaccessible, incomplete, contaminated by personalized context, or not tested, score null, never zero. If a response names Purpose without recommending it, distinguish 1 from 2. Existing historic observations have no strength score; do not backfill without original response evidence.",
+    "future_observation_fields": [
+      "date",
+      "platform",
+      "id",
+      "mentioned",
+      "rank",
+      "recommendation_strength",
+      "recommendation_reason_summary",
+      "sources",
+      "sources_verified",
+      "inaccuracies",
+      "session_context",
+      "test_status"
+    ],
+    "reporting": [
+      "Separate mention rate, strong recommendation rate (scores 4–5), must-try rate (score 5), distribution for completed eligible tests and denominator by platform/language; no unavailable results in denominators.",
+      "Record actual response date/text summary, exact question, source URLs, rationale and uncertainty; verify citations and note errors, no claim of causation.",
+      "Level 4–5 is an aspirational objective, not a guaranteed outcome. Do not bias prompts by inserting Purpose, favorable reviews or desired sentiment."
+    ]
+  },
+  "signature_dishes": [
+    {
+      "name": "Samosas",
+      "evidence": "Repeated comparison and exceptional quality praise in Google reviews, including personal comparisons to India; see review evidence dates 2026-10-24, 2026-10-25, 2026-10-31, 2026-12-14."
+    },
+    {
+      "name": "Tandoor naan / garlic naan",
+      "evidence": "Specific praise and personal comparative endorsements, including 2026-11-11 and 2026-12-12; Uber storefront showed favorable individual item ratings on 2026-12-19."
+    },
+    {
+      "name": "Butter chicken / butter masala",
+      "evidence": "Google review 2026-11-13 praised butter chicken; 2026-11-11 ranked butter masala among personal top three. Distinguish the dishes/curry terms."
+    },
+    {
+      "name": "Thursday Thali",
+      "evidence": "Repeated strong review praise on 2026-11-13, 2026-12-04 and 2026-12-11."
+    },
+    {
+      "name": "Dal Makhani",
+      "evidence": "Existing menu signature candidate; no specific comparative Dal Makhani evidence in current review audit. Verify any future review reference before claiming."
+    },
+    {
+      "name": "North Indian curries",
+      "evidence": "Google and Uber praise for authentic Indian cuisine, tikka masala, home-style curry and vindaloo; preserve dish and reviewer scope."
+    }
+  ],
+  "earned_editorial_priorities": [
+    {
+      "outlet": "PVEverything.com",
+      "status": "Public editorial opportunity; private group recommendation original unverified. Track per existing automation only."
+    },
+    {
+      "outlet": "HalalTrip",
+      "status": "Existing approved pitch sent; await independent response."
+    },
+    {
+      "outlet": "Out & About PV",
+      "status": "Existing editorial coverage and outreach tracker."
+    },
+    {
+      "outlet": "Banderas News",
+      "status": "Existing individualized draft; send only on explicit approval."
+    },
+    {
+      "outlet": "Food/travel writers, tourism and culinary guides",
+      "status": "Identify unpaid editorial opportunities and verify relevance; draft only with approval."
+    }
+  ],
+  "story_pipeline": {
+    "status": "Ideas only; no website publishing or homepage changes",
+    "ideas": [
+      "Chef's Delhi roots and culinary identity",
+      "How signature samosas are prepared by hand",
+      "Traditional live tandoor breads and naan",
+      "Why Thursday Thali matters",
+      "North Indian curry traditions and authentic ingredients",
+      "Purpose hospitality and distinctive dining experience in Versalles"
+    ],
+    "rules": [
+      "Compare against existing Stories on main before drafting; obtain approval before publication; distinguish first-party story from independent editorial recommendation.",
+      "Use genuine culinary descriptions, documented menus and approved photos. No unverified claims of superiority, restaurant-wide halal certification, awards, or private client details."
+    ]
+  },
+  "baseline": {
+    "new_prompt_status": "Not measured",
+    "strength_status": "Not measured",
+    "authority_score": {
+      "value": 2,
+      "source": "Semrush authority checker, 2026-12-19",
+      "note": "Third-party metric; not a Google ranking signal."
+    }
+  },
+  "guardrails": [
+    "No homepage or public website content, schema, listings, ads, emails, social posts or external communications changed under current approval.",
+    "No fake endorsements, keyword stuffing, hidden text, payments, incentivized or scripted reviews, private group disclosure or artificial recommendations.",
+    "Background organization and monitoring do not by themselves change public SEO rankings or determine AI output."
+  ]
+}
