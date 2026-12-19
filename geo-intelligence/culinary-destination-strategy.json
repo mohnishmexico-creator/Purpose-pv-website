@@ -7,7 +7,8 @@
     "prompt_database": "geo-intelligence/data.json",
     "reviews": "geo-intelligence/review-keyword-evidence.json",
     "external_mentions": "geo-intelligence/external-mentions.json",
-    "outreach": "geo-intelligence/editorial-outreach.md"
+    "outreach": "geo-intelligence/editorial-outreach.md",
+    "competitive_intelligence": "geo-intelligence/competitive-culinary-intelligence.json"
   },
   "priorities": {
     "core": [
@@ -169,5 +170,13 @@
     "No homepage or public website content, schema, listings, ads, emails, social posts or external communications changed under current approval.",
     "No fake endorsements, keyword stuffing, hidden text, payments, incentivized or scripted reviews, private group disclosure or artificial recommendations.",
     "Background organization and monitoring do not by themselves change public SEO rankings or determine AI output."
-  ]
+  ],
+  "competitive_reputation_extension": {
+    "approved_on": "2026-12-19",
+    "scope": "Background-only competitor monitoring, chef entity consistency, signature-dish opportunities, review intelligence, independent editorial leads, and weekly SEO/GEO integration",
+    "benchmark_count": 9,
+    "plan": "geo-intelligence/competitive-culinary-intelligence.json",
+    "weekly": "Read the competitive plan alongside existing sources; preserve fixed bilingual prompt and scoring methodology, capture actual competitor appearances, distinguish comparable review platform counts and verify earned mentions/backlinks. Report gaps and proposed actions without changing public assets.",
+    "guardrail": "No public-facing changes or outreach; no fabricated claims, keyword stuffing or guaranteed results."
+  }
 }
