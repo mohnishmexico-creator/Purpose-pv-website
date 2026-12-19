@@ -1,0 +1,183 @@
+{
+  "title": "Mexican local & domestic traveller restaurant discovery",
+  "approved_on": "2026-12-19",
+  "scope": "Background-only search research and monitoring; not measured preferences or public SEO claims.",
+  "audience_hypothesis": "Young Mexican couples living in or visiting Puerto Vallarta, including people who have enjoyed Indian cuisine abroad. Prioritize natural Mexican Spanish, with English alternatives, without inferring personal attributes or stereotyping actual users.",
+  "clusters": [
+    {
+      "key": "indian_craving",
+      "title": "Craving authentic Indian food / comida india",
+      "es": [
+        "comida india en Puerto Vallarta",
+        "comida hindú en Vallarta",
+        "restaurante hindú cerca de mí",
+        "restaurante indio cerca de mí",
+        "comida india auténtica en Puerto Vallarta",
+        "dónde comer buen curry en Vallarta",
+        "dónde comer butter chicken en Puerto Vallarta",
+        "comida de la India en Versalles",
+        "mejor restaurante indio de Puerto Vallarta"
+      ],
+      "en": [
+        "Indian food Puerto Vallarta",
+        "authentic Indian restaurant in Puerto Vallarta",
+        "Indian restaurant near me",
+        "best curry in Puerto Vallarta",
+        "butter chicken Puerto Vallarta",
+        "Indian food in Versalles"
+      ],
+      "note": "Comida hindú is a colloquial search alias, not accurate identity/cuisine label; use comida india in branded public copy. Near-me tests require known location context; no location inference.",
+      "geo_prompt_ids": [
+        "84-en",
+        "84-es",
+        "85-en",
+        "85-es",
+        "86-en",
+        "86-es"
+      ]
+    },
+    {
+      "key": "new_openings",
+      "title": "New restaurants and recent openings",
+      "es": [
+        "restaurantes nuevos en Puerto Vallarta",
+        "nuevos restaurantes en Vallarta",
+        "nuevos restaurantes en Vallarta 2026",
+        "nuevas aperturas gastronómicas en Vallarta",
+        "restaurantes nuevos en Versalles",
+        "qué hay de nuevo en Puerto Vallarta restaurantes",
+        "lugares nuevos para cenar en Vallarta",
+        "restaurantes recién abiertos Puerto Vallarta"
+      ],
+      "en": [
+        "new restaurants in Puerto Vallarta",
+        "new restaurant openings Puerto Vallarta",
+        "new restaurants in Versalles",
+        "recently opened restaurants in Puerto Vallarta",
+        "new places to eat in Puerto Vallarta"
+      ],
+      "note": "Prior conversation records opening 2026-10-23, not independently verified by this update. Verify before public use. Recheck age monthly, review new-opening positioning by 2027-01-21 (90-day planning review, not an objective definition) and retire stale year/recency claims; keep monitoring unbiased new-opening queries and mark lack of current fit separately. Never imply brand new indefinitely or manufacture relaunches.",
+      "geo_prompt_ids": [
+        "87-en",
+        "87-es",
+        "88-en",
+        "88-es",
+        "89-en",
+        "89-es"
+      ]
+    },
+    {
+      "key": "couples_date_night",
+      "title": "Couples, dates and special dinners",
+      "es": [
+        "restaurantes para parejas en Puerto Vallarta",
+        "dónde cenar con mi pareja en Vallarta",
+        "restaurantes románticos en Vallarta",
+        "lugares bonitos para cenar en Versalles",
+        "restaurantes para una cita en Puerto Vallarta",
+        "restaurantes para date night en Puerto Vallarta",
+        "dónde celebrar un aniversario en Vallarta",
+        "restaurantes para una cena especial en Puerto Vallarta"
+      ],
+      "en": [
+        "date night restaurants Puerto Vallarta",
+        "romantic restaurants in Puerto Vallarta",
+        "restaurants for couples Puerto Vallarta",
+        "anniversary dinner Puerto Vallarta",
+        "cozy dinner for two in Versalles",
+        "special occasion dinner Puerto Vallarta"
+      ],
+      "note": "Treat romance, ambience and special-occasion suitability as subjective and verify diner or venue evidence. Do not assert ocean views, candlelight, packages, discounts or services not confirmed.",
+      "geo_prompt_ids": [
+        "90-en",
+        "90-es",
+        "91-en",
+        "91-es",
+        "92-en",
+        "92-es"
+      ]
+    },
+    {
+      "key": "different_restaurant",
+      "title": "Different, original and adventurous dining",
+      "es": [
+        "dónde comer algo diferente en Puerto Vallarta",
+        "restaurantes originales en Vallarta",
+        "comida exótica en Puerto Vallarta",
+        "restaurantes que valen la pena en Vallarta",
+        "experiencias gastronómicas diferentes Puerto Vallarta",
+        "restaurantes que tienes que conocer en Vallarta",
+        "dónde comer algo que no sea comida mexicana en Vallarta",
+        "comida internacional en Versalles"
+      ],
+      "en": [
+        "different restaurants in Puerto Vallarta",
+        "unique dining experiences Puerto Vallarta",
+        "unusual restaurants worth trying Puerto Vallarta",
+        "restaurants beyond Mexican food Puerto Vallarta",
+        "interesting restaurants in Versalles"
+      ],
+      "note": "Exótica is a discovery-query alias, not recommended self-branding. Avoid disparagement of Mexican cuisine or culturally reductive claims.",
+      "geo_prompt_ids": [
+        "93-en",
+        "93-es",
+        "94-en",
+        "94-es",
+        "95-en",
+        "95-es"
+      ]
+    },
+    {
+      "key": "travel_inspired",
+      "title": "Travel-inspired international dining",
+      "es": [
+        "comida internacional auténtica Puerto Vallarta",
+        "restaurantes de comida del mundo en Vallarta",
+        "comida india como la que probé en el extranjero",
+        "restaurantes para viajeros en Puerto Vallarta",
+        "comida internacional para cenar en Versalles",
+        "experiencias culinarias internacionales Puerto Vallarta",
+        "dónde probar sabores de la India en Puerto Vallarta"
+      ],
+      "en": [
+        "authentic international food in Puerto Vallarta",
+        "global cuisine Puerto Vallarta",
+        "restaurants for well-travelled food lovers Puerto Vallarta",
+        "international dining in Versalles",
+        "authentic Indian flavors in Puerto Vallarta"
+      ],
+      "note": "Audience persona is a hypothesis, not observed demographic search data. No nationality, age or travel-history targeting claims from anonymous Search Console data; no personal profiling.",
+      "geo_prompt_ids": [
+        "96-en",
+        "96-es",
+        "97-en",
+        "97-es",
+        "98-en",
+        "98-es"
+      ]
+    }
+  ],
+  "counts": {
+    "clusters": 5,
+    "new_bilingual_pairs": 15,
+    "new_fixed_prompts": 30,
+    "total_fixed_prompts": 196
+  },
+  "context": {
+    "opening_date_reported": "2026-10-23",
+    "status": "Previously reported in conversation; verify independently before any published claim; time-limited recent-opening positioning.",
+    "location": "Versalles, Puerto Vallarta",
+    "scope": "Mexican local and domestic travel search intent. Avoid false proximity or personal location assumptions."
+  },
+  "monitoring": [
+    "Use actual Search Console query rows to identify demand, impressions, clicks, CTR and average position by cluster; report date window and deduplicate overlaps with existing prompts. Treat suggested queries as hypotheses, not measured volume.",
+    "Prioritize Spanish and rotate question pairs 84–98 by oldest completed eligible test coverage while keeping all existing high-priority national/local, halal, menu and catering tests. Match paired English and Spanish results where possible; exact question, surface, sources, session and actual observation only.",
+    "Capture organic, Maps, ads and AI results separately. Eligible independent AI responses use existing recommendation-strength rubric; incomplete/blocked/personalized tests not eligible. Do not infer demographic attributes from search results.",
+    "Check new openings and date-night competitors against existing benchmarks; record genuine editorial or review evidence and propose useful first-party Stories only if verified; no automatic publication.",
+    "Review recency monthly and monitor both broad new-restaurant and new-to-the-customer discovery intent; when opening recency no longer fits, do not claim Purpose is newly opened."
+  ],
+  "guardrails": [
+    "No homepage, site metadata, ads, listings, social posts, hidden text, public claims or outreach under this approval.",
+    "No fabricated endorsements or artificial review manipulation. No claim of being best, romantic or new without relevant and current evidence. No paid services."
+  ]
+}

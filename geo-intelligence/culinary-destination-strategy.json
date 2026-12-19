@@ -10,7 +10,8 @@
     "outreach": "geo-intelligence/editorial-outreach.md",
     "competitive_intelligence": "geo-intelligence/competitive-culinary-intelligence.json",
     "menu_dish_intelligence": "geo-intelligence/menu-dish-intelligence.json",
-    "ingredient_keyword_intelligence": "geo-intelligence/ingredient-keyword-intelligence.json"
+    "ingredient_keyword_intelligence": "geo-intelligence/ingredient-keyword-intelligence.json",
+    "mexican_local_discovery": "geo-intelligence/mexican-local-discovery.json"
   },
   "priorities": {
     "core": [
@@ -97,6 +98,23 @@
       "81",
       "82",
       "83"
+    ],
+    "rotating_local_discovery": [
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "89",
+      "90",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98"
     ]
   },
   "recommendation_strength": {
@@ -305,5 +323,16 @@
     ],
     "scope": "Menu-backed cuisine/ingredient vocabulary with bilingual Search Console and GEO monitoring; no retail claim or ranking assertion.",
     "total_fixed_prompts": 166
+  },
+  "mexican_local_discovery_extension": {
+    "approved_on": "2026-12-19",
+    "plan": "geo-intelligence/mexican-local-discovery.json",
+    "counts": {
+      "clusters": 5,
+      "new_bilingual_pairs": 15,
+      "new_fixed_prompts": 30,
+      "total_fixed_prompts": 196
+    },
+    "scope": "Spanish-first local/domestic travel discovery, new openings, date nights, distinctive dining and international food; monitor only, keep public site untouched."
   }
 }

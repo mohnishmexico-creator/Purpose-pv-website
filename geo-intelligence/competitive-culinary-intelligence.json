@@ -10,7 +10,8 @@
     "geo-intelligence/external-mentions.json",
     "geo-intelligence/editorial-outreach.md",
     "geo-intelligence/menu-dish-intelligence.json",
-    "geo-intelligence/ingredient-keyword-intelligence.json"
+    "geo-intelligence/ingredient-keyword-intelligence.json",
+    "geo-intelligence/mexican-local-discovery.json"
   ],
   "competitors": [
     {
@@ -323,6 +324,17 @@
         "daal"
       ],
       "scope": "Broader ingredient discovery; match observed queries and rotate fixed prompts 78–83; deduplicate against dish-term clusters."
+    },
+    "mexican_local_discovery": {
+      "path": "geo-intelligence/mexican-local-discovery.json",
+      "clusters": [
+        "indian_craving",
+        "new_openings",
+        "couples_date_night",
+        "different_restaurant",
+        "travel_inspired"
+      ],
+      "priority": "Spanish first; actual query evidence only; rotate bilingual fixed questions 84–98."
     }
   },
   "review_intelligence": {
