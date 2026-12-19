@@ -199,6 +199,16 @@
       "id": "20-es",
       "language": "es",
       "question": "¿Cuáles son los mejores restaurantes en Versalles, Puerto Vallarta?"
+    },
+    {
+      "id": "21-en",
+      "language": "en",
+      "question": "What are the must-try restaurants in Puerto Vallarta?"
+    },
+    {
+      "id": "21-es",
+      "language": "es",
+      "question": "¿Cuáles son los restaurantes imperdibles de Puerto Vallarta?"
     }
   ],
   "seo": [
