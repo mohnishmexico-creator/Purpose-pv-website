@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "sources": [
     {
       "name": "CCHA",
@@ -54,41 +54,49 @@
       "name": "Wanderlog",
       "url": "https://wanderlog.com/place/details/20640211/purpose-pv",
       "category": "travel directory",
-      "status": "Identified in prior search; direct recheck and backlink audit pending",
+      "status": "Verified 2026-12-19: correct address, phone, hours and website URL displayed. Page syndicates Google reviews; not separate independent customer endorsements.",
       "monitor": [
         "SEO",
         "GEO"
-      ]
+      ],
+      "backlink_present": true,
+      "verified_date": "2026-12-19"
     },
     {
       "name": "Vallarta Pro",
       "url": "https://vallarta.pro/places/1df37eff0f8894e6",
       "category": "local directory",
-      "status": "Identified in prior search; direct recheck and backlink audit pending",
+      "status": "Verified live 2026-12-19: correct name, Roma 193 address, phone and maps link; last listing update stated 2026-11-17. Syndicated map data; no direct purposepv.com backlink verified. Rating snapshot not authoritative and must not be imported.",
       "monitor": [
         "SEO",
         "GEO"
-      ]
+      ],
+      "backlink_present": null,
+      "verified_date": "2026-12-19"
     },
     {
       "name": "Tu Ciudad Hoy",
       "url": "https://tuciudadhoy.com/giros/comer-y-beber/restaurantes-indios",
       "category": "Spanish category directory",
-      "status": "Identified in prior search; direct recheck and backlink audit pending",
+      "status": "Verified 2026-12-19 directly: nationwide Spanish directory lists Purpose PV at C. Roma 193, Versalles, correct Monday closure and Tue–Sun 17:00–22:00; reviewed November 2026, one Puerto Vallarta entry among 10 businesses in this directory (not proof of exclusivity in the market). Live EN/ES homepages link to the directory; main branch subjectOf CollectionPage on both. A Web marker is displayed but no direct outbound link to purposepv.com verified. Directory data from maps/web, not a dining endorsement.",
       "monitor": [
         "SEO",
         "GEO"
-      ]
+      ],
+      "backlink_present": null,
+      "verified_date": "2026-12-19",
+      "source_type": "directory"
     },
     {
       "name": "Out & About PV (Spanish)",
       "url": "https://es.outandaboutpv.com/purpose-lleva-los-sabores-de-la-india-a-versalles/",
       "category": "Spanish editorial",
-      "status": "Identified in prior search; direct recheck and backlink audit pending",
+      "status": "Verified article dated 2026-10-23, rechecked 2026-12-19: Spanish version of the same editorial interview; site and Instagram mentioned; not another independent publication.",
       "monitor": [
         "SEO",
         "GEO"
-      ]
+      ],
+      "verified_date": "2026-12-19"
     },
     {
       "name": "TableJourney – Vegetarian",
@@ -133,12 +141,78 @@
       "name": "TableJourney – A Thursday off the beach",
       "url": "https://tablejourney.com/mexico/puerto-vallarta/itineraries/",
       "category": "Tourist dining itinerary",
-      "status": "Verified 2026-12-17: recommends Thali Thursday at Purpose as the evening stop in a one-day itinerary away from the beachfront; identifies Roma 193 in Versalles and Chef Mohnish Malhotra from New Delhi. Same publisher as the existing restaurant and vegetarian listings; not a new independent publisher. Itinerary score excluded from restaurant rating schema; direct backlink from itinerary pending verification.",
+      "status": "Verified 2026-12-17; rechecked 2026-12-19: recommends Thali Thursday at Purpose as evening stop in a one-day itinerary away from the beachfront; correctly identifies Roma 193 in Versalles and Chef Mohnish Malhotra from New Delhi. Same publisher as other TableJourney records; not an additional independent publisher. Itinerary score excluded from restaurant rating schema; links internally to TableJourney Purpose profile, direct backlink not verified.",
       "monitor": [
         "SEO",
         "GEO"
       ],
-      "verified_date": "2026-12-17"
+      "verified_date": "2026-12-19",
+      "backlink_present": null
+    },
+    {
+      "name": "TableJourney – Indian restaurants in Mexico",
+      "url": "https://tablejourney.com/mexico/cuisine/indian/",
+      "category": "National cuisine guide",
+      "status": "Directly verified 2026-12-19: Purpose listed among editor picks; describes chef, Indian cuisine and Thursday thali. Count of displayed listings can change; source is publisher's directory, not independently verified dining or national rank. Direct backlink from this collection page to purposepv.com not verified.",
+      "monitor": [
+        "SEO",
+        "GEO"
+      ],
+      "verified_date": "2026-12-19",
+      "backlink_present": null,
+      "source_type": "directory or guide"
+    },
+    {
+      "name": "TableJourney – Vegetarian Restaurants Around the World",
+      "url": "https://tablejourney.com/vegetarian/",
+      "category": "International dietary guide",
+      "status": "Directly verified 2026-12-19: Purpose listed; vegetarian thali described. Inappropriate chicken recommendation and unverified 3.6 score observed; do not reproduce as rating or endorsement. Direct backlink from this collection page to purposepv.com not verified.",
+      "monitor": [
+        "SEO",
+        "GEO"
+      ],
+      "verified_date": "2026-12-19",
+      "backlink_present": null,
+      "source_type": "directory or guide"
+    },
+    {
+      "name": "TableJourney – Vegetarian in Puerto Vallarta",
+      "url": "https://tablejourney.com/mexico/puerto-vallarta/dietary/vegetarian/",
+      "category": "Local dietary guide",
+      "status": "Directly verified 2026-12-19: Purpose included; describes vegetarian thali. Inappropriate chicken recommendation observed. Same publisher and syndicated venue content; not independent restaurant review. Direct backlink from this collection page to purposepv.com not verified.",
+      "monitor": [
+        "SEO",
+        "GEO"
+      ],
+      "verified_date": "2026-12-19",
+      "backlink_present": null,
+      "source_type": "directory or guide"
+    },
+    {
+      "name": "TableJourney – Best Restaurants in Puerto Vallarta",
+      "url": "https://tablejourney.com/mexico/puerto-vallarta/restaurants/",
+      "category": "Local restaurant guide",
+      "status": "Directly verified 2026-12-19: Purpose listed under Indian cuisine and non-vegetarian Thursday thali; links to internal details and directions. Inclusion not a verified ranking. Direct backlink from this collection page to purposepv.com not verified.",
+      "monitor": [
+        "SEO",
+        "GEO"
+      ],
+      "verified_date": "2026-12-19",
+      "backlink_present": null,
+      "source_type": "directory or guide"
+    },
+    {
+      "name": "Vallarta Pro – Tracked Openings archive",
+      "url": "https://vallarta.pro/openings/archive?page=2",
+      "category": "Local openings archive",
+      "status": "Directly verified 2026-12-19: Purpose PV listed in Versalles, tracked date 2026-11-09, which is not necessarily actual opening day. Same publisher as Vallarta Pro profile. Do not use map-derived score as authoritative. Direct backlink from this collection page to purposepv.com not verified.",
+      "monitor": [
+        "SEO",
+        "GEO"
+      ],
+      "verified_date": "2026-12-19",
+      "backlink_present": null,
+      "source_type": "directory or guide"
     }
   ]
 }
