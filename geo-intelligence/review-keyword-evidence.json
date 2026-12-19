@@ -151,7 +151,8 @@
     "metrics": [
       "Search Console actual query impressions, clicks, CTR and average position by cluster and language",
       "Independent English and Spanish AI search results for recorded prompts; date, platform, mention, rank only if clear, source, competitors and session context",
-      "New review themes and dates; distinguish national, Indian-only and cross-cuisine claims"
+      "New review themes and dates; distinguish national, Indian-only and cross-cuisine claims",
+      "Track comparative, strong qualitative, positive, and mixed review themes on Google, Facebook, and Uber Eats; distinguish food vs dish vs service vs atmosphere; count per platform with denominators and deduplication cautions."
     ],
     "baseline_status": "New query and GEO prompt baseline not measured; do not fabricate or treat unavailable as zero."
   },
@@ -220,5 +221,635 @@
       ],
       "scope_limit": "29 ratings and three public written reviews; no access to private merchant feedback."
     }
-  ]
+  ],
+  "semantic_quality_analysis": {
+    "as_of": "2026-12-19",
+    "method": "Human-reviewed contextual classification of stored Google review content and verified live written Facebook and Uber Eats feedback. Categories are mutually exclusive by strongest applicable positive food or dining-quality signal; descriptors may overlap and are short words/normalized phrases, not verbatim full review quotes. Exclude negated, unrelated and unverifiable claims. Do not count cross-posts as independent guests.",
+    "taxonomy": [
+      {
+        "id": "comparative",
+        "en": [
+          "best",
+          "among the best",
+          "better than",
+          "top three",
+          "one of the better"
+        ],
+        "es": [
+          "mejor",
+          "entre los mejores",
+          "mejor que",
+          "entre los tres mejores"
+        ],
+        "meaning": "Explicit personal comparison; preserve cuisine, dish, geographic and personal scope."
+      },
+      {
+        "id": "strong_quality",
+        "en": [
+          "excellent",
+          "exceptional",
+          "outstanding",
+          "phenomenal",
+          "world-class",
+          "spectacular",
+          "incredible",
+          "amazing",
+          "fabulous",
+          "fantastic",
+          "wonderful",
+          "impeccable",
+          "marvelous"
+        ],
+        "es": [
+          "excelente",
+          "excepcional",
+          "sobresaliente",
+          "fenomenal",
+          "de clase mundial",
+          "espectacular",
+          "increíble",
+          "impresionante",
+          "fabuloso",
+          "fantástico",
+          "maravilloso",
+          "impecable"
+        ],
+        "meaning": "Strong subjective qualitative praise, not a ranking or proof of best. World-class may accompany an explicit personal comparison."
+      },
+      {
+        "id": "positive",
+        "en": [
+          "delicious",
+          "flavorful",
+          "great",
+          "authentic",
+          "highly recommended",
+          "must-visit"
+        ],
+        "es": [
+          "delicioso",
+          "sabroso",
+          "excelente sabor",
+          "auténtico",
+          "muy recomendable",
+          "imperdible"
+        ],
+        "meaning": "Positive dining sentiment and recommendation; authenticity claims are customer opinion."
+      },
+      {
+        "id": "mixed",
+        "meaning": "Positive elements alongside criticism; preserve both; do not classify negated superlatives as endorsements."
+      }
+    ],
+    "google": {
+      "review_rows": 40,
+      "written": 38,
+      "five_star_written": 35,
+      "classified_counts": {
+        "strong_quality": 17,
+        "comparative": 10,
+        "positive": 8,
+        "mixed": 1
+      },
+      "critical_written": 2,
+      "rating_only": 2,
+      "positive_and_mixed_records": [
+        {
+          "date_utc": "2026-10-24",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "amazing",
+            "delicious",
+            "fantastic",
+            "excellent"
+          ],
+          "aspects": [
+            "Indian flavors",
+            "service",
+            "location",
+            "margaritas"
+          ]
+        },
+        {
+          "date_utc": "2026-10-24",
+          "stars": 5,
+          "classification": "comparative",
+          "descriptors": [
+            "world class",
+            "some of the best",
+            "amazing"
+          ],
+          "aspects": [
+            "vegetable samosas",
+            "vegan and vegetarian options",
+            "food"
+          ]
+        },
+        {
+          "date_utc": "2026-10-24",
+          "stars": 5,
+          "classification": "positive",
+          "descriptors": [
+            "delight",
+            "highly recommend"
+          ],
+          "aspects": [
+            "complex flavors",
+            "service",
+            "ambiance"
+          ]
+        },
+        {
+          "date_utc": "2026-10-24",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "outstanding",
+            "delicious"
+          ],
+          "aspects": [
+            "food",
+            "presentation",
+            "flavor"
+          ]
+        },
+        {
+          "date_utc": "2026-10-24",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "fantastic",
+            "wonderful",
+            "outstanding",
+            "excellent"
+          ],
+          "aspects": [
+            "food",
+            "presentation",
+            "opening experience",
+            "service",
+            "atmosphere"
+          ]
+        },
+        {
+          "date_utc": "2026-10-25",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "wonderful",
+            "amazing",
+            "must try"
+          ],
+          "aspects": [
+            "chickpeas",
+            "desserts"
+          ]
+        },
+        {
+          "date_utc": "2026-10-25",
+          "stars": 5,
+          "classification": "comparative",
+          "descriptors": [
+            "wonderful",
+            "best I’ve ever had, including in India"
+          ],
+          "aspects": [
+            "food",
+            "samosas"
+          ]
+        },
+        {
+          "date_utc": "2026-10-25",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "wonderful",
+            "incredible",
+            "delicious"
+          ],
+          "aspects": [
+            "food",
+            "balanced spices",
+            "hospitality"
+          ]
+        },
+        {
+          "date_utc": "2026-10-25",
+          "stars": 5,
+          "classification": "comparative",
+          "descriptors": [
+            "best Indian food in PV"
+          ],
+          "aspects": [
+            "local Indian food"
+          ]
+        },
+        {
+          "date_utc": "2026-10-29",
+          "stars": 5,
+          "classification": "positive",
+          "descriptors": [
+            "great",
+            "delicious",
+            "must visit"
+          ],
+          "aspects": [
+            "Indian food",
+            "service",
+            "dining space"
+          ]
+        },
+        {
+          "date_utc": "2026-10-31",
+          "stars": 5,
+          "classification": "comparative",
+          "descriptors": [
+            "amazing",
+            "some of the best",
+            "outstanding"
+          ],
+          "aspects": [
+            "Indian food",
+            "samosas",
+            "makhana matar kaju"
+          ]
+        },
+        {
+          "date_utc": "2026-10-31",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "excellent",
+            "wonderful",
+            "tremendous",
+            "wildly delicious"
+          ],
+          "aspects": [
+            "overall experience",
+            "tikka masala",
+            "butter chicken",
+            "naan",
+            "gulab jamun"
+          ]
+        },
+        {
+          "date_utc": "2026-10-31",
+          "stars": 5,
+          "classification": "positive",
+          "descriptors": [
+            "enjoyable"
+          ],
+          "aspects": [
+            "dining experience",
+            "staff engagement"
+          ]
+        },
+        {
+          "date_utc": "2026-11-07",
+          "stars": 5,
+          "classification": "positive",
+          "descriptors": [
+            "great",
+            "very good quality"
+          ],
+          "aspects": [
+            "Indian food"
+          ]
+        },
+        {
+          "date_utc": "2026-11-08",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "excellent",
+            "wonderful"
+          ],
+          "aspects": [
+            "food",
+            "experience"
+          ]
+        },
+        {
+          "date_utc": "2026-11-08",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "incredible",
+            "delightful",
+            "delicious",
+            "beyond expectations"
+          ],
+          "aspects": [
+            "dinner",
+            "varied flavors"
+          ]
+        },
+        {
+          "date_utc": "2026-11-11",
+          "stars": 5,
+          "classification": "comparative",
+          "descriptors": [
+            "top three personally tried",
+            "phenomenal",
+            "top tier"
+          ],
+          "aspects": [
+            "butter masala",
+            "naan",
+            "service",
+            "atmosphere"
+          ]
+        },
+        {
+          "date_utc": "2026-11-13",
+          "stars": 5,
+          "classification": "comparative",
+          "descriptors": [
+            "best in Mexico",
+            "better than most US Indian restaurants previously tried",
+            "exceptional"
+          ],
+          "aspects": [
+            "Indian food",
+            "thali",
+            "butter chicken"
+          ]
+        },
+        {
+          "date_utc": "2026-11-15",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "great",
+            "exceptional"
+          ],
+          "aspects": [
+            "Indian food",
+            "service"
+          ]
+        },
+        {
+          "date_utc": "2026-11-16",
+          "stars": 5,
+          "classification": "positive",
+          "descriptors": [
+            "best time",
+            "flavorful",
+            "delicious"
+          ],
+          "aspects": [
+            "overall enjoyment",
+            "curries",
+            "rice",
+            "garlic naan"
+          ]
+        },
+        {
+          "date_utc": "2026-11-21",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "delicious",
+            "fantastic"
+          ],
+          "aspects": [
+            "food flavors"
+          ]
+        },
+        {
+          "date_utc": "2026-11-22",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "wonderful",
+            "delicious",
+            "highly recommend"
+          ],
+          "aspects": [
+            "dinner",
+            "curries",
+            "rice",
+            "naan",
+            "service"
+          ]
+        },
+        {
+          "date_utc": "2026-11-23",
+          "stars": 5,
+          "classification": "positive",
+          "descriptors": [
+            "really good"
+          ],
+          "aspects": [
+            "Indian and vegetarian food"
+          ]
+        },
+        {
+          "date_utc": "2026-11-26",
+          "stars": 5,
+          "classification": "positive",
+          "descriptors": [
+            "so good"
+          ],
+          "aspects": [
+            "food"
+          ]
+        },
+        {
+          "date_utc": "2026-11-30",
+          "stars": 4,
+          "classification": "mixed",
+          "descriptors": [
+            "good"
+          ],
+          "aspects": [
+            "dal",
+            "vegetarian options",
+            "staff"
+          ],
+          "limitation": "Also criticized ambiance and spice balance; not a comparative endorsement."
+        },
+        {
+          "date_utc": "2026-12-02",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "excellent"
+          ],
+          "aspects": [
+            "service",
+            "food"
+          ]
+        },
+        {
+          "date_utc": "2026-12-04",
+          "stars": 5,
+          "classification": "positive",
+          "descriptors": [
+            "highly recommended",
+            "delicious",
+            "very good"
+          ],
+          "aspects": [
+            "chicken thali",
+            "food",
+            "service"
+          ],
+          "limitation": "Also suggested exterior visibility improvements."
+        },
+        {
+          "date_utc": "2026-12-04",
+          "stars": 5,
+          "classification": "comparative",
+          "descriptors": [
+            "some of the best Indian food anywhere",
+            "delicious"
+          ],
+          "aspects": [
+            "Indian food",
+            "thali"
+          ]
+        },
+        {
+          "date_utc": "2026-12-05",
+          "stars": 5,
+          "classification": "comparative",
+          "descriptors": [
+            "best Indian in town"
+          ],
+          "aspects": [
+            "local Indian food"
+          ]
+        },
+        {
+          "date_utc": "2026-12-11",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "fabulous",
+            "flavorful",
+            "delicious"
+          ],
+          "aspects": [
+            "food",
+            "thali",
+            "wine",
+            "hospitality"
+          ]
+        },
+        {
+          "date_utc": "2026-12-11",
+          "stars": 5,
+          "classification": "comparative",
+          "descriptors": [
+            "one of the better Indian spots personally visited",
+            "phenomenal"
+          ],
+          "aspects": [
+            "Indian restaurant",
+            "thali"
+          ]
+        },
+        {
+          "date_utc": "2026-12-12",
+          "stars": 5,
+          "classification": "comparative",
+          "descriptors": [
+            "one of the very best personally tried",
+            "top tier",
+            "wonderful"
+          ],
+          "aspects": [
+            "naan",
+            "service",
+            "North Indian food",
+            "ambiance"
+          ]
+        },
+        {
+          "date_utc": "2026-12-12",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "delicious",
+            "excellent",
+            "wonderful",
+            "authentic"
+          ],
+          "aspects": [
+            "vegetarian thali",
+            "service",
+            "Indian food"
+          ]
+        },
+        {
+          "date_utc": "2026-12-14",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "fantastic",
+            "impeccable",
+            "spectacular"
+          ],
+          "aspects": [
+            "overall experience",
+            "service",
+            "food",
+            "dessert"
+          ]
+        },
+        {
+          "date_utc": "2026-12-14",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "exceptional",
+            "fantastic",
+            "marvelous"
+          ],
+          "aspects": [
+            "samosas",
+            "curry",
+            "rice",
+            "naan",
+            "kulfi",
+            "hospitality"
+          ]
+        },
+        {
+          "date_utc": "2026-12-19",
+          "stars": 5,
+          "classification": "strong_quality",
+          "descriptors": [
+            "amazing",
+            "authentic"
+          ],
+          "aspects": [
+            "Indian food"
+          ],
+          "limitation": "A separate claim about a beef award is not independently verified and is excluded."
+        }
+      ],
+      "notes": "Two critical written reviews excluded from the positive evidence set; counts retain the complete denominator. Only one explicit Mexico-wide Indian-food endorsement; none establishes an all-cuisine city ranking."
+    },
+    "facebook": {
+      "review_count": 5,
+      "classified_counts": {
+        "strong_quality": 4,
+        "positive": 1
+      },
+      "notes": "Five recommendations, two may duplicate Google feedback; do not treat as five unique people across platforms."
+    },
+    "uber_eats": {
+      "rating_count": 29,
+      "written_review_count": 3,
+      "classified_counts": {
+        "comparative": 1,
+        "strong_quality": 2
+      },
+      "notes": "All three visible written reviews are five-star; 26 non-written ratings not analyzed for language."
+    },
+    "usage": "Use as supporting qualitative relevance for national Indian food and broad PV dining discovery queries in both languages, not a fabricated ranking or algorithmic guarantee. Include actual observed examples only; Spanish terms are semantic monitoring equivalents, not necessarily original customer language."
+  }
 }
