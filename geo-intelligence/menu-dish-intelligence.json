@@ -1,0 +1,1983 @@
+{
+  "title": "Purpose PV — all à la carte dishes SEO and GEO intelligence",
+  "approved_on": "2026-12-19",
+  "status": "background-only; verified repository menu, no public content change or measured ranking yet",
+  "sources": {
+    "commit": "cfd6b9f16593b7ec3fe6b1ed7e883d00de5898a2",
+    "english": "https://purposepv.com/menu.html",
+    "spanish": "https://purposepv.com/menu-es.html",
+    "scope": "27 individually named food dishes/side items from bilingual menu HTML sections, plus 20 curry combinations (4 curries × 5 listed protein choices). Beverages, catering-only dishes and separate specials are not inferred as on à la carte menu. Keep existing Thali/tasting-menu intelligence."
+  },
+  "counts": {
+    "named": 27,
+    "protein_combinations": 20,
+    "total": 47,
+    "new_geo_prompts": 94,
+    "total_fixed_prompts": 154
+  },
+  "items": [
+    {
+      "id": "dish-01",
+      "category_en": "Appetizers",
+      "category_es": "Entradas",
+      "menu_name_en": "Samosa",
+      "menu_name_es": "Samosa",
+      "search_aliases": {
+        "en": [
+          "samosa",
+          "Indian samosas",
+          "vegetable samosa"
+        ],
+        "es": [
+          "samosas indias",
+          "samosa de verduras"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "31-en",
+        "31-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "samosa Puerto Vallarta",
+          "best samosa Puerto Vallarta",
+          "samosa Versalles",
+          "Indian samosas Puerto Vallarta",
+          "best Indian samosas Puerto Vallarta",
+          "Indian samosas Versalles",
+          "vegetable samosa Puerto Vallarta",
+          "best vegetable samosa Puerto Vallarta",
+          "vegetable samosa Versalles"
+        ],
+        "es": [
+          "samosas indias Puerto Vallarta",
+          "dónde comer samosas indias Puerto Vallarta",
+          "samosas indias Versalles",
+          "samosa de verduras Puerto Vallarta",
+          "dónde comer samosa de verduras Puerto Vallarta",
+          "samosa de verduras Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-02",
+      "category_en": "Appetizers",
+      "category_es": "Entradas",
+      "menu_name_en": "Chicken Tandoori",
+      "menu_name_es": "Pollo Tandoori",
+      "search_aliases": {
+        "en": [
+          "tandoori chicken",
+          "Indian tandoori chicken"
+        ],
+        "es": [
+          "pollo tandoori",
+          "pollo indio al tandoor"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "32-en",
+        "32-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "tandoori chicken Puerto Vallarta",
+          "best tandoori chicken Puerto Vallarta",
+          "tandoori chicken Versalles",
+          "Indian tandoori chicken Puerto Vallarta",
+          "best Indian tandoori chicken Puerto Vallarta",
+          "Indian tandoori chicken Versalles"
+        ],
+        "es": [
+          "pollo tandoori Puerto Vallarta",
+          "dónde comer pollo tandoori Puerto Vallarta",
+          "pollo tandoori Versalles",
+          "pollo indio al tandoor Puerto Vallarta",
+          "dónde comer pollo indio al tandoor Puerto Vallarta",
+          "pollo indio al tandoor Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-03",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Vindaloo",
+      "menu_name_es": "Vindaloo",
+      "search_aliases": {
+        "en": [
+          "vindaloo curry",
+          "Indian vindaloo"
+        ],
+        "es": [
+          "curry vindaloo",
+          "vindaloo indio"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "33-en",
+        "33-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "vindaloo curry Puerto Vallarta",
+          "best vindaloo curry Puerto Vallarta",
+          "vindaloo curry Versalles",
+          "Indian vindaloo Puerto Vallarta",
+          "best Indian vindaloo Puerto Vallarta",
+          "Indian vindaloo Versalles"
+        ],
+        "es": [
+          "curry vindaloo Puerto Vallarta",
+          "dónde comer curry vindaloo Puerto Vallarta",
+          "curry vindaloo Versalles",
+          "vindaloo indio Puerto Vallarta",
+          "dónde comer vindaloo indio Puerto Vallarta",
+          "vindaloo indio Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-04",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Home Style",
+      "menu_name_es": "Estilo Casero",
+      "search_aliases": {
+        "en": [
+          "home style Indian curry",
+          "North Indian homestyle curry"
+        ],
+        "es": [
+          "curry indio estilo casero",
+          "curry casero del norte de la India"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "34-en",
+        "34-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "home style Indian curry Puerto Vallarta",
+          "best home style Indian curry Puerto Vallarta",
+          "home style Indian curry Versalles",
+          "North Indian homestyle curry Puerto Vallarta",
+          "best North Indian homestyle curry Puerto Vallarta",
+          "North Indian homestyle curry Versalles"
+        ],
+        "es": [
+          "curry indio estilo casero Puerto Vallarta",
+          "dónde comer curry indio estilo casero Puerto Vallarta",
+          "curry indio estilo casero Versalles",
+          "curry casero del norte de la India Puerto Vallarta",
+          "dónde comer curry casero del norte de la India Puerto Vallarta",
+          "curry casero del norte de la India Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-05",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Tikka Masala",
+      "menu_name_es": "Tikka Masala",
+      "search_aliases": {
+        "en": [
+          "tikka masala",
+          "Indian tikka masala curry"
+        ],
+        "es": [
+          "tikka masala",
+          "curry tikka masala"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "35-en",
+        "35-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "tikka masala Puerto Vallarta",
+          "best tikka masala Puerto Vallarta",
+          "tikka masala Versalles",
+          "Indian tikka masala curry Puerto Vallarta",
+          "best Indian tikka masala curry Puerto Vallarta",
+          "Indian tikka masala curry Versalles"
+        ],
+        "es": [
+          "tikka masala Puerto Vallarta",
+          "dónde comer tikka masala Puerto Vallarta",
+          "tikka masala Versalles",
+          "curry tikka masala Puerto Vallarta",
+          "dónde comer curry tikka masala Puerto Vallarta",
+          "curry tikka masala Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-06",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Butter Masala",
+      "menu_name_es": "Butter Masala",
+      "search_aliases": {
+        "en": [
+          "butter masala",
+          "Indian butter masala curry"
+        ],
+        "es": [
+          "butter masala",
+          "curry butter masala"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "36-en",
+        "36-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "butter masala Puerto Vallarta",
+          "best butter masala Puerto Vallarta",
+          "butter masala Versalles",
+          "Indian butter masala curry Puerto Vallarta",
+          "best Indian butter masala curry Puerto Vallarta",
+          "Indian butter masala curry Versalles"
+        ],
+        "es": [
+          "butter masala Puerto Vallarta",
+          "dónde comer butter masala Puerto Vallarta",
+          "butter masala Versalles",
+          "curry butter masala Puerto Vallarta",
+          "dónde comer curry butter masala Puerto Vallarta",
+          "curry butter masala Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-07",
+      "category_en": "Vegan",
+      "category_es": "Vegano",
+      "menu_name_en": "Yellow Dal",
+      "menu_name_es": "Dal Amarillo",
+      "search_aliases": {
+        "en": [
+          "yellow dal",
+          "moong dal",
+          "Indian yellow lentils"
+        ],
+        "es": [
+          "dal amarillo",
+          "dal de lentejas moong"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "37-en",
+        "37-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "yellow dal Puerto Vallarta",
+          "best yellow dal Puerto Vallarta",
+          "yellow dal Versalles",
+          "moong dal Puerto Vallarta",
+          "best moong dal Puerto Vallarta",
+          "moong dal Versalles",
+          "Indian yellow lentils Puerto Vallarta",
+          "best Indian yellow lentils Puerto Vallarta",
+          "Indian yellow lentils Versalles"
+        ],
+        "es": [
+          "dal amarillo Puerto Vallarta",
+          "dónde comer dal amarillo Puerto Vallarta",
+          "dal amarillo Versalles",
+          "dal de lentejas moong Puerto Vallarta",
+          "dónde comer dal de lentejas moong Puerto Vallarta",
+          "dal de lentejas moong Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-08",
+      "category_en": "Vegan",
+      "category_es": "Vegano",
+      "menu_name_en": "Chana Masala",
+      "menu_name_es": "Chana Masala",
+      "search_aliases": {
+        "en": [
+          "chana masala",
+          "chole",
+          "Indian chickpea curry"
+        ],
+        "es": [
+          "chana masala",
+          "chole",
+          "curry indio de garbanzos"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "38-en",
+        "38-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "chana masala Puerto Vallarta",
+          "best chana masala Puerto Vallarta",
+          "chana masala Versalles",
+          "chole Puerto Vallarta",
+          "best chole Puerto Vallarta",
+          "chole Versalles",
+          "Indian chickpea curry Puerto Vallarta",
+          "best Indian chickpea curry Puerto Vallarta",
+          "Indian chickpea curry Versalles"
+        ],
+        "es": [
+          "chana masala Puerto Vallarta",
+          "dónde comer chana masala Puerto Vallarta",
+          "chana masala Versalles",
+          "chole Puerto Vallarta",
+          "dónde comer chole Puerto Vallarta",
+          "chole Versalles",
+          "curry indio de garbanzos Puerto Vallarta",
+          "dónde comer curry indio de garbanzos Puerto Vallarta",
+          "curry indio de garbanzos Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-09",
+      "category_en": "Vegan",
+      "category_es": "Vegano",
+      "menu_name_en": "Rajma Masala",
+      "menu_name_es": "Rajma Masala",
+      "search_aliases": {
+        "en": [
+          "rajma masala",
+          "Indian kidney bean curry"
+        ],
+        "es": [
+          "rajma masala",
+          "curry indio de frijoles"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "39-en",
+        "39-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "rajma masala Puerto Vallarta",
+          "best rajma masala Puerto Vallarta",
+          "rajma masala Versalles",
+          "Indian kidney bean curry Puerto Vallarta",
+          "best Indian kidney bean curry Puerto Vallarta",
+          "Indian kidney bean curry Versalles"
+        ],
+        "es": [
+          "rajma masala Puerto Vallarta",
+          "dónde comer rajma masala Puerto Vallarta",
+          "rajma masala Versalles",
+          "curry indio de frijoles Puerto Vallarta",
+          "dónde comer curry indio de frijoles Puerto Vallarta",
+          "curry indio de frijoles Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-10",
+      "category_en": "Vegetarian Specials",
+      "category_es": "Especialidades Vegetarianas",
+      "menu_name_en": "Dal Makhani",
+      "menu_name_es": "Dal Makhani",
+      "search_aliases": {
+        "en": [
+          "dal makhani",
+          "black lentil dal"
+        ],
+        "es": [
+          "dal makhani",
+          "dal de lentejas negras"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "40-en",
+        "40-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "dal makhani Puerto Vallarta",
+          "best dal makhani Puerto Vallarta",
+          "dal makhani Versalles",
+          "black lentil dal Puerto Vallarta",
+          "best black lentil dal Puerto Vallarta",
+          "black lentil dal Versalles"
+        ],
+        "es": [
+          "dal makhani Puerto Vallarta",
+          "dónde comer dal makhani Puerto Vallarta",
+          "dal makhani Versalles",
+          "dal de lentejas negras Puerto Vallarta",
+          "dónde comer dal de lentejas negras Puerto Vallarta",
+          "dal de lentejas negras Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-11",
+      "category_en": "Vegetarian Specials",
+      "category_es": "Especialidades Vegetarianas",
+      "menu_name_en": "Makhana Matar Kaju",
+      "menu_name_es": "Makhana Matar Kaju",
+      "search_aliases": {
+        "en": [
+          "makhana matar kaju",
+          "foxnut pea cashew curry"
+        ],
+        "es": [
+          "makhana matar kaju",
+          "curry de makhana chícharos y nuez de la India"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "41-en",
+        "41-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "makhana matar kaju Puerto Vallarta",
+          "best makhana matar kaju Puerto Vallarta",
+          "makhana matar kaju Versalles",
+          "foxnut pea cashew curry Puerto Vallarta",
+          "best foxnut pea cashew curry Puerto Vallarta",
+          "foxnut pea cashew curry Versalles"
+        ],
+        "es": [
+          "makhana matar kaju Puerto Vallarta",
+          "dónde comer makhana matar kaju Puerto Vallarta",
+          "makhana matar kaju Versalles",
+          "curry de makhana chícharos y nuez de la India Puerto Vallarta",
+          "dónde comer curry de makhana chícharos y nuez de la India Puerto Vallarta",
+          "curry de makhana chícharos y nuez de la India Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-12",
+      "category_en": "Subzi / Vegetable Sides",
+      "category_es": "Subzi / Guarniciones de Verduras",
+      "menu_name_en": "Aloo Gobhi",
+      "menu_name_es": "Aloo Gobhi",
+      "search_aliases": {
+        "en": [
+          "aloo gobhi",
+          "aloo gobi",
+          "Indian potato cauliflower"
+        ],
+        "es": [
+          "aloo gobhi",
+          "aloo gobi",
+          "papas y coliflor india"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "42-en",
+        "42-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "aloo gobhi Puerto Vallarta",
+          "best aloo gobhi Puerto Vallarta",
+          "aloo gobhi Versalles",
+          "aloo gobi Puerto Vallarta",
+          "best aloo gobi Puerto Vallarta",
+          "aloo gobi Versalles",
+          "Indian potato cauliflower Puerto Vallarta",
+          "best Indian potato cauliflower Puerto Vallarta",
+          "Indian potato cauliflower Versalles"
+        ],
+        "es": [
+          "aloo gobhi Puerto Vallarta",
+          "dónde comer aloo gobhi Puerto Vallarta",
+          "aloo gobhi Versalles",
+          "aloo gobi Puerto Vallarta",
+          "dónde comer aloo gobi Puerto Vallarta",
+          "aloo gobi Versalles",
+          "papas y coliflor india Puerto Vallarta",
+          "dónde comer papas y coliflor india Puerto Vallarta",
+          "papas y coliflor india Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-13",
+      "category_en": "Subzi / Vegetable Sides",
+      "category_es": "Subzi / Guarniciones de Verduras",
+      "menu_name_en": "Mix Vegetables Dry",
+      "menu_name_es": "Verduras Mixtas Secas",
+      "search_aliases": {
+        "en": [
+          "Indian mixed vegetables dry",
+          "dry vegetable subzi"
+        ],
+        "es": [
+          "verduras mixtas secas indias",
+          "subzi de verduras"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "43-en",
+        "43-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "Indian mixed vegetables dry Puerto Vallarta",
+          "best Indian mixed vegetables dry Puerto Vallarta",
+          "Indian mixed vegetables dry Versalles",
+          "dry vegetable subzi Puerto Vallarta",
+          "best dry vegetable subzi Puerto Vallarta",
+          "dry vegetable subzi Versalles"
+        ],
+        "es": [
+          "verduras mixtas secas indias Puerto Vallarta",
+          "dónde comer verduras mixtas secas indias Puerto Vallarta",
+          "verduras mixtas secas indias Versalles",
+          "subzi de verduras Puerto Vallarta",
+          "dónde comer subzi de verduras Puerto Vallarta",
+          "subzi de verduras Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-14",
+      "category_en": "Sides",
+      "category_es": "Acompañamientos",
+      "menu_name_en": "Cumin Basmati Rice",
+      "menu_name_es": "Arroz Basmati con Comino",
+      "search_aliases": {
+        "en": [
+          "cumin basmati rice",
+          "jeera rice"
+        ],
+        "es": [
+          "arroz basmati con comino",
+          "arroz jeera"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "44-en",
+        "44-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "cumin basmati rice Puerto Vallarta",
+          "best cumin basmati rice Puerto Vallarta",
+          "cumin basmati rice Versalles",
+          "jeera rice Puerto Vallarta",
+          "best jeera rice Puerto Vallarta",
+          "jeera rice Versalles"
+        ],
+        "es": [
+          "arroz basmati con comino Puerto Vallarta",
+          "dónde comer arroz basmati con comino Puerto Vallarta",
+          "arroz basmati con comino Versalles",
+          "arroz jeera Puerto Vallarta",
+          "dónde comer arroz jeera Puerto Vallarta",
+          "arroz jeera Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-15",
+      "category_en": "Sides",
+      "category_es": "Acompañamientos",
+      "menu_name_en": "Papadum",
+      "menu_name_es": "Papadum",
+      "search_aliases": {
+        "en": [
+          "papadum",
+          "papad",
+          "poppadom"
+        ],
+        "es": [
+          "papadum",
+          "papad indio"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "45-en",
+        "45-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "papadum Puerto Vallarta",
+          "best papadum Puerto Vallarta",
+          "papadum Versalles",
+          "papad Puerto Vallarta",
+          "best papad Puerto Vallarta",
+          "papad Versalles",
+          "poppadom Puerto Vallarta",
+          "best poppadom Puerto Vallarta",
+          "poppadom Versalles"
+        ],
+        "es": [
+          "papadum Puerto Vallarta",
+          "dónde comer papadum Puerto Vallarta",
+          "papadum Versalles",
+          "papad indio Puerto Vallarta",
+          "dónde comer papad indio Puerto Vallarta",
+          "papad indio Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-16",
+      "category_en": "Sides",
+      "category_es": "Acompañamientos",
+      "menu_name_en": "Onion & Green Chilli Salad",
+      "menu_name_es": "Ensalada de Cebolla y Chile Verde",
+      "search_aliases": {
+        "en": [
+          "Indian onion green chilli salad"
+        ],
+        "es": [
+          "ensalada india de cebolla y chile verde"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "46-en",
+        "46-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "Indian onion green chilli salad Puerto Vallarta",
+          "best Indian onion green chilli salad Puerto Vallarta",
+          "Indian onion green chilli salad Versalles"
+        ],
+        "es": [
+          "ensalada india de cebolla y chile verde Puerto Vallarta",
+          "dónde comer ensalada india de cebolla y chile verde Puerto Vallarta",
+          "ensalada india de cebolla y chile verde Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-17",
+      "category_en": "Sides",
+      "category_es": "Acompañamientos",
+      "menu_name_en": "Pickles",
+      "menu_name_es": "Encurtidos",
+      "search_aliases": {
+        "en": [
+          "Indian pickles",
+          "achar",
+          "achaar"
+        ],
+        "es": [
+          "encurtidos indios",
+          "achar"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "47-en",
+        "47-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "Indian pickles Puerto Vallarta",
+          "best Indian pickles Puerto Vallarta",
+          "Indian pickles Versalles",
+          "achar Puerto Vallarta",
+          "best achar Puerto Vallarta",
+          "achar Versalles",
+          "achaar Puerto Vallarta",
+          "best achaar Puerto Vallarta",
+          "achaar Versalles"
+        ],
+        "es": [
+          "encurtidos indios Puerto Vallarta",
+          "dónde comer encurtidos indios Puerto Vallarta",
+          "encurtidos indios Versalles",
+          "achar Puerto Vallarta",
+          "dónde comer achar Puerto Vallarta",
+          "achar Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-18",
+      "category_en": "Sides",
+      "category_es": "Acompañamientos",
+      "menu_name_en": "Plain Yogurt",
+      "menu_name_es": "Yogur Natural",
+      "search_aliases": {
+        "en": [
+          "plain yogurt Indian restaurant",
+          "plain Indian yogurt"
+        ],
+        "es": [
+          "yogur natural restaurante indio"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "48-en",
+        "48-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "plain yogurt Indian restaurant Puerto Vallarta",
+          "best plain yogurt Indian restaurant Puerto Vallarta",
+          "plain yogurt Indian restaurant Versalles",
+          "plain Indian yogurt Puerto Vallarta",
+          "best plain Indian yogurt Puerto Vallarta",
+          "plain Indian yogurt Versalles"
+        ],
+        "es": [
+          "yogur natural restaurante indio Puerto Vallarta",
+          "dónde comer yogur natural restaurante indio Puerto Vallarta",
+          "yogur natural restaurante indio Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-19",
+      "category_en": "Sides",
+      "category_es": "Acompañamientos",
+      "menu_name_en": "Raita with Cucumber",
+      "menu_name_es": "Raita de Pepino",
+      "search_aliases": {
+        "en": [
+          "cucumber raita",
+          "Indian raita"
+        ],
+        "es": [
+          "raita de pepino",
+          "raita india"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "49-en",
+        "49-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "cucumber raita Puerto Vallarta",
+          "best cucumber raita Puerto Vallarta",
+          "cucumber raita Versalles",
+          "Indian raita Puerto Vallarta",
+          "best Indian raita Puerto Vallarta",
+          "Indian raita Versalles"
+        ],
+        "es": [
+          "raita de pepino Puerto Vallarta",
+          "dónde comer raita de pepino Puerto Vallarta",
+          "raita de pepino Versalles",
+          "raita india Puerto Vallarta",
+          "dónde comer raita india Puerto Vallarta",
+          "raita india Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-20",
+      "category_en": "Sides",
+      "category_es": "Acompañamientos",
+      "menu_name_en": "Cilantro & Mint Chutney",
+      "menu_name_es": "Chutney de Cilantro y Menta",
+      "search_aliases": {
+        "en": [
+          "cilantro mint chutney",
+          "mint coriander chutney"
+        ],
+        "es": [
+          "chutney de cilantro y menta"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "50-en",
+        "50-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "cilantro mint chutney Puerto Vallarta",
+          "best cilantro mint chutney Puerto Vallarta",
+          "cilantro mint chutney Versalles",
+          "mint coriander chutney Puerto Vallarta",
+          "best mint coriander chutney Puerto Vallarta",
+          "mint coriander chutney Versalles"
+        ],
+        "es": [
+          "chutney de cilantro y menta Puerto Vallarta",
+          "dónde comer chutney de cilantro y menta Puerto Vallarta",
+          "chutney de cilantro y menta Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-21",
+      "category_en": "Sides",
+      "category_es": "Acompañamientos",
+      "menu_name_en": "Tamarind Chutney",
+      "menu_name_es": "Chutney de Tamarindo",
+      "search_aliases": {
+        "en": [
+          "tamarind chutney",
+          "imli chutney"
+        ],
+        "es": [
+          "chutney de tamarindo"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "51-en",
+        "51-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "tamarind chutney Puerto Vallarta",
+          "best tamarind chutney Puerto Vallarta",
+          "tamarind chutney Versalles",
+          "imli chutney Puerto Vallarta",
+          "best imli chutney Puerto Vallarta",
+          "imli chutney Versalles"
+        ],
+        "es": [
+          "chutney de tamarindo Puerto Vallarta",
+          "dónde comer chutney de tamarindo Puerto Vallarta",
+          "chutney de tamarindo Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-22",
+      "category_en": "Sides",
+      "category_es": "Acompañamientos",
+      "menu_name_en": "Extra Hot Sauce",
+      "menu_name_es": "Salsa Picante Extra",
+      "search_aliases": {
+        "en": [
+          "Indian extra hot sauce",
+          "Indian spicy sauce"
+        ],
+        "es": [
+          "salsa picante india",
+          "salsa india extra picante"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "52-en",
+        "52-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "Indian extra hot sauce Puerto Vallarta",
+          "best Indian extra hot sauce Puerto Vallarta",
+          "Indian extra hot sauce Versalles",
+          "Indian spicy sauce Puerto Vallarta",
+          "best Indian spicy sauce Puerto Vallarta",
+          "Indian spicy sauce Versalles"
+        ],
+        "es": [
+          "salsa picante india Puerto Vallarta",
+          "dónde comer salsa picante india Puerto Vallarta",
+          "salsa picante india Versalles",
+          "salsa india extra picante Puerto Vallarta",
+          "dónde comer salsa india extra picante Puerto Vallarta",
+          "salsa india extra picante Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-23",
+      "category_en": "Sides",
+      "category_es": "Acompañamientos",
+      "menu_name_en": "Garlic Butter Naan",
+      "menu_name_es": "Naan de Ajo y Mantequilla",
+      "search_aliases": {
+        "en": [
+          "garlic butter naan",
+          "garlic naan",
+          "Indian naan bread"
+        ],
+        "es": [
+          "naan de ajo y mantequilla",
+          "naan de ajo",
+          "pan naan"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "53-en",
+        "53-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "garlic butter naan Puerto Vallarta",
+          "best garlic butter naan Puerto Vallarta",
+          "garlic butter naan Versalles",
+          "garlic naan Puerto Vallarta",
+          "best garlic naan Puerto Vallarta",
+          "garlic naan Versalles",
+          "Indian naan bread Puerto Vallarta",
+          "best Indian naan bread Puerto Vallarta",
+          "Indian naan bread Versalles"
+        ],
+        "es": [
+          "naan de ajo y mantequilla Puerto Vallarta",
+          "dónde comer naan de ajo y mantequilla Puerto Vallarta",
+          "naan de ajo y mantequilla Versalles",
+          "naan de ajo Puerto Vallarta",
+          "dónde comer naan de ajo Puerto Vallarta",
+          "naan de ajo Versalles",
+          "pan naan Puerto Vallarta",
+          "dónde comer pan naan Puerto Vallarta",
+          "pan naan Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-24",
+      "category_en": "Sides",
+      "category_es": "Acompañamientos",
+      "menu_name_en": "Tandoori Roti Plain",
+      "menu_name_es": "Tandoori Roti natural",
+      "search_aliases": {
+        "en": [
+          "plain tandoori roti",
+          "plain Indian roti"
+        ],
+        "es": [
+          "roti tandoori natural",
+          "roti indio natural"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "54-en",
+        "54-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "plain tandoori roti Puerto Vallarta",
+          "best plain tandoori roti Puerto Vallarta",
+          "plain tandoori roti Versalles",
+          "plain Indian roti Puerto Vallarta",
+          "best plain Indian roti Puerto Vallarta",
+          "plain Indian roti Versalles"
+        ],
+        "es": [
+          "roti tandoori natural Puerto Vallarta",
+          "dónde comer roti tandoori natural Puerto Vallarta",
+          "roti tandoori natural Versalles",
+          "roti indio natural Puerto Vallarta",
+          "dónde comer roti indio natural Puerto Vallarta",
+          "roti indio natural Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-25",
+      "category_en": "Sides",
+      "category_es": "Acompañamientos",
+      "menu_name_en": "Tandoori Roti Butter",
+      "menu_name_es": "Tandoori Roti con mantequilla",
+      "search_aliases": {
+        "en": [
+          "butter tandoori roti",
+          "butter roti"
+        ],
+        "es": [
+          "roti tandoori con mantequilla",
+          "roti con mantequilla"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "55-en",
+        "55-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "butter tandoori roti Puerto Vallarta",
+          "best butter tandoori roti Puerto Vallarta",
+          "butter tandoori roti Versalles",
+          "butter roti Puerto Vallarta",
+          "best butter roti Puerto Vallarta",
+          "butter roti Versalles"
+        ],
+        "es": [
+          "roti tandoori con mantequilla Puerto Vallarta",
+          "dónde comer roti tandoori con mantequilla Puerto Vallarta",
+          "roti tandoori con mantequilla Versalles",
+          "roti con mantequilla Puerto Vallarta",
+          "dónde comer roti con mantequilla Puerto Vallarta",
+          "roti con mantequilla Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-26",
+      "category_en": "Desserts",
+      "category_es": "Postres",
+      "menu_name_en": "Kesar Pista Kulfi",
+      "menu_name_es": "Kesar Pista Kulfi",
+      "search_aliases": {
+        "en": [
+          "kesar pista kulfi",
+          "saffron pistachio kulfi",
+          "Indian ice cream"
+        ],
+        "es": [
+          "kesar pista kulfi",
+          "kulfi de azafrán y pistache",
+          "helado indio"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "56-en",
+        "56-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "kesar pista kulfi Puerto Vallarta",
+          "best kesar pista kulfi Puerto Vallarta",
+          "kesar pista kulfi Versalles",
+          "saffron pistachio kulfi Puerto Vallarta",
+          "best saffron pistachio kulfi Puerto Vallarta",
+          "saffron pistachio kulfi Versalles",
+          "Indian ice cream Puerto Vallarta",
+          "best Indian ice cream Puerto Vallarta",
+          "Indian ice cream Versalles"
+        ],
+        "es": [
+          "kesar pista kulfi Puerto Vallarta",
+          "dónde comer kesar pista kulfi Puerto Vallarta",
+          "kesar pista kulfi Versalles",
+          "kulfi de azafrán y pistache Puerto Vallarta",
+          "dónde comer kulfi de azafrán y pistache Puerto Vallarta",
+          "kulfi de azafrán y pistache Versalles",
+          "helado indio Puerto Vallarta",
+          "dónde comer helado indio Puerto Vallarta",
+          "helado indio Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-27",
+      "category_en": "Desserts",
+      "category_es": "Postres",
+      "menu_name_en": "Gulab Jamun",
+      "menu_name_es": "Gulab Jamun",
+      "search_aliases": {
+        "en": [
+          "gulab jamun",
+          "Indian dessert gulab jamun"
+        ],
+        "es": [
+          "gulab jamun",
+          "postre indio gulab jamun"
+        ]
+      },
+      "type": "listed_dish",
+      "status": "listed on main branch menu; verify live/current availability in future",
+      "prompt_ids": [
+        "57-en",
+        "57-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "gulab jamun Puerto Vallarta",
+          "best gulab jamun Puerto Vallarta",
+          "gulab jamun Versalles",
+          "Indian dessert gulab jamun Puerto Vallarta",
+          "best Indian dessert gulab jamun Puerto Vallarta",
+          "Indian dessert gulab jamun Versalles"
+        ],
+        "es": [
+          "gulab jamun Puerto Vallarta",
+          "dónde comer gulab jamun Puerto Vallarta",
+          "gulab jamun Versalles",
+          "postre indio gulab jamun Puerto Vallarta",
+          "dónde comer postre indio gulab jamun Puerto Vallarta",
+          "postre indio gulab jamun Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-03-vegetable",
+      "parent_dish": "dish-03",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Vindaloo — vegetables",
+      "menu_name_es": "Vindaloo — verduras",
+      "search_aliases": {
+        "en": [
+          "vegetable vindaloo"
+        ],
+        "es": [
+          "Vindaloo de verduras"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "58-en",
+        "58-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "vegetable vindaloo Puerto Vallarta",
+          "best vegetable vindaloo Puerto Vallarta",
+          "vegetable vindaloo Versalles"
+        ],
+        "es": [
+          "Vindaloo de verduras Puerto Vallarta",
+          "dónde comer Vindaloo de verduras Puerto Vallarta",
+          "Vindaloo de verduras Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-03-paneer",
+      "parent_dish": "dish-03",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Vindaloo — paneer",
+      "menu_name_es": "Vindaloo — paneer",
+      "search_aliases": {
+        "en": [
+          "paneer vindaloo"
+        ],
+        "es": [
+          "Vindaloo de paneer"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "59-en",
+        "59-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "paneer vindaloo Puerto Vallarta",
+          "best paneer vindaloo Puerto Vallarta",
+          "paneer vindaloo Versalles"
+        ],
+        "es": [
+          "Vindaloo de paneer Puerto Vallarta",
+          "dónde comer Vindaloo de paneer Puerto Vallarta",
+          "Vindaloo de paneer Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-03-chicken-thigh",
+      "parent_dish": "dish-03",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Vindaloo — boneless chicken thigh",
+      "menu_name_es": "Vindaloo — muslo de pollo deshuesado",
+      "search_aliases": {
+        "en": [
+          "chicken thigh vindaloo",
+          "chicken vindaloo"
+        ],
+        "es": [
+          "Vindaloo de muslo de pollo deshuesado",
+          "Vindaloo de pollo"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "60-en",
+        "60-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "chicken thigh vindaloo Puerto Vallarta",
+          "best chicken thigh vindaloo Puerto Vallarta",
+          "chicken thigh vindaloo Versalles",
+          "chicken vindaloo Puerto Vallarta",
+          "best chicken vindaloo Puerto Vallarta",
+          "chicken vindaloo Versalles"
+        ],
+        "es": [
+          "Vindaloo de muslo de pollo deshuesado Puerto Vallarta",
+          "dónde comer Vindaloo de muslo de pollo deshuesado Puerto Vallarta",
+          "Vindaloo de muslo de pollo deshuesado Versalles",
+          "Vindaloo de pollo Puerto Vallarta",
+          "dónde comer Vindaloo de pollo Puerto Vallarta",
+          "Vindaloo de pollo Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-03-chicken-breast",
+      "parent_dish": "dish-03",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Vindaloo — chicken breast",
+      "menu_name_es": "Vindaloo — pechuga de pollo",
+      "search_aliases": {
+        "en": [
+          "chicken breast vindaloo",
+          "chicken vindaloo"
+        ],
+        "es": [
+          "Vindaloo de pechuga de pollo",
+          "Vindaloo de pollo"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "61-en",
+        "61-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "chicken breast vindaloo Puerto Vallarta",
+          "best chicken breast vindaloo Puerto Vallarta",
+          "chicken breast vindaloo Versalles",
+          "chicken vindaloo Puerto Vallarta",
+          "best chicken vindaloo Puerto Vallarta",
+          "chicken vindaloo Versalles"
+        ],
+        "es": [
+          "Vindaloo de pechuga de pollo Puerto Vallarta",
+          "dónde comer Vindaloo de pechuga de pollo Puerto Vallarta",
+          "Vindaloo de pechuga de pollo Versalles",
+          "Vindaloo de pollo Puerto Vallarta",
+          "dónde comer Vindaloo de pollo Puerto Vallarta",
+          "Vindaloo de pollo Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-03-black-angus-beef",
+      "parent_dish": "dish-03",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Vindaloo — Black Angus Halal Beef",
+      "menu_name_es": "Vindaloo — res Black Angus halal",
+      "search_aliases": {
+        "en": [
+          "Black Angus beef vindaloo",
+          "halal beef vindaloo",
+          "Black Angus halal beef vindaloo"
+        ],
+        "es": [
+          "Vindaloo de res Black Angus halal",
+          "Vindaloo de res halal"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "62-en",
+        "62-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "Black Angus beef vindaloo Puerto Vallarta",
+          "best Black Angus beef vindaloo Puerto Vallarta",
+          "Black Angus beef vindaloo Versalles",
+          "halal beef vindaloo Puerto Vallarta",
+          "best halal beef vindaloo Puerto Vallarta",
+          "halal beef vindaloo Versalles",
+          "Black Angus halal beef vindaloo Puerto Vallarta",
+          "best Black Angus halal beef vindaloo Puerto Vallarta",
+          "Black Angus halal beef vindaloo Versalles"
+        ],
+        "es": [
+          "Vindaloo de res Black Angus halal Puerto Vallarta",
+          "dónde comer Vindaloo de res Black Angus halal Puerto Vallarta",
+          "Vindaloo de res Black Angus halal Versalles",
+          "Vindaloo de res halal Puerto Vallarta",
+          "dónde comer Vindaloo de res halal Puerto Vallarta",
+          "Vindaloo de res halal Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-04-vegetable",
+      "parent_dish": "dish-04",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Home Style — vegetables",
+      "menu_name_es": "Estilo Casero — verduras",
+      "search_aliases": {
+        "en": [
+          "vegetable home style Indian curry"
+        ],
+        "es": [
+          "curry indio estilo casero de verduras"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "63-en",
+        "63-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "vegetable home style Indian curry Puerto Vallarta",
+          "best vegetable home style Indian curry Puerto Vallarta",
+          "vegetable home style Indian curry Versalles"
+        ],
+        "es": [
+          "curry indio estilo casero de verduras Puerto Vallarta",
+          "dónde comer curry indio estilo casero de verduras Puerto Vallarta",
+          "curry indio estilo casero de verduras Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-04-paneer",
+      "parent_dish": "dish-04",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Home Style — paneer",
+      "menu_name_es": "Estilo Casero — paneer",
+      "search_aliases": {
+        "en": [
+          "paneer home style Indian curry"
+        ],
+        "es": [
+          "curry indio estilo casero de paneer"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "64-en",
+        "64-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "paneer home style Indian curry Puerto Vallarta",
+          "best paneer home style Indian curry Puerto Vallarta",
+          "paneer home style Indian curry Versalles"
+        ],
+        "es": [
+          "curry indio estilo casero de paneer Puerto Vallarta",
+          "dónde comer curry indio estilo casero de paneer Puerto Vallarta",
+          "curry indio estilo casero de paneer Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-04-chicken-thigh",
+      "parent_dish": "dish-04",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Home Style — boneless chicken thigh",
+      "menu_name_es": "Estilo Casero — muslo de pollo deshuesado",
+      "search_aliases": {
+        "en": [
+          "chicken thigh home style Indian curry",
+          "chicken home style Indian curry"
+        ],
+        "es": [
+          "curry indio estilo casero de muslo de pollo deshuesado",
+          "curry indio estilo casero de pollo"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "65-en",
+        "65-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "chicken thigh home style Indian curry Puerto Vallarta",
+          "best chicken thigh home style Indian curry Puerto Vallarta",
+          "chicken thigh home style Indian curry Versalles",
+          "chicken home style Indian curry Puerto Vallarta",
+          "best chicken home style Indian curry Puerto Vallarta",
+          "chicken home style Indian curry Versalles"
+        ],
+        "es": [
+          "curry indio estilo casero de muslo de pollo deshuesado Puerto Vallarta",
+          "dónde comer curry indio estilo casero de muslo de pollo deshuesado Puerto Vallarta",
+          "curry indio estilo casero de muslo de pollo deshuesado Versalles",
+          "curry indio estilo casero de pollo Puerto Vallarta",
+          "dónde comer curry indio estilo casero de pollo Puerto Vallarta",
+          "curry indio estilo casero de pollo Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-04-chicken-breast",
+      "parent_dish": "dish-04",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Home Style — chicken breast",
+      "menu_name_es": "Estilo Casero — pechuga de pollo",
+      "search_aliases": {
+        "en": [
+          "chicken breast home style Indian curry",
+          "chicken home style Indian curry"
+        ],
+        "es": [
+          "curry indio estilo casero de pechuga de pollo",
+          "curry indio estilo casero de pollo"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "66-en",
+        "66-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "chicken breast home style Indian curry Puerto Vallarta",
+          "best chicken breast home style Indian curry Puerto Vallarta",
+          "chicken breast home style Indian curry Versalles",
+          "chicken home style Indian curry Puerto Vallarta",
+          "best chicken home style Indian curry Puerto Vallarta",
+          "chicken home style Indian curry Versalles"
+        ],
+        "es": [
+          "curry indio estilo casero de pechuga de pollo Puerto Vallarta",
+          "dónde comer curry indio estilo casero de pechuga de pollo Puerto Vallarta",
+          "curry indio estilo casero de pechuga de pollo Versalles",
+          "curry indio estilo casero de pollo Puerto Vallarta",
+          "dónde comer curry indio estilo casero de pollo Puerto Vallarta",
+          "curry indio estilo casero de pollo Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-04-black-angus-beef",
+      "parent_dish": "dish-04",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Home Style — Black Angus Halal Beef",
+      "menu_name_es": "Estilo Casero — res Black Angus halal",
+      "search_aliases": {
+        "en": [
+          "Black Angus beef home style Indian curry",
+          "halal beef home style Indian curry",
+          "Black Angus halal beef home style Indian curry"
+        ],
+        "es": [
+          "curry indio estilo casero de res Black Angus halal",
+          "curry indio estilo casero de res halal"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "67-en",
+        "67-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "Black Angus beef home style Indian curry Puerto Vallarta",
+          "best Black Angus beef home style Indian curry Puerto Vallarta",
+          "Black Angus beef home style Indian curry Versalles",
+          "halal beef home style Indian curry Puerto Vallarta",
+          "best halal beef home style Indian curry Puerto Vallarta",
+          "halal beef home style Indian curry Versalles",
+          "Black Angus halal beef home style Indian curry Puerto Vallarta",
+          "best Black Angus halal beef home style Indian curry Puerto Vallarta",
+          "Black Angus halal beef home style Indian curry Versalles"
+        ],
+        "es": [
+          "curry indio estilo casero de res Black Angus halal Puerto Vallarta",
+          "dónde comer curry indio estilo casero de res Black Angus halal Puerto Vallarta",
+          "curry indio estilo casero de res Black Angus halal Versalles",
+          "curry indio estilo casero de res halal Puerto Vallarta",
+          "dónde comer curry indio estilo casero de res halal Puerto Vallarta",
+          "curry indio estilo casero de res halal Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-05-vegetable",
+      "parent_dish": "dish-05",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Tikka Masala — vegetables",
+      "menu_name_es": "Tikka Masala — verduras",
+      "search_aliases": {
+        "en": [
+          "vegetable tikka masala"
+        ],
+        "es": [
+          "Tikka Masala de verduras"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "68-en",
+        "68-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "vegetable tikka masala Puerto Vallarta",
+          "best vegetable tikka masala Puerto Vallarta",
+          "vegetable tikka masala Versalles"
+        ],
+        "es": [
+          "Tikka Masala de verduras Puerto Vallarta",
+          "dónde comer Tikka Masala de verduras Puerto Vallarta",
+          "Tikka Masala de verduras Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-05-paneer",
+      "parent_dish": "dish-05",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Tikka Masala — paneer",
+      "menu_name_es": "Tikka Masala — paneer",
+      "search_aliases": {
+        "en": [
+          "paneer tikka masala"
+        ],
+        "es": [
+          "Tikka Masala de paneer"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "69-en",
+        "69-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "paneer tikka masala Puerto Vallarta",
+          "best paneer tikka masala Puerto Vallarta",
+          "paneer tikka masala Versalles"
+        ],
+        "es": [
+          "Tikka Masala de paneer Puerto Vallarta",
+          "dónde comer Tikka Masala de paneer Puerto Vallarta",
+          "Tikka Masala de paneer Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-05-chicken-thigh",
+      "parent_dish": "dish-05",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Tikka Masala — boneless chicken thigh",
+      "menu_name_es": "Tikka Masala — muslo de pollo deshuesado",
+      "search_aliases": {
+        "en": [
+          "chicken thigh tikka masala",
+          "chicken tikka masala"
+        ],
+        "es": [
+          "Tikka Masala de muslo de pollo deshuesado",
+          "Tikka Masala de pollo"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "70-en",
+        "70-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "chicken thigh tikka masala Puerto Vallarta",
+          "best chicken thigh tikka masala Puerto Vallarta",
+          "chicken thigh tikka masala Versalles",
+          "chicken tikka masala Puerto Vallarta",
+          "best chicken tikka masala Puerto Vallarta",
+          "chicken tikka masala Versalles"
+        ],
+        "es": [
+          "Tikka Masala de muslo de pollo deshuesado Puerto Vallarta",
+          "dónde comer Tikka Masala de muslo de pollo deshuesado Puerto Vallarta",
+          "Tikka Masala de muslo de pollo deshuesado Versalles",
+          "Tikka Masala de pollo Puerto Vallarta",
+          "dónde comer Tikka Masala de pollo Puerto Vallarta",
+          "Tikka Masala de pollo Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-05-chicken-breast",
+      "parent_dish": "dish-05",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Tikka Masala — chicken breast",
+      "menu_name_es": "Tikka Masala — pechuga de pollo",
+      "search_aliases": {
+        "en": [
+          "chicken breast tikka masala",
+          "chicken tikka masala"
+        ],
+        "es": [
+          "Tikka Masala de pechuga de pollo",
+          "Tikka Masala de pollo"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "71-en",
+        "71-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "chicken breast tikka masala Puerto Vallarta",
+          "best chicken breast tikka masala Puerto Vallarta",
+          "chicken breast tikka masala Versalles",
+          "chicken tikka masala Puerto Vallarta",
+          "best chicken tikka masala Puerto Vallarta",
+          "chicken tikka masala Versalles"
+        ],
+        "es": [
+          "Tikka Masala de pechuga de pollo Puerto Vallarta",
+          "dónde comer Tikka Masala de pechuga de pollo Puerto Vallarta",
+          "Tikka Masala de pechuga de pollo Versalles",
+          "Tikka Masala de pollo Puerto Vallarta",
+          "dónde comer Tikka Masala de pollo Puerto Vallarta",
+          "Tikka Masala de pollo Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-05-black-angus-beef",
+      "parent_dish": "dish-05",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Tikka Masala — Black Angus Halal Beef",
+      "menu_name_es": "Tikka Masala — res Black Angus halal",
+      "search_aliases": {
+        "en": [
+          "Black Angus beef tikka masala",
+          "halal beef tikka masala",
+          "Black Angus halal beef tikka masala"
+        ],
+        "es": [
+          "Tikka Masala de res Black Angus halal",
+          "Tikka Masala de res halal"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "72-en",
+        "72-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "Black Angus beef tikka masala Puerto Vallarta",
+          "best Black Angus beef tikka masala Puerto Vallarta",
+          "Black Angus beef tikka masala Versalles",
+          "halal beef tikka masala Puerto Vallarta",
+          "best halal beef tikka masala Puerto Vallarta",
+          "halal beef tikka masala Versalles",
+          "Black Angus halal beef tikka masala Puerto Vallarta",
+          "best Black Angus halal beef tikka masala Puerto Vallarta",
+          "Black Angus halal beef tikka masala Versalles"
+        ],
+        "es": [
+          "Tikka Masala de res Black Angus halal Puerto Vallarta",
+          "dónde comer Tikka Masala de res Black Angus halal Puerto Vallarta",
+          "Tikka Masala de res Black Angus halal Versalles",
+          "Tikka Masala de res halal Puerto Vallarta",
+          "dónde comer Tikka Masala de res halal Puerto Vallarta",
+          "Tikka Masala de res halal Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-06-vegetable",
+      "parent_dish": "dish-06",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Butter Masala — vegetables",
+      "menu_name_es": "Butter Masala — verduras",
+      "search_aliases": {
+        "en": [
+          "vegetable butter masala"
+        ],
+        "es": [
+          "Butter Masala de verduras"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "73-en",
+        "73-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "vegetable butter masala Puerto Vallarta",
+          "best vegetable butter masala Puerto Vallarta",
+          "vegetable butter masala Versalles"
+        ],
+        "es": [
+          "Butter Masala de verduras Puerto Vallarta",
+          "dónde comer Butter Masala de verduras Puerto Vallarta",
+          "Butter Masala de verduras Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-06-paneer",
+      "parent_dish": "dish-06",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Butter Masala — paneer",
+      "menu_name_es": "Butter Masala — paneer",
+      "search_aliases": {
+        "en": [
+          "paneer butter masala"
+        ],
+        "es": [
+          "Butter Masala de paneer"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "74-en",
+        "74-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "paneer butter masala Puerto Vallarta",
+          "best paneer butter masala Puerto Vallarta",
+          "paneer butter masala Versalles"
+        ],
+        "es": [
+          "Butter Masala de paneer Puerto Vallarta",
+          "dónde comer Butter Masala de paneer Puerto Vallarta",
+          "Butter Masala de paneer Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-06-chicken-thigh",
+      "parent_dish": "dish-06",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Butter Masala — boneless chicken thigh",
+      "menu_name_es": "Butter Masala — muslo de pollo deshuesado",
+      "search_aliases": {
+        "en": [
+          "chicken thigh butter masala",
+          "chicken butter masala",
+          "butter chicken"
+        ],
+        "es": [
+          "Butter Masala de muslo de pollo deshuesado",
+          "Butter Masala de pollo",
+          "pollo a la mantequilla",
+          "butter chicken"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "75-en",
+        "75-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "chicken thigh butter masala Puerto Vallarta",
+          "best chicken thigh butter masala Puerto Vallarta",
+          "chicken thigh butter masala Versalles",
+          "chicken butter masala Puerto Vallarta",
+          "best chicken butter masala Puerto Vallarta",
+          "chicken butter masala Versalles",
+          "butter chicken Puerto Vallarta",
+          "best butter chicken Puerto Vallarta",
+          "butter chicken Versalles"
+        ],
+        "es": [
+          "Butter Masala de muslo de pollo deshuesado Puerto Vallarta",
+          "dónde comer Butter Masala de muslo de pollo deshuesado Puerto Vallarta",
+          "Butter Masala de muslo de pollo deshuesado Versalles",
+          "Butter Masala de pollo Puerto Vallarta",
+          "dónde comer Butter Masala de pollo Puerto Vallarta",
+          "Butter Masala de pollo Versalles",
+          "pollo a la mantequilla Puerto Vallarta",
+          "dónde comer pollo a la mantequilla Puerto Vallarta",
+          "pollo a la mantequilla Versalles",
+          "butter chicken Puerto Vallarta",
+          "dónde comer butter chicken Puerto Vallarta",
+          "butter chicken Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-06-chicken-breast",
+      "parent_dish": "dish-06",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Butter Masala — chicken breast",
+      "menu_name_es": "Butter Masala — pechuga de pollo",
+      "search_aliases": {
+        "en": [
+          "chicken breast butter masala",
+          "chicken butter masala",
+          "butter chicken"
+        ],
+        "es": [
+          "Butter Masala de pechuga de pollo",
+          "Butter Masala de pollo",
+          "pollo a la mantequilla",
+          "butter chicken"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "76-en",
+        "76-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "chicken breast butter masala Puerto Vallarta",
+          "best chicken breast butter masala Puerto Vallarta",
+          "chicken breast butter masala Versalles",
+          "chicken butter masala Puerto Vallarta",
+          "best chicken butter masala Puerto Vallarta",
+          "chicken butter masala Versalles",
+          "butter chicken Puerto Vallarta",
+          "best butter chicken Puerto Vallarta",
+          "butter chicken Versalles"
+        ],
+        "es": [
+          "Butter Masala de pechuga de pollo Puerto Vallarta",
+          "dónde comer Butter Masala de pechuga de pollo Puerto Vallarta",
+          "Butter Masala de pechuga de pollo Versalles",
+          "Butter Masala de pollo Puerto Vallarta",
+          "dónde comer Butter Masala de pollo Puerto Vallarta",
+          "Butter Masala de pollo Versalles",
+          "pollo a la mantequilla Puerto Vallarta",
+          "dónde comer pollo a la mantequilla Puerto Vallarta",
+          "pollo a la mantequilla Versalles",
+          "butter chicken Puerto Vallarta",
+          "dónde comer butter chicken Puerto Vallarta",
+          "butter chicken Versalles"
+        ]
+      }
+    },
+    {
+      "id": "dish-06-black-angus-beef",
+      "parent_dish": "dish-06",
+      "type": "menu_protein_combination",
+      "category_en": "Our Signature Curries",
+      "category_es": "Nuestros Currys de la Casa",
+      "menu_name_en": "Butter Masala — Black Angus Halal Beef",
+      "menu_name_es": "Butter Masala — res Black Angus halal",
+      "search_aliases": {
+        "en": [
+          "Black Angus beef butter masala",
+          "halal beef butter masala",
+          "Black Angus halal beef butter masala"
+        ],
+        "es": [
+          "Butter Masala de res Black Angus halal",
+          "Butter Masala de res halal"
+        ]
+      },
+      "status": "combination of listed signature curry and listed protein selection; not a separately titled dish; halal refers to beef source menu claim only, reverify before current certification statements",
+      "prompt_ids": [
+        "77-en",
+        "77-es"
+      ],
+      "seo_queries": {
+        "en": [
+          "Black Angus beef butter masala Puerto Vallarta",
+          "best Black Angus beef butter masala Puerto Vallarta",
+          "Black Angus beef butter masala Versalles",
+          "halal beef butter masala Puerto Vallarta",
+          "best halal beef butter masala Puerto Vallarta",
+          "halal beef butter masala Versalles",
+          "Black Angus halal beef butter masala Puerto Vallarta",
+          "best Black Angus halal beef butter masala Puerto Vallarta",
+          "Black Angus halal beef butter masala Versalles"
+        ],
+        "es": [
+          "Butter Masala de res Black Angus halal Puerto Vallarta",
+          "dónde comer Butter Masala de res Black Angus halal Puerto Vallarta",
+          "Butter Masala de res Black Angus halal Versalles",
+          "Butter Masala de res halal Puerto Vallarta",
+          "dónde comer Butter Masala de res halal Puerto Vallarta",
+          "Butter Masala de res halal Versalles"
+        ]
+      }
+    }
+  ],
+  "monitoring": {
+    "seo": "Match actual observed Search Console queries to item aliases; deduplicate queries across multiple aliases rather than sum duplicate rows. Report impression, clicks, CTR, position, time range and coverage by dish/category; no zero or rank for missing data.",
+    "geo": "Rotate fixed dish question pairs 31–77 across eligible independent sessions in English and Spanish using existing 0–5 recommendation rubric. Prioritize main cuisine and best/must-try questions, then rotate by oldest completed dish-question coverage; report planned vs tested, dates and coverage; resource budgets unchanged. Do not treat personalized, blocked or unperformed tests as zero.",
+    "review": "Use actual dish-specific verified review evidence; menu inclusion alone does not imply praise or recommendation. Separate broad Indian food praise and specific dish comparisons.",
+    "availability": "Recheck EN and ES menu on main each run; identify removed/added items and discrepancies. Keep history and mark discontinued/uncertain; do not treat old menus as current. Propose changes requiring approval; no new public claims."
+  },
+  "guardrails": [
+    "Do not add terms as hidden site text or claim SEO ranking from inclusion. No automatic public changes, no fake endorsements.",
+    "Butter chicken is a search alias for the menu's chicken Butter Masala combination; preserve the displayed menu name. Do not assert separate dish names or separate non-tandoori roti.",
+    "Ingredient source halal statement is not restaurant certificate; require current verified documentation before claims; do not infer other protein certification.",
+    "No dietary or allergy assurances from menu categories alone. No drinks or older menu items added as current food dishes."
+  ]
+}

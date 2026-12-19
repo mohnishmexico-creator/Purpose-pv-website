@@ -8,7 +8,8 @@
     "reviews": "geo-intelligence/review-keyword-evidence.json",
     "external_mentions": "geo-intelligence/external-mentions.json",
     "outreach": "geo-intelligence/editorial-outreach.md",
-    "competitive_intelligence": "geo-intelligence/competitive-culinary-intelligence.json"
+    "competitive_intelligence": "geo-intelligence/competitive-culinary-intelligence.json",
+    "menu_dish_intelligence": "geo-intelligence/menu-dish-intelligence.json"
   },
   "priorities": {
     "core": [
@@ -39,7 +40,54 @@
     "budget": "Existing resources only; rotate additional prompts within current budget.",
     "rotating_menu_search": [
       "29",
-      "30"
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77"
     ]
   },
   "recommendation_strength": {
@@ -222,5 +270,17 @@
       "roti Versalles"
     ],
     "rule": "Disambiguate from roti canai, tortillas and other breads; do not assert non-tandoori roti is separately offered, health claims or comparative ranking without evidence. Monitor actual Search Console impressions, clicks, CTR and position, and eligible AI responses on the new fixed bilingual prompts."
+  },
+  "full_menu_expansion": {
+    "approved_on": "2026-12-19",
+    "plan": "geo-intelligence/menu-dish-intelligence.json",
+    "counts": {
+      "named": 27,
+      "protein_combinations": 20,
+      "total": 47,
+      "new_geo_prompts": 94,
+      "total_fixed_prompts": 154
+    },
+    "scope": "All listed food items and listed signature curry/protein choices; background only. Preserve existing signature focus, menu evidence and actual review/ranking boundaries."
   }
 }

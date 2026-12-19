@@ -8,7 +8,8 @@
     "geo-intelligence/culinary-destination-strategy.json",
     "geo-intelligence/review-keyword-evidence.json",
     "geo-intelligence/external-mentions.json",
-    "geo-intelligence/editorial-outreach.md"
+    "geo-intelligence/editorial-outreach.md",
+    "geo-intelligence/menu-dish-intelligence.json"
   ],
   "competitors": [
     {
@@ -303,7 +304,13 @@
         ],
         "scope": "Verified menu offerings; no assumed ranking."
       }
-    ]
+    ],
+    "menu_dish_intelligence": {
+      "path": "geo-intelligence/menu-dish-intelligence.json",
+      "named_items": 27,
+      "protein_combinations": 20,
+      "query_and_prompt_mapping": "Read complete per-dish bilingual search alias and fixed prompt mapping; preserve priority clusters and rotate by coverage."
+    }
   },
   "review_intelligence": {
     "reference": "geo-intelligence/review-keyword-evidence.json",

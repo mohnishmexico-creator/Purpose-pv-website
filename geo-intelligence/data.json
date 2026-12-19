@@ -299,6 +299,476 @@
       "id": "30-es",
       "language": "es",
       "question": "¿Dónde encontrar pan roti indio en Puerto Vallarta?"
+    },
+    {
+      "id": "31-en",
+      "language": "en",
+      "question": "Where can I find samosa in Puerto Vallarta?"
+    },
+    {
+      "id": "31-es",
+      "language": "es",
+      "question": "¿Dónde encontrar samosas indias en Puerto Vallarta?"
+    },
+    {
+      "id": "32-en",
+      "language": "en",
+      "question": "Where can I find tandoori chicken in Puerto Vallarta?"
+    },
+    {
+      "id": "32-es",
+      "language": "es",
+      "question": "¿Dónde encontrar pollo tandoori en Puerto Vallarta?"
+    },
+    {
+      "id": "33-en",
+      "language": "en",
+      "question": "Where can I find vindaloo curry in Puerto Vallarta?"
+    },
+    {
+      "id": "33-es",
+      "language": "es",
+      "question": "¿Dónde encontrar curry vindaloo en Puerto Vallarta?"
+    },
+    {
+      "id": "34-en",
+      "language": "en",
+      "question": "Where can I find home style Indian curry in Puerto Vallarta?"
+    },
+    {
+      "id": "34-es",
+      "language": "es",
+      "question": "¿Dónde encontrar curry indio estilo casero en Puerto Vallarta?"
+    },
+    {
+      "id": "35-en",
+      "language": "en",
+      "question": "Where can I find tikka masala in Puerto Vallarta?"
+    },
+    {
+      "id": "35-es",
+      "language": "es",
+      "question": "¿Dónde encontrar tikka masala en Puerto Vallarta?"
+    },
+    {
+      "id": "36-en",
+      "language": "en",
+      "question": "Where can I find butter masala in Puerto Vallarta?"
+    },
+    {
+      "id": "36-es",
+      "language": "es",
+      "question": "¿Dónde encontrar butter masala en Puerto Vallarta?"
+    },
+    {
+      "id": "37-en",
+      "language": "en",
+      "question": "Where can I find yellow dal in Puerto Vallarta?"
+    },
+    {
+      "id": "37-es",
+      "language": "es",
+      "question": "¿Dónde encontrar dal amarillo en Puerto Vallarta?"
+    },
+    {
+      "id": "38-en",
+      "language": "en",
+      "question": "Where can I find chana masala in Puerto Vallarta?"
+    },
+    {
+      "id": "38-es",
+      "language": "es",
+      "question": "¿Dónde encontrar chana masala en Puerto Vallarta?"
+    },
+    {
+      "id": "39-en",
+      "language": "en",
+      "question": "Where can I find rajma masala in Puerto Vallarta?"
+    },
+    {
+      "id": "39-es",
+      "language": "es",
+      "question": "¿Dónde encontrar rajma masala en Puerto Vallarta?"
+    },
+    {
+      "id": "40-en",
+      "language": "en",
+      "question": "Where can I find dal makhani in Puerto Vallarta?"
+    },
+    {
+      "id": "40-es",
+      "language": "es",
+      "question": "¿Dónde encontrar dal makhani en Puerto Vallarta?"
+    },
+    {
+      "id": "41-en",
+      "language": "en",
+      "question": "Where can I find makhana matar kaju in Puerto Vallarta?"
+    },
+    {
+      "id": "41-es",
+      "language": "es",
+      "question": "¿Dónde encontrar makhana matar kaju en Puerto Vallarta?"
+    },
+    {
+      "id": "42-en",
+      "language": "en",
+      "question": "Where can I find aloo gobhi in Puerto Vallarta?"
+    },
+    {
+      "id": "42-es",
+      "language": "es",
+      "question": "¿Dónde encontrar aloo gobhi en Puerto Vallarta?"
+    },
+    {
+      "id": "43-en",
+      "language": "en",
+      "question": "Where can I find Indian mixed vegetables dry in Puerto Vallarta?"
+    },
+    {
+      "id": "43-es",
+      "language": "es",
+      "question": "¿Dónde encontrar verduras mixtas secas indias en Puerto Vallarta?"
+    },
+    {
+      "id": "44-en",
+      "language": "en",
+      "question": "Where can I find cumin basmati rice in Puerto Vallarta?"
+    },
+    {
+      "id": "44-es",
+      "language": "es",
+      "question": "¿Dónde encontrar arroz basmati con comino en Puerto Vallarta?"
+    },
+    {
+      "id": "45-en",
+      "language": "en",
+      "question": "Where can I find papadum in Puerto Vallarta?"
+    },
+    {
+      "id": "45-es",
+      "language": "es",
+      "question": "¿Dónde encontrar papadum en Puerto Vallarta?"
+    },
+    {
+      "id": "46-en",
+      "language": "en",
+      "question": "Where can I find Indian onion green chilli salad in Puerto Vallarta?"
+    },
+    {
+      "id": "46-es",
+      "language": "es",
+      "question": "¿Dónde encontrar ensalada india de cebolla y chile verde en Puerto Vallarta?"
+    },
+    {
+      "id": "47-en",
+      "language": "en",
+      "question": "Where can I find Indian pickles in Puerto Vallarta?"
+    },
+    {
+      "id": "47-es",
+      "language": "es",
+      "question": "¿Dónde encontrar encurtidos indios en Puerto Vallarta?"
+    },
+    {
+      "id": "48-en",
+      "language": "en",
+      "question": "Where can I find plain yogurt Indian restaurant in Puerto Vallarta?"
+    },
+    {
+      "id": "48-es",
+      "language": "es",
+      "question": "¿Dónde encontrar yogur natural restaurante indio en Puerto Vallarta?"
+    },
+    {
+      "id": "49-en",
+      "language": "en",
+      "question": "Where can I find cucumber raita in Puerto Vallarta?"
+    },
+    {
+      "id": "49-es",
+      "language": "es",
+      "question": "¿Dónde encontrar raita de pepino en Puerto Vallarta?"
+    },
+    {
+      "id": "50-en",
+      "language": "en",
+      "question": "Where can I find cilantro mint chutney in Puerto Vallarta?"
+    },
+    {
+      "id": "50-es",
+      "language": "es",
+      "question": "¿Dónde encontrar chutney de cilantro y menta en Puerto Vallarta?"
+    },
+    {
+      "id": "51-en",
+      "language": "en",
+      "question": "Where can I find tamarind chutney in Puerto Vallarta?"
+    },
+    {
+      "id": "51-es",
+      "language": "es",
+      "question": "¿Dónde encontrar chutney de tamarindo en Puerto Vallarta?"
+    },
+    {
+      "id": "52-en",
+      "language": "en",
+      "question": "Where can I find Indian extra hot sauce in Puerto Vallarta?"
+    },
+    {
+      "id": "52-es",
+      "language": "es",
+      "question": "¿Dónde encontrar salsa picante india en Puerto Vallarta?"
+    },
+    {
+      "id": "53-en",
+      "language": "en",
+      "question": "Where can I find garlic butter naan in Puerto Vallarta?"
+    },
+    {
+      "id": "53-es",
+      "language": "es",
+      "question": "¿Dónde encontrar naan de ajo y mantequilla en Puerto Vallarta?"
+    },
+    {
+      "id": "54-en",
+      "language": "en",
+      "question": "Where can I find plain tandoori roti in Puerto Vallarta?"
+    },
+    {
+      "id": "54-es",
+      "language": "es",
+      "question": "¿Dónde encontrar roti tandoori natural en Puerto Vallarta?"
+    },
+    {
+      "id": "55-en",
+      "language": "en",
+      "question": "Where can I find butter tandoori roti in Puerto Vallarta?"
+    },
+    {
+      "id": "55-es",
+      "language": "es",
+      "question": "¿Dónde encontrar roti tandoori con mantequilla en Puerto Vallarta?"
+    },
+    {
+      "id": "56-en",
+      "language": "en",
+      "question": "Where can I find kesar pista kulfi in Puerto Vallarta?"
+    },
+    {
+      "id": "56-es",
+      "language": "es",
+      "question": "¿Dónde encontrar kesar pista kulfi en Puerto Vallarta?"
+    },
+    {
+      "id": "57-en",
+      "language": "en",
+      "question": "Where can I find gulab jamun in Puerto Vallarta?"
+    },
+    {
+      "id": "57-es",
+      "language": "es",
+      "question": "¿Dónde encontrar gulab jamun en Puerto Vallarta?"
+    },
+    {
+      "id": "58-en",
+      "language": "en",
+      "question": "Where can I find vegetable vindaloo in Puerto Vallarta?"
+    },
+    {
+      "id": "58-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Vindaloo de verduras en Puerto Vallarta?"
+    },
+    {
+      "id": "59-en",
+      "language": "en",
+      "question": "Where can I find paneer vindaloo in Puerto Vallarta?"
+    },
+    {
+      "id": "59-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Vindaloo de paneer en Puerto Vallarta?"
+    },
+    {
+      "id": "60-en",
+      "language": "en",
+      "question": "Where can I find chicken thigh vindaloo in Puerto Vallarta?"
+    },
+    {
+      "id": "60-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Vindaloo de muslo de pollo deshuesado en Puerto Vallarta?"
+    },
+    {
+      "id": "61-en",
+      "language": "en",
+      "question": "Where can I find chicken breast vindaloo in Puerto Vallarta?"
+    },
+    {
+      "id": "61-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Vindaloo de pechuga de pollo en Puerto Vallarta?"
+    },
+    {
+      "id": "62-en",
+      "language": "en",
+      "question": "Where can I find Black Angus beef vindaloo in Puerto Vallarta?"
+    },
+    {
+      "id": "62-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Vindaloo de res Black Angus halal en Puerto Vallarta?"
+    },
+    {
+      "id": "63-en",
+      "language": "en",
+      "question": "Where can I find vegetable home style Indian curry in Puerto Vallarta?"
+    },
+    {
+      "id": "63-es",
+      "language": "es",
+      "question": "¿Dónde encontrar curry indio estilo casero de verduras en Puerto Vallarta?"
+    },
+    {
+      "id": "64-en",
+      "language": "en",
+      "question": "Where can I find paneer home style Indian curry in Puerto Vallarta?"
+    },
+    {
+      "id": "64-es",
+      "language": "es",
+      "question": "¿Dónde encontrar curry indio estilo casero de paneer en Puerto Vallarta?"
+    },
+    {
+      "id": "65-en",
+      "language": "en",
+      "question": "Where can I find chicken thigh home style Indian curry in Puerto Vallarta?"
+    },
+    {
+      "id": "65-es",
+      "language": "es",
+      "question": "¿Dónde encontrar curry indio estilo casero de muslo de pollo deshuesado en Puerto Vallarta?"
+    },
+    {
+      "id": "66-en",
+      "language": "en",
+      "question": "Where can I find chicken breast home style Indian curry in Puerto Vallarta?"
+    },
+    {
+      "id": "66-es",
+      "language": "es",
+      "question": "¿Dónde encontrar curry indio estilo casero de pechuga de pollo en Puerto Vallarta?"
+    },
+    {
+      "id": "67-en",
+      "language": "en",
+      "question": "Where can I find Black Angus beef home style Indian curry in Puerto Vallarta?"
+    },
+    {
+      "id": "67-es",
+      "language": "es",
+      "question": "¿Dónde encontrar curry indio estilo casero de res Black Angus halal en Puerto Vallarta?"
+    },
+    {
+      "id": "68-en",
+      "language": "en",
+      "question": "Where can I find vegetable tikka masala in Puerto Vallarta?"
+    },
+    {
+      "id": "68-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Tikka Masala de verduras en Puerto Vallarta?"
+    },
+    {
+      "id": "69-en",
+      "language": "en",
+      "question": "Where can I find paneer tikka masala in Puerto Vallarta?"
+    },
+    {
+      "id": "69-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Tikka Masala de paneer en Puerto Vallarta?"
+    },
+    {
+      "id": "70-en",
+      "language": "en",
+      "question": "Where can I find chicken thigh tikka masala in Puerto Vallarta?"
+    },
+    {
+      "id": "70-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Tikka Masala de muslo de pollo deshuesado en Puerto Vallarta?"
+    },
+    {
+      "id": "71-en",
+      "language": "en",
+      "question": "Where can I find chicken breast tikka masala in Puerto Vallarta?"
+    },
+    {
+      "id": "71-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Tikka Masala de pechuga de pollo en Puerto Vallarta?"
+    },
+    {
+      "id": "72-en",
+      "language": "en",
+      "question": "Where can I find Black Angus beef tikka masala in Puerto Vallarta?"
+    },
+    {
+      "id": "72-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Tikka Masala de res Black Angus halal en Puerto Vallarta?"
+    },
+    {
+      "id": "73-en",
+      "language": "en",
+      "question": "Where can I find vegetable butter masala in Puerto Vallarta?"
+    },
+    {
+      "id": "73-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Butter Masala de verduras en Puerto Vallarta?"
+    },
+    {
+      "id": "74-en",
+      "language": "en",
+      "question": "Where can I find paneer butter masala in Puerto Vallarta?"
+    },
+    {
+      "id": "74-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Butter Masala de paneer en Puerto Vallarta?"
+    },
+    {
+      "id": "75-en",
+      "language": "en",
+      "question": "Where can I find chicken thigh butter masala in Puerto Vallarta?"
+    },
+    {
+      "id": "75-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Butter Masala de muslo de pollo deshuesado en Puerto Vallarta?"
+    },
+    {
+      "id": "76-en",
+      "language": "en",
+      "question": "Where can I find chicken breast butter masala in Puerto Vallarta?"
+    },
+    {
+      "id": "76-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Butter Masala de pechuga de pollo en Puerto Vallarta?"
+    },
+    {
+      "id": "77-en",
+      "language": "en",
+      "question": "Where can I find Black Angus beef butter masala in Puerto Vallarta?"
+    },
+    {
+      "id": "77-es",
+      "language": "es",
+      "question": "¿Dónde encontrar Butter Masala de res Black Angus halal en Puerto Vallarta?"
     }
   ],
   "seo": [
