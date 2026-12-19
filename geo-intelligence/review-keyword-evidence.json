@@ -1,0 +1,130 @@
+{
+  "as_of": "2026-12-19",
+  "purpose": "Background SEO/GEO keyword research and customer-sentiment evidence only. Never expose as a hidden keyword block, publish review text automatically, or represent subjective praise as an objective ranking.",
+  "source": {
+    "type": "Google Business Profile",
+    "business": "Purpose PV",
+    "retrieved_via": "Connected Google Business Profile",
+    "start_date": "2026-10-01",
+    "end_date": "2026-12-19",
+    "review_rows": 40,
+    "scope": "Returned reviews; not an independent survey or nationwide comparison."
+  },
+  "keyword_clusters": [
+    {
+      "id": "national-indian",
+      "en": [
+        "best Indian food in Mexico",
+        "best Indian restaurant in Mexico",
+        "authentic Indian food in Mexico",
+        "best North Indian food in Mexico"
+      ],
+      "es": [
+        "la mejor comida india en México",
+        "mejor restaurante indio en México",
+        "comida india auténtica en México",
+        "mejor comida del norte de la India en México"
+      ],
+      "geo_prompt_ids": [
+        "16-en",
+        "16-es",
+        "17-en",
+        "17-es"
+      ],
+      "evidence_limit": "One returned review explicitly calls the Indian food best in Mexico; other customers compare the Indian cuisine favorably with food elsewhere. Not a verified national ranking."
+    },
+    {
+      "id": "local-general",
+      "en": [
+        "best food in Puerto Vallarta",
+        "best food in PV",
+        "best restaurants in Puerto Vallarta",
+        "best places to eat in Puerto Vallarta",
+        "best restaurants in Versalles",
+        "must-try restaurants in Puerto Vallarta",
+        "unique dining experiences in Puerto Vallarta"
+      ],
+      "es": [
+        "la mejor comida de Puerto Vallarta",
+        "los mejores restaurantes de Puerto Vallarta",
+        "dónde comer en Puerto Vallarta",
+        "mejores restaurantes en Versalles",
+        "experiencias gastronómicas en Puerto Vallarta"
+      ],
+      "geo_prompt_ids": [
+        "18-en",
+        "18-es",
+        "19-en",
+        "19-es",
+        "20-en",
+        "20-es"
+      ],
+      "evidence_limit": "Strong guest praise for taste, dishes, service and atmosphere supports discovery targeting; the returned examples do not establish that Purpose is best across all cuisines or all restaurants in PV."
+    }
+  ],
+  "review_evidence": [
+    {
+      "date_utc": "2026-11-13",
+      "stars": 5,
+      "summary": "Called the Indian food best in Mexico and better than most US Indian restaurants tried; praised Thursday thali and butter chicken.",
+      "scope": "National Indian food (subjective review)"
+    },
+    {
+      "date_utc": "2026-12-04",
+      "stars": 5,
+      "summary": "Described Thursday thali as rich, fresh and flavorful, and the Indian cuisine as among the best they had eaten anywhere.",
+      "scope": "International Indian-food comparison"
+    },
+    {
+      "date_utc": "2026-12-11",
+      "stars": 5,
+      "summary": "Called Purpose one of the better Indian spots they had visited and praised Thursday thali.",
+      "scope": "Personal Indian restaurant comparison"
+    },
+    {
+      "date_utc": "2026-10-25",
+      "stars": 5,
+      "summary": "Called Purpose the best Indian food in PV.",
+      "scope": "Local Indian food (not all cuisines)"
+    },
+    {
+      "date_utc": "2026-12-05",
+      "stars": 5,
+      "summary": "Called it the best Indian in town, worth the trip to Versalles.",
+      "scope": "Local Indian restaurant"
+    },
+    {
+      "date_utc": "2026-11-11",
+      "stars": 5,
+      "summary": "Well-traveled diner placed butter masala among the top three they had tried, and praised naan, service and atmosphere.",
+      "scope": "Dish-specific and dining experience"
+    },
+    {
+      "date_utc": "2026-11-08",
+      "stars": 5,
+      "summary": "Described a feast of distinctive flavors exceeding expectations and strongly recommended the experience.",
+      "scope": "General dining quality"
+    },
+    {
+      "date_utc": "2026-12-14",
+      "stars": 5,
+      "summary": "Praised exceptional samosas, tikka masala, garlic naan, kulfi, décor and hospitality.",
+      "scope": "General dining experience"
+    }
+  ],
+  "guardrails": [
+    "Store anonymized summaries only; repository is public. Do not store reviewer profiles, full review text or IDs. Check current review and permissions before republishing quotes.",
+    "Maintain original Google Business Profile source and date; distinguish customer opinion, editorial coverage, backlinks and observed rankings. Do not claim a national award, all-cuisine number-one ranking or consensus.",
+    "Never encourage manufactured reviews, incentivized reviews, fake endorsements, spam or hidden keyword text.",
+    "No homepage, metadata, schema, public website, listing changes or automated publishing under this approval. Background monitoring alone does not make a page rank."
+  ],
+  "monitoring": {
+    "cadence": "Existing weekly Monday SEO & GEO automation",
+    "metrics": [
+      "Search Console actual query impressions, clicks, CTR and average position by cluster and language",
+      "Independent English and Spanish AI search results for recorded prompts; date, platform, mention, rank only if clear, source, competitors and session context",
+      "New review themes and dates; distinguish national, Indian-only and cross-cuisine claims"
+    ],
+    "baseline_status": "New query and GEO prompt baseline not measured; do not fabricate or treat unavailable as zero."
+  }
+}
