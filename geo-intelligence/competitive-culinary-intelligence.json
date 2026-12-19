@@ -234,7 +234,8 @@
       "Lamb Shami Kebab",
       "handcrafted tandoor naan",
       "traditional Thali Thursday",
-      "Hedonist’s Delight tasting experience"
+      "Hedonist’s Delight tasting experience",
+      "Tandoori roti (plain and butter)"
     ],
     "actions": [
       "Verify current menu, availability, chef description, original image rights and review support before drafting.",
@@ -243,7 +244,7 @@
     ]
   },
   "seo_query_expansion": {
-    "mode": "Monitor observed Search Console queries; no new fabricated ranking measurements or mandatory prompt additions; exact supplemental searches are diagnostic and must be labelled apart from existing fixed GEO prompts.",
+    "mode": "Monitor observed Search Console queries; preserve fixed GEO questions including the approved roti questions 29–30; other supplemental searches are diagnostic and must be labelled separately.",
     "clusters": [
       {
         "en": [
@@ -272,6 +273,35 @@
           "thali tradicional Puerto Vallarta",
           "pan naan de tandoor Puerto Vallarta"
         ]
+      },
+      {
+        "en": [
+          "tandoori roti Puerto Vallarta",
+          "roti Puerto Vallarta",
+          "Indian roti Puerto Vallarta",
+          "tandoori roti near me",
+          "plain tandoori roti Puerto Vallarta",
+          "butter tandoori roti Puerto Vallarta",
+          "Indian bread Puerto Vallarta",
+          "roti Versalles"
+        ],
+        "es": [
+          "roti tandoori Puerto Vallarta",
+          "roti Puerto Vallarta",
+          "pan roti indio Puerto Vallarta",
+          "roti tandoori cerca de mí",
+          "roti tandoori natural Puerto Vallarta",
+          "roti tandoori con mantequilla Puerto Vallarta",
+          "pan indio Puerto Vallarta",
+          "roti Versalles"
+        ],
+        "geo_prompt_ids": [
+          "29-en",
+          "29-es",
+          "30-en",
+          "30-es"
+        ],
+        "scope": "Verified menu offerings; no assumed ranking."
       }
     ]
   },

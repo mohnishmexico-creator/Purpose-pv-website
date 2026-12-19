@@ -36,7 +36,11 @@
       "Gemini",
       "Perplexity"
     ],
-    "budget": "Existing resources only; rotate additional prompts within current budget."
+    "budget": "Existing resources only; rotate additional prompts within current budget.",
+    "rotating_menu_search": [
+      "29",
+      "30"
+    ]
   },
   "recommendation_strength": {
     "scale": "Ordinal 0–5, subjective rubric for analysis of actually observed independent responses, not an official platform metric",
@@ -118,6 +122,21 @@
     {
       "name": "North Indian curries",
       "evidence": "Google and Uber praise for authentic Indian cuisine, tikka masala, home-style curry and vindaloo; preserve dish and reviewer scope."
+    },
+    {
+      "name": "Tandoori roti / Indian roti",
+      "evidence": "Verified on current main-branch English and Spanish menus 2026-12-19: plain/natural MXN 100 and butter/con mantequilla MXN 110. Roti is the general search term; only the listed tandoori variants are confirmed. No review superlative or special dietary claim.",
+      "source_urls": [
+        "https://purposepv.com/menu.html",
+        "https://purposepv.com/menu-es.html"
+      ],
+      "source_commit": "cfd6b9f16593b7ec3fe6b1ed7e883d00de5898a2",
+      "prompt_ids": [
+        "29-en",
+        "29-es",
+        "30-en",
+        "30-es"
+      ]
     }
   ],
   "earned_editorial_priorities": [
@@ -178,5 +197,30 @@
     "plan": "geo-intelligence/competitive-culinary-intelligence.json",
     "weekly": "Read the competitive plan alongside existing sources; preserve fixed bilingual prompt and scoring methodology, capture actual competitor appearances, distinguish comparable review platform counts and verify earned mentions/backlinks. Report gaps and proposed actions without changing public assets.",
     "guardrail": "No public-facing changes or outreach; no fabricated claims, keyword stuffing or guaranteed results."
+  },
+  "roti_menu_expansion": {
+    "date": "2026-12-19",
+    "status": "Menu confirmed; SEO/GEO background monitoring only; no observed rankings yet",
+    "keywords_en": [
+      "tandoori roti Puerto Vallarta",
+      "roti Puerto Vallarta",
+      "Indian roti Puerto Vallarta",
+      "tandoori roti near me",
+      "plain tandoori roti Puerto Vallarta",
+      "butter tandoori roti Puerto Vallarta",
+      "Indian bread Puerto Vallarta",
+      "roti Versalles"
+    ],
+    "keywords_es": [
+      "roti tandoori Puerto Vallarta",
+      "roti Puerto Vallarta",
+      "pan roti indio Puerto Vallarta",
+      "roti tandoori cerca de mí",
+      "roti tandoori natural Puerto Vallarta",
+      "roti tandoori con mantequilla Puerto Vallarta",
+      "pan indio Puerto Vallarta",
+      "roti Versalles"
+    ],
+    "rule": "Disambiguate from roti canai, tortillas and other breads; do not assert non-tandoori roti is separately offered, health claims or comparative ranking without evidence. Monitor actual Search Console impressions, clicks, CTR and position, and eligible AI responses on the new fixed bilingual prompts."
   }
 }

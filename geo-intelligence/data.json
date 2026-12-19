@@ -279,6 +279,26 @@
       "id": "28-es",
       "language": "es",
       "question": "¿Qué platillos y restaurantes no me debo perder en Puerto Vallarta?"
+    },
+    {
+      "id": "29-en",
+      "language": "en",
+      "question": "Where can I eat tandoori roti in Puerto Vallarta?"
+    },
+    {
+      "id": "29-es",
+      "language": "es",
+      "question": "¿Dónde comer roti tandoori en Puerto Vallarta?"
+    },
+    {
+      "id": "30-en",
+      "language": "en",
+      "question": "Where can I find Indian roti bread in Puerto Vallarta?"
+    },
+    {
+      "id": "30-es",
+      "language": "es",
+      "question": "¿Dónde encontrar pan roti indio en Puerto Vallarta?"
     }
   ],
   "seo": [
