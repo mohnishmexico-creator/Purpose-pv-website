@@ -1,0 +1,336 @@
+{
+  "title": "Purpose PV — competitive culinary reputation intelligence",
+  "approved_on": "2026-12-19",
+  "scope": "Background only on geo-intelligence branch. No public site, schema, listing, ads, social or outreach changes.",
+  "objective": "Earn evidence-supported culinary-destination discovery beyond the Indian category; assess competitors' public signals without assuming private strategy, rank causation or equivalence of ratings across platforms.",
+  "references": [
+    "geo-intelligence/data.json",
+    "geo-intelligence/culinary-destination-strategy.json",
+    "geo-intelligence/review-keyword-evidence.json",
+    "geo-intelligence/external-mentions.json",
+    "geo-intelligence/editorial-outreach.md"
+  ],
+  "competitors": [
+    {
+      "name": "Café des Artistes",
+      "location": "Puerto Vallarta, Jalisco, Mexico",
+      "observable_signal": "Chef-led fine dining, tasting menus, independent travel/editorial coverage",
+      "adoption": "Chef biography, distinctive tasting experience, independent culinary press",
+      "sources": [
+        "https://www.cafedesartistes.com/en",
+        "https://www.theinfatuation.com/puerto-vallarta/guides/best-restaurants-puerto-vallarta-mexico",
+        "https://www.travelandleisure.com/guide-puerto-vallarta-mexico-11947532",
+        "https://traveler.marriott.com/eat-and-drink/best-puerto-vallarta-restaurants/"
+      ],
+      "initial_snapshot": {
+        "date": "2026-12-19",
+        "source": "Previous direct Google search/AI Overview observation; approximate displayed review count; not a fresh uniform GBP audit",
+        "google_reviews_approx": 2600,
+        "google_rating": 4.6
+      },
+      "followup_observations": []
+    },
+    {
+      "name": "La Palapa",
+      "location": "Puerto Vallarta, Jalisco, Mexico",
+      "observable_signal": "Heritage, beachfront identity, longstanding tourism guide inclusion",
+      "adoption": "Document genuine restaurant origin and dining identity",
+      "sources": [
+        "https://www.lapalapapv.com/",
+        "https://www.theinfatuation.com/puerto-vallarta/guides/best-restaurants-puerto-vallarta-mexico",
+        "https://www.travelandleisure.com/guide-puerto-vallarta-mexico-11947532"
+      ],
+      "initial_snapshot": {
+        "date": "2026-12-19",
+        "source": "Previous direct Google search/AI Overview observation; approximate displayed review count; not a fresh uniform GBP audit",
+        "google_reviews_approx": 5200,
+        "google_rating": 4.5
+      },
+      "followup_observations": []
+    },
+    {
+      "name": "Barcelona Tapas",
+      "location": "Puerto Vallarta, Jalisco, Mexico",
+      "observable_signal": "Bilingual international cuisine positioning; chef history and independent booking/review presence",
+      "adoption": "Position authentic Indian cooking as a destination in its own right",
+      "sources": [
+        "https://barcelonatapas.net/en/",
+        "https://barcelonatapas.net/en/about/",
+        "https://www.tripadvisor.com/Restaurant_Review-g150793-d1032982-Reviews-Barcelona_Tapas-Puerto_Vallarta.html"
+      ],
+      "initial_snapshot": {
+        "date": "2026-12-19",
+        "source": "Previous direct Google search/AI Overview observation; approximate displayed review count; not a fresh uniform GBP audit",
+        "google_reviews_approx": 2900,
+        "google_rating": 4.7
+      },
+      "followup_observations": []
+    },
+    {
+      "name": "La Madalena",
+      "location": "Puerto Vallarta, Jalisco, Mexico",
+      "observable_signal": "High review volume and visibility across Tripadvisor and OpenTable",
+      "adoption": "Strengthen accurate independent review and booking-platform presence",
+      "sources": [
+        "https://www.tripadvisor.com/Restaurant_Review-g150793-d10057005-Reviews-La_Madalena-Puerto_Vallarta.html",
+        "https://www.opentable.com.mx/r/la-madalena-puerto-vallarta/"
+      ],
+      "initial_snapshot": {
+        "date": "2026-12-19",
+        "source": "Previous direct Google search/AI Overview observation; approximate displayed review count; not a fresh uniform GBP audit",
+        "google_reviews_approx": 3500,
+        "google_rating": 4.7
+      },
+      "followup_observations": []
+    },
+    {
+      "name": "Tuna Azul",
+      "location": "Puerto Vallarta, Jalisco, Mexico",
+      "observable_signal": "Strong Tripadvisor reputation and distinctive seafood identity",
+      "adoption": "Encourage optional honest traveller reviews without scripting, gating or incentives",
+      "sources": [
+        "https://www.tripadvisor.com/Restaurant_Review-g150793-d10132485-Reviews-Tuna_Azul-Puerto_Vallarta.html"
+      ],
+      "initial_snapshot": {
+        "date": "2026-12-19",
+        "source": "Previous direct Google search/AI Overview observation; approximate displayed review count; not a fresh uniform GBP audit",
+        "google_reviews_approx": 2000,
+        "google_rating": 4.7
+      },
+      "followup_observations": []
+    },
+    {
+      "name": "Tacomar Puerto Vallarta",
+      "location": "Puerto Vallarta, Jalisco, Mexico",
+      "observable_signal": "Recognizable Veracruz-style dishes and customer-led recommendations",
+      "adoption": "Build evidence around distinctive signature dishes",
+      "sources": [
+        "https://www.tripadvisor.com/Restaurant_Review-g150793-d28717059-Reviews-Tacomar_Puerto_Vallarta-Puerto_Vallarta.html"
+      ],
+      "initial_snapshot": {
+        "date": "2026-12-19",
+        "source": "Previous direct Google search/AI Overview observation; approximate displayed review count; not a fresh uniform GBP audit",
+        "google_reviews_approx": 539,
+        "google_rating": 4.9
+      },
+      "followup_observations": []
+    },
+    {
+      "name": "Lamara",
+      "location": "Puerto Vallarta, Jalisco, Mexico",
+      "observable_signal": "Neighbourhood/hidden-gem coverage and local dining identity",
+      "adoption": "Seek honest Versalles food and hidden-gem coverage",
+      "sources": [
+        "https://www.tripadvisor.com.mx/Restaurant_Review-g150793-d9709987-Reviews-Lamara-Puerto_Vallarta.html",
+        "https://pvkid.com/2026/07/08/seafood-on-the-sand-the-best-ceviche-spots-you-havent-tried-yet/",
+        "https://jeffmusto.com/donjeff/2025/12/hidden-restaurant-gems-in-puerto-vallarta-15-local-favorites-you-wont-find-in-guidebooks/"
+      ],
+      "initial_snapshot": {
+        "date": "2026-12-19",
+        "source": "Previous direct Google search/AI Overview observation; approximate displayed review count; not a fresh uniform GBP audit",
+        "google_reviews_approx": 2200,
+        "google_rating": 4.7
+      },
+      "followup_observations": []
+    },
+    {
+      "name": "Cristina Vallarta",
+      "location": "Puerto Vallarta, Jalisco, Mexico",
+      "observable_signal": "Hospitality group identity, Tripadvisor and reservation-platform coverage",
+      "adoption": "Track platform consistency and genuine cross-source recognition",
+      "sources": [
+        "https://grupoalme.mx/cristina/",
+        "https://www.tripadvisor.com.mx/Restaurant_Review-g150793-d33871631-Reviews-Cristina_Vallarta-Puerto_Vallarta.html",
+        "https://www.opentable.com/restaurant/profile/1471435"
+      ],
+      "initial_snapshot": {
+        "date": "2026-12-19",
+        "source": "Previous direct Google search/AI Overview observation; approximate displayed review count; not a fresh uniform GBP audit",
+        "google_reviews_approx": 2200,
+        "google_rating": 4.9
+      },
+      "followup_observations": []
+    },
+    {
+      "name": "Campomar Puerto Vallarta",
+      "location": "Puerto Vallarta, Jalisco, Mexico",
+      "observable_signal": "Established brand and regional Nayarit seafood heritage",
+      "adoption": "Document original North Indian regional culinary expertise",
+      "sources": [
+        "https://www.campomar.mx/",
+        "https://www.todovallarta.com/business/campomar/",
+        "https://tequiero.guadalajara.gob.mx/lugares/campomar-puerto-vallarta"
+      ],
+      "initial_snapshot": {
+        "date": "2026-12-19",
+        "source": "Previous direct Google search/AI Overview observation; approximate displayed review count; not a fresh uniform GBP audit",
+        "google_reviews_approx": 3700,
+        "google_rating": 4.7
+      },
+      "followup_observations": []
+    }
+  ],
+  "purpose_baseline": {
+    "date": "2026-12-19",
+    "google_reviews": 40,
+    "google_rating": 4.8,
+    "source": "GBP review evidence; existing audit",
+    "notes": "Personalized national Indian-food result included Purpose third in Places and in AI Overview; with personalization off, it did not appear in observed results. Do not treat as national ranking or independent AI evidence. Broad best-food and must-try terms did not surface Purpose organically in sampled Google results. These were exact search phrases, not necessarily fixed-question GEO tests."
+  },
+  "weekly_monitoring": {
+    "all_nine": "Check each competitor weekly within existing resource budget, prioritize Barcelona Tapas, Tacomar, Café des Artistes and rotate deeper source checks; flag missing rather than fabricate.",
+    "fields": [
+      "date",
+      "restaurant",
+      "platform",
+      "source_url",
+      "source_type",
+      "live_status",
+      "location",
+      "language",
+      "rating",
+      "review_count",
+      "new_mentions",
+      "editorial_or_directory",
+      "actual_backlink_url_and_target",
+      "observed_query_or_prompt_id",
+      "result_surface",
+      "observed_rank_or_position_if_clear",
+      "ai_recommendation_strength_if_eligible",
+      "reason",
+      "session_context",
+      "verification_status",
+      "opportunity",
+      "notes"
+    ],
+    "rules": [
+      "Use same platform and comparable date/location context for review growth. Separate Google, Tripadvisor and OpenTable; do not merge counts.",
+      "Verify source pages and actual hyperlink target before recording backlink; distinguish editorial, directory, social and syndicated coverage. No estimated backlink totals or authority score without verified measurement.",
+      "Run brand-free tests using existing fixed prompts; record all competitors observed in actual responses; keep Maps, organic, ads and AI separate. Personalized tests are diagnostics only, not independent GEO scores.",
+      "Use dated append-only observations; report exact coverage, unavailable fields/nulls, change from prior comparable observation, and prioritized practical opportunities.",
+      "Do not publish competitor comparison claims or copy proprietary wording/images. No new paid services."
+    ]
+  },
+  "chef_authority": {
+    "entity": "Chef Mohnish Malhotra",
+    "association": [
+      "New Delhi",
+      "Purpose Indian Kitchen & Catering",
+      "authentic North Indian cooking",
+      "Puerto Vallarta",
+      "Versalles",
+      "Indian catering"
+    ],
+    "actions": [
+      "Audit existing indexed chef profile, Stories, documented catering accomplishments and independent references; verify credentials and exact source URLs.",
+      "Check entity/name consistency across existing public profiles and editorial references; propose correction or new story for approval, never manufacture credentials or endorsements.",
+      "Keep client names and private event facts out unless expressly authorized."
+    ]
+  },
+  "signature_dishes": {
+    "candidates": [
+      "Dal Makhani",
+      "Butter Chicken",
+      "Lamb Shami Kebab",
+      "handcrafted tandoor naan",
+      "traditional Thali Thursday",
+      "Hedonist’s Delight tasting experience"
+    ],
+    "actions": [
+      "Verify current menu, availability, chef description, original image rights and review support before drafting.",
+      "Lamb Shami Kebab and Hedonist’s Delight are candidates, not verified review superlatives or evidence of current availability; check release status.",
+      "Propose distinct bilingual content in existing Stories pipeline only, check duplicates, no automatic publication. Preserve existing samosa and butter masala distinctions."
+    ]
+  },
+  "seo_query_expansion": {
+    "mode": "Monitor observed Search Console queries; no new fabricated ranking measurements or mandatory prompt additions; exact supplemental searches are diagnostic and must be labelled apart from existing fixed GEO prompts.",
+    "clusters": [
+      {
+        "en": [
+          "chef-led restaurants Puerto Vallarta",
+          "Indian chef Puerto Vallarta",
+          "authentic North Indian dining Puerto Vallarta"
+        ],
+        "es": [
+          "restaurantes de chef en Puerto Vallarta",
+          "chef indio en Puerto Vallarta",
+          "cocina auténtica del norte de India en Puerto Vallarta"
+        ]
+      },
+      {
+        "en": [
+          "signature dishes Puerto Vallarta",
+          "tasting menu Puerto Vallarta",
+          "best samosas Puerto Vallarta",
+          "traditional thali Puerto Vallarta",
+          "tandoori naan Puerto Vallarta"
+        ],
+        "es": [
+          "platillos emblemáticos Puerto Vallarta",
+          "menú degustación Puerto Vallarta",
+          "samosas en Puerto Vallarta",
+          "thali tradicional Puerto Vallarta",
+          "pan naan de tandoor Puerto Vallarta"
+        ]
+      }
+    ]
+  },
+  "review_intelligence": {
+    "reference": "geo-intelligence/review-keyword-evidence.json",
+    "actions": [
+      "Track Google, Tripadvisor, Facebook and Uber written evidence where publicly accessible; record date, source, scope, qualitative/comparative distinction, review count/rating vs written-review denominator.",
+      "Audit Tripadvisor listing identity and legacy Rico Indian references; do not merge or claim prior reviews without verification.",
+      "No scripted reviews, review gating, incentives, reposting private reviews or false endorsements."
+    ]
+  },
+  "editorial_opportunities": {
+    "initial_targets": [
+      "The Infatuation",
+      "Travel + Leisure",
+      "Marriott Bonvoy Traveler",
+      "Michelin Guide",
+      "Tripadvisor",
+      "Visit Puerto Vallarta",
+      "Out & About PV",
+      "PVEverything.com",
+      "Banderas News",
+      "HalalTrip",
+      "relevant concierge and villa guides",
+      "Facebook and Reddit travel communities"
+    ],
+    "status": "Research targets, not confirmed Purpose endorsements or outreach permissions.",
+    "actions": [
+      "Verify relevant actual articles, authors and public submission/contact routes; note publication date and selection criteria where available.",
+      "Track editorial fit, existing coverage, source URL, contact route, current outreach status, next proposed action; deduplicate existing trackers.",
+      "Draft individualized factual pitches only for review; no paid coverage, contact, submissions, votes, posts or messages under background approval."
+    ]
+  },
+  "aspirational_milestones": {
+    "note": "Planning targets only, not thresholds or guarantees; verify all counts and do not manipulate reviews.",
+    "google_reviews": [
+      100,
+      500
+    ],
+    "tripadvisor_reviews": [
+      50,
+      200
+    ],
+    "independent_editorial_articles": [
+      10,
+      25
+    ],
+    "best_restaurant_list_inclusions": [
+      3,
+      10
+    ],
+    "independent_chef_features": [
+      3,
+      10
+    ]
+  },
+  "guardrails": [
+    "Keep existing website and homepage unchanged; no hidden SEO text, keyword stuffing or self-serving review schema.",
+    "No artificial recommendation or fabricated endorsements, spam, client disclosure, paid subscriptions or automated submissions.",
+    "Report actual results and gaps; no causal ranking claim or guarantee."
+  ]
+}
