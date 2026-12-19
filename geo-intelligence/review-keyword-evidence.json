@@ -8,7 +8,16 @@
     "start_date": "2026-10-01",
     "end_date": "2026-12-19",
     "review_rows": 40,
-    "scope": "Returned reviews; not an independent survey or nationwide comparison."
+    "scope": "Returned reviews; not an independent survey or nationwide comparison.",
+    "rating_distribution": {
+      "five": 37,
+      "four": 1,
+      "two": 1,
+      "one": 1
+    },
+    "calculated_average": 4.8,
+    "full_review_audit_date": "2026-12-19",
+    "full_review_query_start_date": "2025-01-01"
   },
   "keyword_clusters": [
     {
@@ -110,13 +119,32 @@
       "stars": 5,
       "summary": "Praised exceptional samosas, tikka masala, garlic naan, kulfi, décor and hospitality.",
       "scope": "General dining experience"
+    },
+    {
+      "date_utc": "2026-10-24",
+      "stars": 5,
+      "summary": "Described vegetable samosas as world-class and among the best they had tried; praised vegan and vegetarian choices.",
+      "scope": "Dish-specific comparison"
+    },
+    {
+      "date_utc": "2026-10-25",
+      "stars": 5,
+      "summary": "Called samosas the best personally experienced, including in India.",
+      "scope": "Dish-specific international comparison"
+    },
+    {
+      "date_utc": "2026-12-12",
+      "stars": 5,
+      "summary": "Called naan among the best they had eaten and praised North Indian cooking and hospitality.",
+      "scope": "Dish-specific comparison"
     }
   ],
   "guardrails": [
     "Store anonymized summaries only; repository is public. Do not store reviewer profiles, full review text or IDs. Check current review and permissions before republishing quotes.",
     "Maintain original Google Business Profile source and date; distinguish customer opinion, editorial coverage, backlinks and observed rankings. Do not claim a national award, all-cuisine number-one ranking or consensus.",
     "Never encourage manufactured reviews, incentivized reviews, fake endorsements, spam or hidden keyword text.",
-    "No homepage, metadata, schema, public website, listing changes or automated publishing under this approval. Background monitoring alone does not make a page rank."
+    "No homepage, metadata, schema, public website, listing changes or automated publishing under this approval. Background monitoring alone does not make a page rank.",
+    "Deduplicate cross-posted Google and Facebook reviews; do not sum platform counts as unique guests. Review platform ratings are separate, not a combined ranking."
   ],
   "monitoring": {
     "cadence": "Existing weekly Monday SEO & GEO automation",
@@ -126,5 +154,71 @@
       "New review themes and dates; distinguish national, Indian-only and cross-cuisine claims"
     ],
     "baseline_status": "New query and GEO prompt baseline not measured; do not fabricate or treat unavailable as zero."
-  }
+  },
+  "additional_platforms": [
+    {
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/people/Purpose-PV/61594179080964/?sk=reviews",
+      "observed_date": "2026-12-19",
+      "method": "Live public review page",
+      "recommendation_percentage": 100,
+      "review_count": 5,
+      "review_summaries": [
+        {
+          "date": "2026-10-28",
+          "summary": "Amazing food, attentive service, calming clean new space; enthusiastic all-around recommendation."
+        },
+        {
+          "date": "2026-10-25",
+          "summary": "Recommended a must-visit, with amazing food, ambiance, chickpeas and desserts.",
+          "deduplication": "Similar content to Google review of chickpeas and desserts; possible cross-post."
+        },
+        {
+          "date": "2026-10-24",
+          "summary": "Praised depth of Indian flavors, balanced spices, personal hospitality and delicious food.",
+          "deduplication": "Substantially identical to Google review; do not count as independent evidence."
+        },
+        {
+          "date": "2026-10-24",
+          "summary": "Praised excellent food, friendly staff and cozy/romantic dining atmosphere.",
+          "scope_limit": "Reviewer also mentioned celiac safety; do not use as a verified safety claim."
+        },
+        {
+          "date": "2026-10-23",
+          "summary": "Praised chef's cuisine, depth of flavor, service and welcoming ambiance."
+        }
+      ],
+      "scope_limit": "All five visible recommendations support dining experience, not a Mexico-wide or cross-cuisine ranking."
+    },
+    {
+      "platform": "Uber Eats",
+      "url": "https://www.ubereats.com/store/purpose-indian-kitchen/zbg5bljzRrKsyKXeOk5mQQ",
+      "observed_date": "2026-12-19",
+      "method": "Live public storefront",
+      "rating": 4.8,
+      "rating_count": 29,
+      "written_review_count": 3,
+      "review_summaries": [
+        {
+          "date": "2026-11-21",
+          "stars": 5,
+          "summary": "Called Indian food among the best personally experienced and praised vegan options.",
+          "scope": "Comparative Indian-food praise"
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 5,
+          "summary": "Praised tikka masala and home-style curry as phenomenal.",
+          "scope": "Dish-specific praise"
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 5,
+          "summary": "Praised excellent authentic Indian food.",
+          "scope": "Authenticity"
+        }
+      ],
+      "scope_limit": "29 ratings and three public written reviews; no access to private merchant feedback."
+    }
+  ]
 }
