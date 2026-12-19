@@ -77,6 +77,51 @@
         "21-es"
       ],
       "evidence_limit": "Strong guest praise for taste, dishes, service and atmosphere supports discovery targeting; the returned examples do not establish that Purpose is best across all cuisines or all restaurants in PV."
+    },
+    {
+      "id": "must-try-culinary-destination",
+      "en": [
+        "must-visit restaurants in Puerto Vallarta",
+        "foodie destinations in Puerto Vallarta",
+        "hidden culinary gems in Puerto Vallarta",
+        "restaurants worth travelling for in Puerto Vallarta",
+        "restaurants worth seeking out in Puerto Vallarta",
+        "unforgettable dining experiences in Puerto Vallarta",
+        "memorable meals in Puerto Vallarta",
+        "unique culinary experiences in Mexico",
+        "where locals recommend eating in Puerto Vallarta",
+        "restaurants you should not miss in Puerto Vallarta",
+        "must-try dishes in Puerto Vallarta"
+      ],
+      "es": [
+        "restaurantes que debes visitar en Puerto Vallarta",
+        "destinos gastronómicos en Puerto Vallarta",
+        "joyas gastronómicas escondidas en Puerto Vallarta",
+        "restaurantes que merecen un viaje especial en Puerto Vallarta",
+        "experiencias gastronómicas inolvidables en Puerto Vallarta",
+        "experiencias gastronómicas memorables en Puerto Vallarta",
+        "experiencias gastronómicas únicas en México",
+        "dónde recomiendan comer los locales en Puerto Vallarta",
+        "restaurantes que no te puedes perder en Puerto Vallarta",
+        "platillos imperdibles en Puerto Vallarta"
+      ],
+      "geo_prompt_ids": [
+        "22-en",
+        "22-es",
+        "23-en",
+        "23-es",
+        "24-en",
+        "24-es",
+        "25-en",
+        "25-es",
+        "26-en",
+        "26-es",
+        "27-en",
+        "27-es",
+        "28-en",
+        "28-es"
+      ],
+      "evidence_limit": "Discovery queries, not factual assertions that Purpose is the best, a local consensus favorite, award winner, or an objective must-visit. Genuine review praise and accessible independent coverage only."
     }
   ],
   "review_evidence": [
@@ -160,7 +205,8 @@
       "Search Console actual query impressions, clicks, CTR and average position by cluster and language",
       "Independent English and Spanish AI search results for recorded prompts; date, platform, mention, rank only if clear, source, competitors and session context",
       "New review themes and dates; distinguish national, Indian-only and cross-cuisine claims",
-      "Track comparative, strong qualitative, positive, and mixed review themes on Google, Facebook, and Uber Eats; distinguish food vs dish vs service vs atmosphere; count per platform with denominators and deduplication cautions."
+      "Track comparative, strong qualitative, positive, and mixed review themes on Google, Facebook, and Uber Eats; distinguish food vs dish vs service vs atmosphere; count per platform with denominators and deduplication cautions.",
+      "Recommendation strength 0–5 and evidence quality per completed independent AI observation, tracked separately from mentions, rank and SEO traffic; see culinary-destination-strategy.json."
     ],
     "baseline_status": "New query and GEO prompt baseline not measured; do not fabricate or treat unavailable as zero."
   },
