@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "sources": [
     {
       "name": "CCHA",
@@ -102,11 +102,21 @@
     {
       "name": "Reddit – Favorite dish / menu item in PV",
       "url": "https://www.reddit.com/r/puertovallarta/comments/1xkptpk/favorite_dish_menu_item_in_pv/",
-      "status": "Verified organic community recommendation, November 1, 2026",
+      "status": "Original Reddit discussion and recommendation directly verified 2026-12-18; positive community mention, no backlink in the recommendation; commenter identity/independence not independently authenticated.",
       "monitor": [
         "SEO",
         "GEO"
-      ]
+      ],
+      "category": "Public community discussion / user-generated content",
+      "subreddit": "r/puertovallarta",
+      "published_date": "2026-11-01",
+      "verified_date": "2026-12-18",
+      "excerpt": "Favorite Indian Food- Purpose in Diaz Ordaz",
+      "context": "A commenter stating six years of residence lists Purpose as their favorite Indian food among several local dining favorites. This is one individual’s opinion, not a ranking, editorial endorsement, or evidence of halal offerings.",
+      "sentiment": "positive",
+      "backlink_present": false,
+      "source_type": "user-generated community mention",
+      "verification": "direct source and dated indexed excerpt"
     },
     {
       "name": "Visit Puerto Vallarta – Official restaurant directory (Spanish)",
