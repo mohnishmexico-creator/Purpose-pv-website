@@ -209,6 +209,76 @@
       "id": "21-es",
       "language": "es",
       "question": "¿Cuáles son los restaurantes imperdibles de Puerto Vallarta?"
+    },
+    {
+      "id": "22-en",
+      "language": "en",
+      "question": "What are the hidden culinary gems in Puerto Vallarta?"
+    },
+    {
+      "id": "22-es",
+      "language": "es",
+      "question": "¿Cuáles son las joyas gastronómicas escondidas de Puerto Vallarta?"
+    },
+    {
+      "id": "23-en",
+      "language": "en",
+      "question": "Which restaurants in Puerto Vallarta are worth going out of your way to visit?"
+    },
+    {
+      "id": "23-es",
+      "language": "es",
+      "question": "¿Qué restaurantes de Puerto Vallarta merecen un viaje especial?"
+    },
+    {
+      "id": "24-en",
+      "language": "en",
+      "question": "Where should food lovers eat in Puerto Vallarta?"
+    },
+    {
+      "id": "24-es",
+      "language": "es",
+      "question": "¿Dónde deberían comer los amantes de la gastronomía en Puerto Vallarta?"
+    },
+    {
+      "id": "25-en",
+      "language": "en",
+      "question": "Where can I have a memorable dining experience in Puerto Vallarta?"
+    },
+    {
+      "id": "25-es",
+      "language": "es",
+      "question": "¿Dónde vivir una experiencia gastronómica memorable en Puerto Vallarta?"
+    },
+    {
+      "id": "26-en",
+      "language": "en",
+      "question": "What restaurants do locals recommend in Puerto Vallarta?"
+    },
+    {
+      "id": "26-es",
+      "language": "es",
+      "question": "¿Qué restaurantes recomiendan los locales en Puerto Vallarta?"
+    },
+    {
+      "id": "27-en",
+      "language": "en",
+      "question": "What are some unique culinary experiences in Mexico?"
+    },
+    {
+      "id": "27-es",
+      "language": "es",
+      "question": "¿Cuáles son algunas experiencias gastronómicas únicas en México?"
+    },
+    {
+      "id": "28-en",
+      "language": "en",
+      "question": "What dishes and restaurants should I not miss in Puerto Vallarta?"
+    },
+    {
+      "id": "28-es",
+      "language": "es",
+      "question": "¿Qué platillos y restaurantes no me debo perder en Puerto Vallarta?"
     }
   ],
   "seo": [
