@@ -1979,5 +1979,6 @@
     "Butter chicken is a search alias for the menu's chicken Butter Masala combination; preserve the displayed menu name. Do not assert separate dish names or separate non-tandoori roti.",
     "Ingredient source halal statement is not restaurant certificate; require current verified documentation before claims; do not infer other protein certification.",
     "No dietary or allergy assurances from menu categories alone. No drinks or older menu items added as current food dishes."
-  ]
+  ],
+  "related_ingredient_intelligence": "geo-intelligence/ingredient-keyword-intelligence.json"
 }

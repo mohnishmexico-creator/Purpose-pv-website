@@ -1,0 +1,438 @@
+{
+  "title": "Indian cuisine ingredient and terminology SEO & GEO cluster",
+  "approved_on": "2026-12-19",
+  "status": "background-only monitoring, not public site edits or ranking evidence",
+  "source": {
+    "commit": "cfd6b9f16593b7ec3fe6b1ed7e883d00de5898a2",
+    "en": "https://purposepv.com/menu.html",
+    "es": "https://purposepv.com/menu-es.html",
+    "scope": "Menu-backed cuisine, dish and ingredient terms; no external certification or retail claim."
+  },
+  "clusters": [
+    {
+      "id": "curry",
+      "term": "Curry",
+      "aliases": {
+        "en": [
+          "curry",
+          "Indian curry",
+          "North Indian curry",
+          "authentic curry",
+          "best Indian curry",
+          "Indian curry near me"
+        ],
+        "es": [
+          "curry",
+          "curry indio",
+          "curry auténtico de la India",
+          "curry del norte de India",
+          "mejor curry indio"
+        ]
+      },
+      "query_variants": {
+        "en": [
+          "curry Puerto Vallarta",
+          "curry Versalles",
+          "curry Riviera Nayarit",
+          "Indian curry Puerto Vallarta",
+          "Indian curry Versalles",
+          "Indian curry Riviera Nayarit",
+          "North Indian curry Puerto Vallarta",
+          "North Indian curry Versalles",
+          "North Indian curry Riviera Nayarit",
+          "authentic curry Puerto Vallarta",
+          "authentic curry Versalles",
+          "authentic curry Riviera Nayarit",
+          "best Indian curry Puerto Vallarta",
+          "best Indian curry Versalles",
+          "best Indian curry Riviera Nayarit",
+          "Indian curry near me"
+        ],
+        "es": [
+          "curry Puerto Vallarta",
+          "curry Versalles",
+          "curry Riviera Nayarit",
+          "curry indio Puerto Vallarta",
+          "curry indio Versalles",
+          "curry indio Riviera Nayarit",
+          "curry auténtico de la India Puerto Vallarta",
+          "curry auténtico de la India Versalles",
+          "curry auténtico de la India Riviera Nayarit",
+          "curry del norte de India Puerto Vallarta",
+          "curry del norte de India Versalles",
+          "curry del norte de India Riviera Nayarit",
+          "mejor curry indio Puerto Vallarta",
+          "mejor curry indio Versalles",
+          "mejor curry indio Riviera Nayarit"
+        ]
+      },
+      "geo_prompt_ids": [
+        "78-en",
+        "78-es"
+      ],
+      "menu_evidence": "Existing curry question 3 plus 4 signature curry recipes and verified protein combinations.",
+      "availability_scope": "Dining/menu ingredients only; no unverified separate sale or product."
+    },
+    {
+      "id": "basmati",
+      "term": "Basmati rice",
+      "aliases": {
+        "en": [
+          "basmati",
+          "basmati rice",
+          "Indian basmati rice",
+          "jeera basmati rice",
+          "basmati rice with curry"
+        ],
+        "es": [
+          "basmati",
+          "arroz basmati",
+          "arroz basmati indio",
+          "arroz basmati con comino",
+          "arroz basmati con curry"
+        ]
+      },
+      "query_variants": {
+        "en": [
+          "basmati Puerto Vallarta",
+          "basmati Versalles",
+          "basmati Riviera Nayarit",
+          "basmati rice Puerto Vallarta",
+          "basmati rice Versalles",
+          "basmati rice Riviera Nayarit",
+          "Indian basmati rice Puerto Vallarta",
+          "Indian basmati rice Versalles",
+          "Indian basmati rice Riviera Nayarit",
+          "jeera basmati rice Puerto Vallarta",
+          "jeera basmati rice Versalles",
+          "jeera basmati rice Riviera Nayarit",
+          "basmati rice with curry Puerto Vallarta",
+          "basmati rice with curry Versalles",
+          "basmati rice with curry Riviera Nayarit"
+        ],
+        "es": [
+          "basmati Puerto Vallarta",
+          "basmati Versalles",
+          "basmati Riviera Nayarit",
+          "arroz basmati Puerto Vallarta",
+          "arroz basmati Versalles",
+          "arroz basmati Riviera Nayarit",
+          "arroz basmati indio Puerto Vallarta",
+          "arroz basmati indio Versalles",
+          "arroz basmati indio Riviera Nayarit",
+          "arroz basmati con comino Puerto Vallarta",
+          "arroz basmati con comino Versalles",
+          "arroz basmati con comino Riviera Nayarit",
+          "arroz basmati con curry Puerto Vallarta",
+          "arroz basmati con curry Versalles",
+          "arroz basmati con curry Riviera Nayarit"
+        ]
+      },
+      "geo_prompt_ids": [
+        "79-en",
+        "79-es"
+      ],
+      "menu_evidence": "Menu lists cumin basmati rice. Do not imply grocery sales.",
+      "availability_scope": "Dining/menu ingredients only; no unverified separate sale or product."
+    },
+    {
+      "id": "paneer",
+      "term": "Paneer",
+      "aliases": {
+        "en": [
+          "paneer",
+          "Indian paneer",
+          "paneer curry",
+          "paneer tikka masala",
+          "paneer butter masala",
+          "Indian fresh cheese dishes"
+        ],
+        "es": [
+          "paneer",
+          "queso paneer",
+          "curry de paneer",
+          "tikka masala de paneer",
+          "butter masala de paneer",
+          "platillos indios con paneer"
+        ]
+      },
+      "query_variants": {
+        "en": [
+          "paneer Puerto Vallarta",
+          "paneer Versalles",
+          "paneer Riviera Nayarit",
+          "Indian paneer Puerto Vallarta",
+          "Indian paneer Versalles",
+          "Indian paneer Riviera Nayarit",
+          "paneer curry Puerto Vallarta",
+          "paneer curry Versalles",
+          "paneer curry Riviera Nayarit",
+          "paneer tikka masala Puerto Vallarta",
+          "paneer tikka masala Versalles",
+          "paneer tikka masala Riviera Nayarit",
+          "paneer butter masala Puerto Vallarta",
+          "paneer butter masala Versalles",
+          "paneer butter masala Riviera Nayarit",
+          "Indian fresh cheese dishes Puerto Vallarta",
+          "Indian fresh cheese dishes Versalles",
+          "Indian fresh cheese dishes Riviera Nayarit"
+        ],
+        "es": [
+          "paneer Puerto Vallarta",
+          "paneer Versalles",
+          "paneer Riviera Nayarit",
+          "queso paneer Puerto Vallarta",
+          "queso paneer Versalles",
+          "queso paneer Riviera Nayarit",
+          "curry de paneer Puerto Vallarta",
+          "curry de paneer Versalles",
+          "curry de paneer Riviera Nayarit",
+          "tikka masala de paneer Puerto Vallarta",
+          "tikka masala de paneer Versalles",
+          "tikka masala de paneer Riviera Nayarit",
+          "butter masala de paneer Puerto Vallarta",
+          "butter masala de paneer Versalles",
+          "butter masala de paneer Riviera Nayarit",
+          "platillos indios con paneer Puerto Vallarta",
+          "platillos indios con paneer Versalles",
+          "platillos indios con paneer Riviera Nayarit"
+        ]
+      },
+      "geo_prompt_ids": [
+        "80-en",
+        "80-es"
+      ],
+      "menu_evidence": "Menu lists paneer as a protein option for signature curries; do not claim grocery sales, manufacturing or separate paneer tikka appetizer.",
+      "availability_scope": "Dining/menu ingredients only; no unverified separate sale or product."
+    },
+    {
+      "id": "garam-masala",
+      "term": "Garam masala",
+      "aliases": {
+        "en": [
+          "garam masala",
+          "Indian food with garam masala",
+          "garam masala curry",
+          "traditional Indian spices",
+          "authentic Indian spices"
+        ],
+        "es": [
+          "garam masala",
+          "comida india con garam masala",
+          "curry con garam masala",
+          "especias tradicionales de la India",
+          "especias indias auténticas"
+        ]
+      },
+      "query_variants": {
+        "en": [
+          "garam masala Puerto Vallarta",
+          "garam masala Versalles",
+          "garam masala Riviera Nayarit",
+          "Indian food with garam masala Puerto Vallarta",
+          "Indian food with garam masala Versalles",
+          "Indian food with garam masala Riviera Nayarit",
+          "garam masala curry Puerto Vallarta",
+          "garam masala curry Versalles",
+          "garam masala curry Riviera Nayarit",
+          "traditional Indian spices Puerto Vallarta",
+          "traditional Indian spices Versalles",
+          "traditional Indian spices Riviera Nayarit",
+          "authentic Indian spices Puerto Vallarta",
+          "authentic Indian spices Versalles",
+          "authentic Indian spices Riviera Nayarit"
+        ],
+        "es": [
+          "garam masala Puerto Vallarta",
+          "garam masala Versalles",
+          "garam masala Riviera Nayarit",
+          "comida india con garam masala Puerto Vallarta",
+          "comida india con garam masala Versalles",
+          "comida india con garam masala Riviera Nayarit",
+          "curry con garam masala Puerto Vallarta",
+          "curry con garam masala Versalles",
+          "curry con garam masala Riviera Nayarit",
+          "especias tradicionales de la India Puerto Vallarta",
+          "especias tradicionales de la India Versalles",
+          "especias tradicionales de la India Riviera Nayarit",
+          "especias indias auténticas Puerto Vallarta",
+          "especias indias auténticas Versalles",
+          "especias indias auténticas Riviera Nayarit"
+        ]
+      },
+      "geo_prompt_ids": [
+        "81-en",
+        "81-es"
+      ],
+      "menu_evidence": "Documented ingredient in tikka masala, yellow dal and mix vegetables dry; not a retail spice product.",
+      "availability_scope": "Dining/menu ingredients only; no unverified separate sale or product."
+    },
+    {
+      "id": "dal",
+      "term": "Dal",
+      "aliases": {
+        "en": [
+          "dal",
+          "Indian dal",
+          "dal curry",
+          "yellow dal",
+          "dal makhani",
+          "moong dal",
+          "Indian lentil dishes"
+        ],
+        "es": [
+          "dal",
+          "dal indio",
+          "curry de dal",
+          "dal amarillo",
+          "dal makhani",
+          "dal de lentejas moong",
+          "lentejas indias"
+        ]
+      },
+      "query_variants": {
+        "en": [
+          "dal Puerto Vallarta",
+          "dal Versalles",
+          "dal Riviera Nayarit",
+          "Indian dal Puerto Vallarta",
+          "Indian dal Versalles",
+          "Indian dal Riviera Nayarit",
+          "dal curry Puerto Vallarta",
+          "dal curry Versalles",
+          "dal curry Riviera Nayarit",
+          "yellow dal Puerto Vallarta",
+          "yellow dal Versalles",
+          "yellow dal Riviera Nayarit",
+          "dal makhani Puerto Vallarta",
+          "dal makhani Versalles",
+          "dal makhani Riviera Nayarit",
+          "moong dal Puerto Vallarta",
+          "moong dal Versalles",
+          "moong dal Riviera Nayarit",
+          "Indian lentil dishes Puerto Vallarta",
+          "Indian lentil dishes Versalles",
+          "Indian lentil dishes Riviera Nayarit"
+        ],
+        "es": [
+          "dal Puerto Vallarta",
+          "dal Versalles",
+          "dal Riviera Nayarit",
+          "dal indio Puerto Vallarta",
+          "dal indio Versalles",
+          "dal indio Riviera Nayarit",
+          "curry de dal Puerto Vallarta",
+          "curry de dal Versalles",
+          "curry de dal Riviera Nayarit",
+          "dal amarillo Puerto Vallarta",
+          "dal amarillo Versalles",
+          "dal amarillo Riviera Nayarit",
+          "dal makhani Puerto Vallarta",
+          "dal makhani Versalles",
+          "dal makhani Riviera Nayarit",
+          "dal de lentejas moong Puerto Vallarta",
+          "dal de lentejas moong Versalles",
+          "dal de lentejas moong Riviera Nayarit",
+          "lentejas indias Puerto Vallarta",
+          "lentejas indias Versalles",
+          "lentejas indias Riviera Nayarit"
+        ]
+      },
+      "geo_prompt_ids": [
+        "82-en",
+        "82-es"
+      ],
+      "menu_evidence": "Yellow Dal and Dal Makhani listed, with distinct ingredients and dietary classifications.",
+      "availability_scope": "Dining/menu ingredients only; no unverified separate sale or product."
+    },
+    {
+      "id": "daal",
+      "term": "Daal (alternate spelling of dal)",
+      "aliases": {
+        "en": [
+          "daal",
+          "dahl",
+          "dhal",
+          "Indian daal",
+          "daal makhani",
+          "yellow daal",
+          "moong daal"
+        ],
+        "es": [
+          "daal",
+          "dahl",
+          "dhal",
+          "daal indio",
+          "daal makhani",
+          "daal amarillo",
+          "daal de lentejas"
+        ]
+      },
+      "query_variants": {
+        "en": [
+          "daal Puerto Vallarta",
+          "daal Versalles",
+          "daal Riviera Nayarit",
+          "dahl Puerto Vallarta",
+          "dahl Versalles",
+          "dahl Riviera Nayarit",
+          "dhal Puerto Vallarta",
+          "dhal Versalles",
+          "dhal Riviera Nayarit",
+          "Indian daal Puerto Vallarta",
+          "Indian daal Versalles",
+          "Indian daal Riviera Nayarit",
+          "daal makhani Puerto Vallarta",
+          "daal makhani Versalles",
+          "daal makhani Riviera Nayarit",
+          "yellow daal Puerto Vallarta",
+          "yellow daal Versalles",
+          "yellow daal Riviera Nayarit",
+          "moong daal Puerto Vallarta",
+          "moong daal Versalles",
+          "moong daal Riviera Nayarit"
+        ],
+        "es": [
+          "daal Puerto Vallarta",
+          "daal Versalles",
+          "daal Riviera Nayarit",
+          "dahl Puerto Vallarta",
+          "dahl Versalles",
+          "dahl Riviera Nayarit",
+          "dhal Puerto Vallarta",
+          "dhal Versalles",
+          "dhal Riviera Nayarit",
+          "daal indio Puerto Vallarta",
+          "daal indio Versalles",
+          "daal indio Riviera Nayarit",
+          "daal makhani Puerto Vallarta",
+          "daal makhani Versalles",
+          "daal makhani Riviera Nayarit",
+          "daal amarillo Puerto Vallarta",
+          "daal amarillo Versalles",
+          "daal amarillo Riviera Nayarit",
+          "daal de lentejas Puerto Vallarta",
+          "daal de lentejas Versalles",
+          "daal de lentejas Riviera Nayarit"
+        ]
+      },
+      "geo_prompt_ids": [
+        "83-en",
+        "83-es"
+      ],
+      "menu_evidence": "Spelling variants of dal, not a separate menu item. Deduplicate query and evidence aggregation while retaining exact tested question wording.",
+      "availability_scope": "Dining/menu ingredients only; no unverified separate sale or product."
+    }
+  ],
+  "counts": {
+    "clusters": 6,
+    "new_fixed_questions": 12,
+    "total_fixed_questions": 166
+  },
+  "monitoring": [
+    "Match actual Search Console queries in both languages, including broad and local variants, report actual impressions, clicks, CTR, average position and coverage; don't use keyword list as measured rank.",
+    "Rotate question pairs 78–83 after existing priorities, use existing eligible independent GEO rubric; preserve exact prompts and status. Keep dal/daal as a shared conceptual cluster for overall analysis while preserving raw queries, spelling-specific tests and dates.",
+    "Distinguish generic Indian ingredient informational searches from dining intent and retail intent; never claim availability for takeaway ingredient sales unless verified.",
+    "Recheck menus and actual independent review evidence. Do not imply that every dish has all listed ingredients or is vegan, halal or allergen-free."
+  ]
+}
