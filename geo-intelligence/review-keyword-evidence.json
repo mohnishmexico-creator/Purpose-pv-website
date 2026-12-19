@@ -51,14 +51,20 @@
         "best places to eat in Puerto Vallarta",
         "best restaurants in Versalles",
         "must-try restaurants in Puerto Vallarta",
-        "unique dining experiences in Puerto Vallarta"
+        "unique dining experiences in Puerto Vallarta",
+        "must-try food in Puerto Vallarta",
+        "must-try food in PV",
+        "must-visit restaurants in Puerto Vallarta"
       ],
       "es": [
         "la mejor comida de Puerto Vallarta",
         "los mejores restaurantes de Puerto Vallarta",
         "dónde comer en Puerto Vallarta",
         "mejores restaurantes en Versalles",
-        "experiencias gastronómicas en Puerto Vallarta"
+        "experiencias gastronómicas en Puerto Vallarta",
+        "restaurantes imperdibles en Puerto Vallarta",
+        "comida imperdible en Puerto Vallarta",
+        "restaurantes que debes probar en Puerto Vallarta"
       ],
       "geo_prompt_ids": [
         "18-en",
@@ -66,7 +72,9 @@
         "19-en",
         "19-es",
         "20-en",
-        "20-es"
+        "20-es",
+        "21-en",
+        "21-es"
       ],
       "evidence_limit": "Strong guest praise for taste, dishes, service and atmosphere supports discovery targeting; the returned examples do not establish that Purpose is best across all cuisines or all restaurants in PV."
     }
