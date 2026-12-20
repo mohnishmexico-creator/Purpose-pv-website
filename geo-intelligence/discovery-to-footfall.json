@@ -272,5 +272,103 @@
     "status": "Pending first measurement under this new protocol; prior historical baseline remains in integrated plan and is not overwritten.",
     "observations": []
   },
-  "observations": []
+  "observations": [],
+  "catering_competitive_extension": {
+    "approved_on": "2026-12-19",
+    "scope": "Background monitoring and recommendations only; no public copy, campaigns, outreach, listing edits or domain purchases without separate approval.",
+    "baseline": {
+      "date": "2026-12-19",
+      "query": "indian catering in Puerto Vallarta",
+      "source": "Direct Google Search, personalization off as indicated by Google, signed-in account, Puerto Vallarta IP context; one snapshot, not national or stable rank",
+      "organic_results": [
+        {
+          "rank": 1,
+          "url": "https://indianweddingcatering.mx/puerto-vallarta/"
+        },
+        {
+          "rank": 2,
+          "url": "https://aromacurry.com.mx/indian-wedding-catering-puerto-vallarta/"
+        },
+        {
+          "rank": 3,
+          "url": "https://purposepv.com/"
+        },
+        {
+          "rank": 4,
+          "url": "https://www.facebook.com/61594179080964/"
+        },
+        {
+          "rank": 5,
+          "url": "https://clients.shaadidestinations.com/vendors/rico-indian-puerto-vallarta/"
+        },
+        {
+          "rank": 6,
+          "url": "https://purposepv.com/private-events"
+        }
+      ],
+      "competitor_linkage": "Both competing pages explicitly identify Aroma Curry and link to the restaurant; same contact and copyright. Actual HTTP redirect not established; do not characterize as redirect without verifying. Aroma Curry's page states it transports team and kitchen from its Mexico City restaurant. Physical PV branch not verified; no claim of exclusive local provider or guaranteed logistics savings.",
+      "sources": [
+        "https://indianweddingcatering.mx/puerto-vallarta/",
+        "https://aromacurry.com.mx/indian-wedding-catering-puerto-vallarta/",
+        "https://aromacurry.com.mx/contacto/",
+        "https://purposepv.com/private-events",
+        "https://purposepv.com/stories/hyatt-ziva-catering/"
+      ]
+    },
+    "priority": "New restaurant discovery remains first overall; add catering as dedicated commercially important secondary cluster.",
+    "fixed_existing_pairs": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "supplementary_queries": [
+      [
+        "Indian catering in Puerto Vallarta",
+        "catering de comida india en Puerto Vallarta"
+      ],
+      [
+        "Indian wedding catering Puerto Vallarta",
+        "catering de comida india para bodas en Puerto Vallarta"
+      ],
+      [
+        "Indian wedding catering Riviera Nayarit",
+        "banquetes indios para bodas en Riviera Nayarit"
+      ],
+      [
+        "Indian catering Punta Mita",
+        "catering de comida india en Punta Mita"
+      ],
+      [
+        "Indian destination wedding catering Mexico",
+        "catering indio para bodas de destino en México"
+      ],
+      [
+        "live tandoor catering Puerto Vallarta",
+        "catering con tandoor en vivo Puerto Vallarta"
+      ],
+      [
+        "Indian catering for resorts Puerto Vallarta",
+        "catering de comida india para resorts en Puerto Vallarta"
+      ],
+      [
+        "Jain vegetarian wedding catering Puerto Vallarta",
+        "catering vegetariano y jainista para bodas en Puerto Vallarta"
+      ]
+    ],
+    "actions": [
+      "Track the competing domains as one operator for distinct business counts but separate organic URLs; compare local positioning, intent-led content, independent media, video, venue evidence and inquiry paths without copying.",
+      "Prioritize the verified Puerto Vallarta restaurant and local culinary team, optional live tandoor, tailored vegetarian/mixed menus and published Hyatt Ziva corporate case study. Local tastings and coordination subject to availability; actual logistics and pricing depend on event. No invented weddings, resort partnerships, ratings or claims that competitor cannot serve locally.",
+      "Propose a single substantial bilingual Indian wedding catering landing-page pair and strengthen existing catering titles, internal links, location/service details and enquiry CTAs before separate approval for publishing. Reuse authentic footage and approved menus; do not create thin duplicate destination pages or copy competitors.",
+      "Flag legacy Shaadi Destinations Rico vendor page for owner-approved correction. Track actual catering inquiry counts, qualified leads and contracted events separately; record channel if verified, no private details in repository."
+    ],
+    "metrics": [
+      "Actual organic URL position and surface per query/location/date",
+      "GSC catering-related query impressions clicks CTR and average position by landing page/language",
+      "Independent verified sources and links",
+      "Eligible unbranded GEO recommendation/citation, existing rubric",
+      "Verified catering inquiries and qualified leads where accessible"
+    ],
+    "guardrails": "No negative competitor assertions, no unverified endorsements, no keyword stuffing, no mass-generated pages, no extra paid services."
+  }
 }
