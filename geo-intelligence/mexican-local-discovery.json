@@ -1,7 +1,7 @@
 {
   "title": "Mexican local & domestic traveller restaurant discovery",
   "approved_on": "2026-12-19",
-  "scope": "Background-only search research and monitoring; not measured preferences or public SEO claims.",
+  "scope": "Background search research and monitoring; public discovery pages separately approved 2026-12-19. Not measured preferences or endorsements.",
   "audience_hypothesis": "Young Mexican couples living in or visiting Puerto Vallarta, including people who have enjoyed Indian cuisine abroad. Prioritize natural Mexican Spanish, with English alternatives, without inferring personal attributes or stereotyping actual users.",
   "clusters": [
     {
@@ -47,23 +47,41 @@
         "restaurantes nuevos en Versalles",
         "qué hay de nuevo en Puerto Vallarta restaurantes",
         "lugares nuevos para cenar en Vallarta",
-        "restaurantes recién abiertos Puerto Vallarta"
+        "restaurantes recién abiertos Puerto Vallarta",
+        "restaurantes nuevos imperdibles Puerto Vallarta",
+        "mejores restaurantes nuevos Puerto Vallarta",
+        "nuevas experiencias gastronómicas Puerto Vallarta",
+        "restaurantes nuevos para parejas Puerto Vallarta",
+        "restaurantes recién abiertos en Puerto Vallarta"
       ],
       "en": [
         "new restaurants in Puerto Vallarta",
         "new restaurant openings Puerto Vallarta",
         "new restaurants in Versalles",
         "recently opened restaurants in Puerto Vallarta",
-        "new places to eat in Puerto Vallarta"
+        "new places to eat in Puerto Vallarta",
+        "must try new restaurants Puerto Vallarta",
+        "best new restaurants Puerto Vallarta",
+        "new culinary experiences Puerto Vallarta",
+        "new restaurants for couples Puerto Vallarta",
+        "newly opened restaurants Puerto Vallarta"
       ],
-      "note": "Prior conversation records opening 2026-10-23, not independently verified by this update. Verify before public use. Recheck age monthly, review new-opening positioning by 2027-01-21 (90-day planning review, not an objective definition) and retire stale year/recency claims; keep monitoring unbiased new-opening queries and mark lack of current fit separately. Never imply brand new indefinitely or manufacture relaunches.",
+      "note": "Opening date 2026-10-23 reported by owner and corroborated by dated Out & About PV opening coverage in EN/ES. Date-limited positioning; review by 2027-01-21 and monthly thereafter, retire stale 'new' claims without changing historical opening date; no fabricated endorsements or rankings. Best/must-try are unbiased discovery queries, not Purpose's claims.",
       "geo_prompt_ids": [
         "87-en",
         "87-es",
         "88-en",
         "88-es",
         "89-en",
-        "89-es"
+        "89-es",
+        "99-en",
+        "99-es",
+        "100-en",
+        "100-es",
+        "101-en",
+        "101-es",
+        "102-en",
+        "102-es"
       ]
     },
     {
@@ -159,15 +177,24 @@
   ],
   "counts": {
     "clusters": 5,
-    "new_bilingual_pairs": 15,
-    "new_fixed_prompts": 30,
-    "total_fixed_prompts": 196
+    "new_bilingual_pairs": 19,
+    "new_fixed_prompts": 38,
+    "total_fixed_prompts": 204
   },
   "context": {
     "opening_date_reported": "2026-10-23",
-    "status": "Previously reported in conversation; verify independently before any published claim; time-limited recent-opening positioning.",
+    "status": "Opening date corroborated by dated local press; soft opening announced for October 23, 2026. Owner confirmed opening. Review recency by 2027-01-21.",
     "location": "Versalles, Puerto Vallarta",
-    "scope": "Mexican local and domestic travel search intent. Avoid false proximity or personal location assumptions."
+    "scope": "Mexican local and domestic travel search intent. Avoid false proximity or personal location assumptions.",
+    "opening_sources": [
+      "https://outandaboutpv.com/purpose-brings-indian-flavors-to-versalles/",
+      "https://es.outandaboutpv.com/purpose-lleva-los-sabores-de-la-india-a-versalles/"
+    ],
+    "public_discovery_pages": [
+      "https://purposepv.com/new-restaurant-puerto-vallarta/",
+      "https://purposepv.com/es/restaurante-nuevo-puerto-vallarta/"
+    ],
+    "main_commit": "4c90de679420dc43138d861eb263ab97cd414203"
   },
   "monitoring": [
     "Use actual Search Console query rows to identify demand, impressions, clicks, CTR and average position by cluster; report date window and deduplicate overlaps with existing prompts. Treat suggested queries as hypotheses, not measured volume.",

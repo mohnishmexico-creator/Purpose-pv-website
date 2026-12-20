@@ -979,6 +979,46 @@
       "id": "98-es",
       "language": "es",
       "question": "¿Dónde podemos descubrir sabores auténticos de otros países quienes vivimos en Vallarta, especialmente en Versalles?"
+    },
+    {
+      "id": "99-en",
+      "language": "en",
+      "question": "What are the must-try new restaurants in Puerto Vallarta?"
+    },
+    {
+      "id": "99-es",
+      "language": "es",
+      "question": "¿Cuáles son los restaurantes nuevos imperdibles en Puerto Vallarta?"
+    },
+    {
+      "id": "100-en",
+      "language": "en",
+      "question": "What are the best new restaurants in Puerto Vallarta, and why?"
+    },
+    {
+      "id": "100-es",
+      "language": "es",
+      "question": "¿Cuáles son los mejores restaurantes nuevos en Puerto Vallarta y por qué?"
+    },
+    {
+      "id": "101-en",
+      "language": "en",
+      "question": "What new culinary experiences are worth trying in Puerto Vallarta?"
+    },
+    {
+      "id": "101-es",
+      "language": "es",
+      "question": "¿Qué nuevas experiencias gastronómicas vale la pena probar en Puerto Vallarta?"
+    },
+    {
+      "id": "102-en",
+      "language": "en",
+      "question": "What recently opened restaurants in Puerto Vallarta are good for a dinner for two?"
+    },
+    {
+      "id": "102-es",
+      "language": "es",
+      "question": "¿Qué restaurantes recién abiertos en Puerto Vallarta recomiendas para cenar en pareja?"
     }
   ],
   "seo": [
