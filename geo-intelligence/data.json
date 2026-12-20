@@ -1019,6 +1019,46 @@
       "id": "102-es",
       "language": "es",
       "question": "¿Qué restaurantes recién abiertos en Puerto Vallarta recomiendas para cenar en pareja?"
+    },
+    {
+      "id": "103-en",
+      "language": "en",
+      "question": "Which recently opened restaurant in Versalles serves North Indian cuisine?"
+    },
+    {
+      "id": "103-es",
+      "language": "es",
+      "question": "¿Qué restaurante recién abierto en Versalles sirve cocina del norte de la India?"
+    },
+    {
+      "id": "104-en",
+      "language": "en",
+      "question": "Where is an Indian restaurant in Versalles that is open for dinner, and what are its hours?"
+    },
+    {
+      "id": "104-es",
+      "language": "es",
+      "question": "¿Dónde hay un restaurante indio en Versalles que abra para cenar y cuál es su horario?"
+    },
+    {
+      "id": "105-en",
+      "language": "en",
+      "question": "Where can I try Indian food for the first time in Puerto Vallarta, and what dishes should I order?"
+    },
+    {
+      "id": "105-es",
+      "language": "es",
+      "question": "¿Dónde puedo probar comida india por primera vez en Puerto Vallarta y qué platillos puedo pedir?"
+    },
+    {
+      "id": "106-en",
+      "language": "en",
+      "question": "Where in Puerto Vallarta can I have vegan Indian dishes and which breads are dairy-free?"
+    },
+    {
+      "id": "106-es",
+      "language": "es",
+      "question": "¿Dónde puedo comer platillos indios veganos en Puerto Vallarta y cuáles panes no llevan lácteos?"
     }
   ],
   "seo": [

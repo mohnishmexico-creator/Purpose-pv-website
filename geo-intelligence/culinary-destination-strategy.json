@@ -11,7 +11,8 @@
     "competitive_intelligence": "geo-intelligence/competitive-culinary-intelligence.json",
     "menu_dish_intelligence": "geo-intelligence/menu-dish-intelligence.json",
     "ingredient_keyword_intelligence": "geo-intelligence/ingredient-keyword-intelligence.json",
-    "mexican_local_discovery": "geo-intelligence/mexican-local-discovery.json"
+    "mexican_local_discovery": "geo-intelligence/mexican-local-discovery.json",
+    "integrated_discovery_authority": "geo-intelligence/integrated-discovery-authority.json"
   },
   "priorities": {
     "core": [
@@ -115,6 +116,21 @@
       "96",
       "97",
       "98"
+    ],
+    "rotating_aeo": [
+      "103",
+      "104",
+      "105",
+      "106"
+    ],
+    "new_opening_first": [
+      "87",
+      "88",
+      "89",
+      "99",
+      "100",
+      "101",
+      "102"
     ]
   },
   "recommendation_strength": {
@@ -334,5 +350,24 @@
       "total_fixed_prompts": 196
     },
     "scope": "Spanish-first local/domestic travel discovery, new openings, date nights, distinctive dining and international food; monitor only, keep public site untouched."
+  },
+  "integrated_discovery_extension": {
+    "approved_on": "2026-12-19",
+    "plan": "geo-intelligence/integrated-discovery-authority.json",
+    "tracks": [
+      "entity",
+      "aeo",
+      "digital_pr",
+      "visual",
+      "reputation"
+    ],
+    "scope": "Background only; new-restaurant discovery first; no public change without separate approval.",
+    "new_aeo_prompt_pairs": [
+      "103",
+      "104",
+      "105",
+      "106"
+    ],
+    "total_fixed_prompts": 212
   }
 }

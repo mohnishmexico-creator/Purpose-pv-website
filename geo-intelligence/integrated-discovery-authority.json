@@ -1,0 +1,195 @@
+{
+  "title": "Purpose PV — Integrated Culinary Discovery & Authority Intelligence",
+  "approved_on": "2026-12-19",
+  "scope": "Background intelligence and measurement; no production edits, unapproved outreach or publishing. New restaurant discovery is first priority.",
+  "objective": "Grow credible culinary discovery and must-try recommendations; measure actual results, do not guarantee rank.",
+  "baseline": {
+    "date": "2026-12-19",
+    "production_commit": "4c90de679420dc43138d861eb263ab97cd414203",
+    "gsc": {
+      "property": "https://purposepv.com/",
+      "date_from": "2026-11-21",
+      "date_to": "2026-12-16",
+      "rows": [
+        {
+          "search_type": "image",
+          "clicks": 2,
+          "impressions": 5,
+          "ctr": 0.4,
+          "position": 1.2
+        },
+        {
+          "search_type": "web",
+          "clicks": 148,
+          "impressions": 1952,
+          "ctr": 0.0758,
+          "position": 4.9109
+        },
+        {
+          "search_type": "webMultimodal",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 1
+        }
+      ],
+      "limitations": "CTR fractional; tiny visual counts cannot establish stable ranking. webMultimodal combines Lens, Circle to Search and image uploads; not Lens alone. No summing/averaging CTR or position."
+    }
+  },
+  "tracks": [
+    {
+      "id": "entity",
+      "name": "Entity optimization",
+      "baseline": "EN/ES home JSON-LD uses https://purposepv.com/#restaurant, Purpose PV / Purpose Indian Kitchen & Catering and sameAs/subjectOf. Chef Mohnish Malhotra is represented by nested employee Person in both, without stable chef-specific @id. Dated independent Out & About PV opening feature supports name, role, Delhi origin, address and opening context; no unsupported chef qualifications or awards.",
+      "reference_urls": [
+        "https://purposepv.com/",
+        "https://purposepv.com/es/",
+        "https://outandaboutpv.com/purpose-brings-indian-flavors-to-versalles/",
+        "https://es.outandaboutpv.com/purpose-lleva-los-sabores-de-la-india-a-versalles/"
+      ],
+      "tasks": [
+        "Verify organization name, chef role, address, business hours, contact, menu and public profile identity across site/GBP/directories/editorial coverage; track former Rico separately and correct facts only with approval.",
+        "Propose visible bilingual chef profile and a stable Person @id associated with Restaurant employee/worksFor only when supported; never fabricate awards, training, sameAs identities or Wikidata entries.",
+        "Check actual entity/knowledge panel results and cited sources, mark unavailable separately."
+      ],
+      "named_diagnostics": [
+        {
+          "en": "Who is Chef Mohnish Malhotra in Puerto Vallarta?",
+          "es": "¿Quién es el chef Mohnish Malhotra en Puerto Vallarta?"
+        },
+        {
+          "en": "What is Purpose Indian Kitchen & Catering and where is it located?",
+          "es": "¿Qué es Purpose Indian Kitchen & Catering y dónde está?"
+        },
+        {
+          "en": "Who leads the kitchen at Purpose PV?",
+          "es": "¿Quién dirige la cocina de Purpose PV?"
+        }
+      ],
+      "metrics": [
+        "Correct facts / checked facts",
+        "Distinct live credible source domains",
+        "Entity result presence by actual surface/date",
+        "Conflicting legacy facts"
+      ],
+      "guardrail": "Named tests are entity accuracy diagnostics only; never count as unbiased recommendation success."
+    },
+    {
+      "id": "aeo",
+      "name": "Answer Engine Optimization",
+      "baseline": "Public pages already contain opening, hours, menu and cuisine answers. Actual featured snippet/direct-answer ownership unmeasured.",
+      "fixed_prompt_pairs": [
+        "1",
+        "8",
+        "9",
+        "87",
+        "88",
+        "89",
+        "99",
+        "100",
+        "103",
+        "104",
+        "105",
+        "106"
+      ],
+      "tasks": [
+        "Audit short bilingual answers around opening date, address, hours, chef, first visit dishes, dietary ingredients and catering. Propose useful answer-first sections on relevant existing pages; no duplicative thin pages, hidden content or special AI markup.",
+        "Test actual featured snippet, direct answer, PAA, traditional web result, Google AI Overview/AI Mode separately. Record exact query, language/country context, date, citation and actual surfaced answer. General web search evidence is not proof of Google answer box.",
+        "Check answer accuracy against current public menu. For dietary questions, separate ingredient choices from shared kitchen cross-contact; no unverified allergy/halal claim."
+      ],
+      "metrics": [
+        "Completed eligible answers with Purpose citation / checks",
+        "Verified correct facts / checked facts",
+        "GSC actual query clicks, impressions, CTR, position and dates"
+      ],
+      "guardrail": "No featured-snippet guarantees, unsupported FAQ rich result eligibility, or branded prompts in discovery rate."
+    },
+    {
+      "id": "digital_pr",
+      "name": "Earned digital PR",
+      "baseline": "Existing English and Spanish Out & About PV opening coverage; other original mentions in external-mentions.json; Tourism Board pitch drafted but unsent, no new publication claimed.",
+      "tasks": [
+        "Prioritize independently chosen new-opening roundups, authentic Indian food, chef profile and regional culinary/catering coverage: tourism board, Out & About PV, Tu Ciudad Hoy, Banderas News, PVEverything, food/travel writers and credible community originals.",
+        "Verify original article/link/date, publisher and independence; separate bilingual editions, directories, reposts, personal recommendations and paid promotions. Never treat a draft as coverage.",
+        "Prepare individualized pitches for owner approval using verified contacts and genuine news; track draft/sent/replied/published separately."
+      ],
+      "metrics": [
+        "Verified new independent articles and distinct source domains",
+        "Live verified backlinks",
+        "Outreach status",
+        "Referral visits if measured"
+      ],
+      "guardrail": "No paid links, mass outreach, fake reviews, promotional spam or republishing private-group content."
+    },
+    {
+      "id": "visual",
+      "name": "Visual search and image accessibility",
+      "baseline": "Production EN/ES home gallery is dynamically constructed via photo-manager /photos and /image/<id>. All gallery images share generic img.alt ('Purpose PV dining room' / 'Comedor de Purpose PV'); chef portrait has specific alt. No static img tags in raw home HTML. Individual subject descriptions and runtime crawlability need verification.",
+      "tasks": [
+        "Inventory real approved food/interior photos and verify exact subjects and credits (Dapic Media PV when documented). Maintain stable live URLs, preserve photo manager and user-facing layout.",
+        "Propose accurate descriptive bilingual alt/captions per image, crawlable standard img src or picture fallback, responsive sizes, descriptive filenames for future assets or aliases that preserve links, and image sitemap if appropriate. Test URL status, robots, crawl discovery, and performance before separately approved production changes.",
+        "Track GSC image and webMultimodal separately for each period; observe image results and source pages where available; never claim Lens-only stats from combined category."
+      ],
+      "metrics": [
+        "Image and webMultimodal impressions, clicks, CTR, average position",
+        "Unique accurate alt / verified assets",
+        "Crawlable URLs and broken image checks",
+        "Observed image query and linked page"
+      ],
+      "guardrail": "No invented dish/photo IDs, fake original photos, EXIF location fabrication, copyright removal, keyword stuffing or blind bulk renaming."
+    },
+    {
+      "id": "reputation",
+      "name": "Reputation intelligence",
+      "baseline": "Existing review-keyword-evidence taxonomy and external mention tracker; not re-counted in this update.",
+      "tasks": [
+        "Read Google, Facebook, Uber Eats, Tripadvisor and Reddit original public sources where accessible. Preserve legacy Rico vs Purpose separation and deduplicate syndication. Separate rating denominator from written text denominator.",
+        "Code each verified new review once per platform by scope (dish, authenticity, service, value, ambiance, dietary experience) and strongest applicable comparative/qualitative/positive/mixed/critical category. Preserve dissent and scope; excellent does not literally mean best.",
+        "Highlight repeated evidenced food and service themes, recency, specific improvement ideas and independent recommendation strength. Review replies/publishing only with approval."
+      ],
+      "metrics": [
+        "New verified written-review counts by platform",
+        "Comparative vs qualitative themes and denominators",
+        "Verified original community recommendations",
+        "GEO strong/must-try rates using existing rubric"
+      ],
+      "guardrail": "No fake, incentivized or scripted reviews, selective solicitation, private-group disclosure or self-serving review stars."
+    }
+  ],
+  "references": {
+    "strategy": "geo-intelligence/culinary-destination-strategy.json",
+    "prompts": "geo-intelligence/data.json",
+    "local": "geo-intelligence/mexican-local-discovery.json",
+    "reviews": "geo-intelligence/review-keyword-evidence.json",
+    "mentions": "geo-intelligence/external-mentions.json",
+    "outreach": "geo-intelligence/editorial-outreach.md",
+    "official_image_guidance": "https://developers.google.com/search/docs/appearance/google-images",
+    "official_ai_guidance": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+  },
+  "weekly": {
+    "order": "New-opening pairs 87–89,99–102 first; then five tracks with oldest eligible coverage rotation within current budget.",
+    "observation_fields": [
+      "date",
+      "track",
+      "platform",
+      "language",
+      "exact_query",
+      "surface",
+      "source_url",
+      "verification_status",
+      "observed_result",
+      "denominator",
+      "uncertainty",
+      "next_action"
+    ],
+    "missing_rule": "Actual unavailable or unperformed checks null, not zero. No inference of result or ranking from adding strategy. Do not use this personalized session as independent AI evidence.",
+    "preserve": "Retain historic observations, established rubric and all prior SEO/GEO tracks."
+  },
+  "next_proposals": [
+    "Per-photo bilingual alt/captions, stable descriptive URLs and crawlable image implementation",
+    "Chef entity consistency and stable Person identifier",
+    "Answer-first improvements to existing discovery pages",
+    "Individual unpaid editorial pitch proposals"
+  ],
+  "observations": []
+}

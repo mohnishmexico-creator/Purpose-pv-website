@@ -179,7 +179,7 @@
     "clusters": 5,
     "new_bilingual_pairs": 19,
     "new_fixed_prompts": 38,
-    "total_fixed_prompts": 204
+    "total_fixed_prompts": 212
   },
   "context": {
     "opening_date_reported": "2026-10-23",
