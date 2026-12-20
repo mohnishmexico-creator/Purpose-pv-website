@@ -39,7 +39,10 @@
     {
       "name": "Shaadi Destinations",
       "url": "https://clients.shaadidestinations.com/vendors/rico-indian-puerto-vallarta/",
-      "status": "legacy brand correction pending"
+      "status": "Verified 2026-12-20: legacy URL now redirects to updated Purpose Puerto Vallarta vendor profile.",
+      "previous_status": "legacy brand correction pending",
+      "redirect_target": "https://clients.shaadidestinations.com/vendors/purpose-puerto-vallarta/",
+      "verified_date": "2026-12-20"
     },
     {
       "name": "HappyCow",
@@ -47,8 +50,11 @@
     },
     {
       "name": "Find Me Gluten Free",
-      "status": "Live reported by owner; exact listing URL supplied; website integration committed; independent listing details and backlink verification pending",
-      "url": "https://www.findmeglutenfree.com/biz/purpose-pv/5903291494825984"
+      "status": "Directly verified 2026-12-20 via TinyFish: correct address, phone, website link, owner-reported gluten-free curry preparations, zero written reviews. Shared kitchen uses wheat; do not claim celiac safety or independent endorsements.",
+      "url": "https://www.findmeglutenfree.com/biz/purpose-pv/5903291494825984",
+      "previous_status": "Live reported by owner; exact listing URL supplied; website integration committed; independent listing details and backlink verification pending",
+      "verified_date": "2026-12-20",
+      "backlink_present": true
     },
     {
       "name": "Wanderlog",
@@ -267,6 +273,128 @@
       "monitor": [
         "SEO",
         "GEO"
+      ]
+    },
+    {
+      "name": "PVPlaces – Purpose PV restaurant profile",
+      "url": "https://pvplaces.com/food/purpose-pv-indian-restaurant-811bab",
+      "category": "Local travel and restaurant directory",
+      "source_type": "source-checked restaurant profile",
+      "verified_date": "2026-12-20",
+      "backlink_present": true,
+      "status": "Directly verified current profile: correct restaurant identity, chef, phone, email, service hours, thali, vegetarian/vegan options. Direct links to purposepv.com homepage, EN/ES food menus and drinks. Hours reviewed 2026-12-14. Not an independent dining review.",
+      "monitor": [
+        "SEO",
+        "GEO",
+        "AEO",
+        "entity"
+      ]
+    },
+    {
+      "name": "PVPlaces – selected menu reference",
+      "url": "https://pvplaces.com/purpose-pv-indian-restaurant-pvplaces-menu-b0bb82",
+      "category": "Third-party menu index",
+      "source_type": "directory menu reproduction",
+      "verified_date": "2026-12-20",
+      "backlink_present": true,
+      "status": "Verified selected menu, source check 2026-11-16, links to official menu. Older beef sirloin at 290 MXN is stale; do not publicize stale menu, import prices or use as certification evidence. Same publisher as restaurant profile.",
+      "monitor": [
+        "SEO",
+        "GEO",
+        "AEO",
+        "entity"
+      ]
+    },
+    {
+      "name": "PVPlaces – Restaurants & Bars",
+      "url": "https://pvplaces.com/food",
+      "category": "Local restaurant category directory",
+      "source_type": "directory",
+      "verified_date": "2026-12-20",
+      "backlink_present": true,
+      "status": "Verified inclusion under Indian category; checked detailed profile and linked official site/menu. Same publisher, not separate independent recommendation.",
+      "monitor": [
+        "SEO",
+        "GEO",
+        "AEO",
+        "entity"
+      ]
+    },
+    {
+      "name": "ShowMePV – It's Boo Week!",
+      "url": "https://showmepv.com/news/its-boo-week",
+      "category": "Firsthand editorial opening-preview mention",
+      "source_type": "editorial feature",
+      "published_date": "2026-10-26",
+      "verified_date": "2026-12-20",
+      "backlink_present": false,
+      "status": "Directly verified by TinyFish: Marcia Blondin describes invited preview of newly opened Purpose in Versalles and praises chickpea dish, samosa sauce, atmosphere and flavours. Disclose invited preview; no direct website backlink seen. Not comparative city-wide ranking.",
+      "monitor": [
+        "SEO",
+        "GEO",
+        "AEO",
+        "entity"
+      ]
+    },
+    {
+      "name": "ShowMePV – ¡Es la semana de Boo!",
+      "url": "https://showmepv.com/es/news/its-boo-week",
+      "category": "Spanish editorial translation",
+      "source_type": "same editorial mention in Spanish",
+      "published_date": "2026-10-26",
+      "verified_date": "2026-12-20",
+      "backlink_present": false,
+      "status": "Directly verified Spanish version of Marcia Blondin's invited preview account. Same editorial mention as English, not second independent dining endorsement.",
+      "monitor": [
+        "SEO",
+        "GEO",
+        "AEO",
+        "entity"
+      ]
+    },
+    {
+      "name": "Visit Puerto Vallarta – Official restaurant directory (English)",
+      "url": "https://visitpuertovallarta.com/directory/restaurants",
+      "category": "Official destination tourism directory",
+      "source_type": "official destination directory",
+      "verified_date": "2026-12-20",
+      "backlink_present": true,
+      "status": "Verified listing at Roma 193, Versalles, Puerto Vallarta with direct purposepv.com website link and Instagram link; same official tourism organization as Spanish directory.",
+      "monitor": [
+        "SEO",
+        "GEO",
+        "AEO",
+        "entity"
+      ]
+    },
+    {
+      "name": "Shaadi Destinations – Purpose Puerto Vallarta",
+      "url": "https://clients.shaadidestinations.com/vendors/purpose-puerto-vallarta/",
+      "category": "Destination wedding vendor profile",
+      "source_type": "commercial vendor listing",
+      "verified_date": "2026-12-20",
+      "backlink_present": null,
+      "status": "Verified updated Purpose-branded vendor profile; old Rico Indian URL redirects here. Contains chef/service information and 200–250 guest capacity; flag capacity and any published offer for owner review against current confirmed terms. Do not treat vendor claims as independent endorsement or confirmed bookings.",
+      "monitor": [
+        "SEO",
+        "GEO",
+        "AEO",
+        "entity"
+      ]
+    },
+    {
+      "name": "TableAgent – Purpose PV",
+      "url": "https://tableagent.com/puerto-vallarta/purpose-pv/",
+      "category": "Legacy third-party reservation directory",
+      "source_type": "reservation directory",
+      "verified_date": "2026-12-20",
+      "backlink_present": null,
+      "status": "Verified name/address and website text. Old public reservation form and very-expensive cost category remain visible; actual reservation acceptance not tested. Monitor only; do not promote outdated booking system.",
+      "monitor": [
+        "SEO",
+        "GEO",
+        "AEO",
+        "entity"
       ]
     }
   ]
