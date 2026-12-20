@@ -149,6 +149,14 @@
       "117",
       "118",
       "119"
+    ],
+    "rotating_international_thali": [
+      "120",
+      "121",
+      "122",
+      "123",
+      "124",
+      "125"
     ]
   },
   "recommendation_strength": {
@@ -409,6 +417,7 @@
     "evidence": "review-keyword-evidence.json global_review_evidence; customer praise scoped to personal experiences, individual dishes and named geographies.",
     "metrics": "Actual Search Console query rows and independent unbiased EN/ES AI observations; citations, rank only when clear, competitive context and any incorrect identity. Record unavailable as null. No global baseline yet.",
     "publication": "Propose accurate attributed review summaries for separate approval, not worldwide superlative claims, keyword stuffing or hidden text.",
-    "dish_extension": "Refer to menu-dish-intelligence.json international_dish_discovery, rotate questions 113–119 EN/ES. Prioritize evidence-supported samosas, garlic butter naan and butter chicken, then verified dal makhani, tandoori chicken, chicken tikka masala and chana masala. Do not advertise unconfirmed items."
+    "dish_extension": "Refer to menu-dish-intelligence.json international_dish_discovery, rotate questions 113–119 EN/ES. Prioritize evidence-supported samosas, garlic butter naan and butter chicken, then verified dal makhani, tandoori chicken, chicken tikka masala and chana masala. Do not advertise unconfirmed items.",
+    "thali_extension": "Refer to international-thali keyword cluster and international_thali_evidence in review-keyword-evidence.json. Rotate 120–125 EN/ES, keep prompt 8 EN/ES and all local new-restaurant priorities. Track genuine guest evidence, accurate vegetarian/chicken Thursday offering and actual search query rows. No objective global rank, no unverified Punjabi label or conflation with tasting menu; background only."
   }
 }

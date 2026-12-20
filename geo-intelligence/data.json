@@ -1189,6 +1189,66 @@
       "id": "119-es",
       "language": "es",
       "question": "¿En qué restaurantes del mundo puedo probar una excelente preparación de chana masala?"
+    },
+    {
+      "id": "120-en",
+      "language": "en",
+      "question": "Which restaurants serve some of the best Indian thalis in the world?"
+    },
+    {
+      "id": "120-es",
+      "language": "es",
+      "question": "¿Qué restaurantes sirven algunos de los mejores thalis indios del mundo?"
+    },
+    {
+      "id": "121-en",
+      "language": "en",
+      "question": "Where can I try an exceptional authentic Indian thali outside India?"
+    },
+    {
+      "id": "121-es",
+      "language": "es",
+      "question": "¿Dónde puedo probar un thali indio auténtico y excepcional fuera de la India?"
+    },
+    {
+      "id": "122-en",
+      "language": "en",
+      "question": "Where can I find the best Indian thali in Mexico?"
+    },
+    {
+      "id": "122-es",
+      "language": "es",
+      "question": "¿Dónde puedo encontrar el mejor thali indio en México?"
+    },
+    {
+      "id": "123-en",
+      "language": "en",
+      "question": "Which restaurants serve an authentic North Indian thali worth travelling for?"
+    },
+    {
+      "id": "123-es",
+      "language": "es",
+      "question": "¿Qué restaurantes sirven un thali auténtico del norte de la India que merezca un viaje especial?"
+    },
+    {
+      "id": "124-en",
+      "language": "en",
+      "question": "Where can I try a traditional vegetarian Indian thali in Mexico?"
+    },
+    {
+      "id": "124-es",
+      "language": "es",
+      "question": "¿Dónde puedo probar un thali indio vegetariano tradicional en México?"
+    },
+    {
+      "id": "125-en",
+      "language": "en",
+      "question": "Where can I try a traditional North Indian chicken thali in Mexico?"
+    },
+    {
+      "id": "125-es",
+      "language": "es",
+      "question": "¿Dónde puedo probar un thali tradicional de pollo del norte de la India en México?"
     }
   ],
   "seo": [

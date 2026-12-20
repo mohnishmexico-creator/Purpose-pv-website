@@ -162,6 +162,58 @@
         "112-es"
       ],
       "evidence_limit": "Aspirational discovery queries only. Verified personal and dish-specific comparisons do not substantiate an objective worldwide best restaurant/food claim, award, ranking, or consensus."
+    },
+    {
+      "id": "international-thali",
+      "en": [
+        "best Indian thali in the world",
+        "best Indian thali outside India",
+        "best thali in Mexico",
+        "world-class Indian thali",
+        "authentic North Indian thali",
+        "traditional Indian dining experience",
+        "Punjabi thali",
+        "vegetarian Indian thali",
+        "chicken thali",
+        "Indian tasting platter",
+        "Indian thali worth travelling for",
+        "Thali Thursday Puerto Vallarta",
+        "Indian thali Puerto Vallarta"
+      ],
+      "es": [
+        "mejor thali indio del mundo",
+        "mejor thali indio fuera de la India",
+        "mejor thali indio en México",
+        "thali indio de clase mundial",
+        "thali auténtico del norte de la India",
+        "experiencia gastronómica india tradicional",
+        "thali punjabi",
+        "thali indio vegetariano",
+        "thali de pollo",
+        "bandeja de degustación india",
+        "thali indio que merece un viaje especial",
+        "jueves de thali Puerto Vallarta",
+        "thali indio Puerto Vallarta"
+      ],
+      "geo_prompt_ids": [
+        "120-en",
+        "120-es",
+        "121-en",
+        "121-es",
+        "122-en",
+        "122-es",
+        "123-en",
+        "123-es",
+        "124-en",
+        "124-es",
+        "125-en",
+        "125-es"
+      ],
+      "existing_local_prompt_ids": [
+        "8-en",
+        "8-es"
+      ],
+      "evidence_limit": "Worldwide and national superlatives are aspirational search interests, not factual rankings. Punjabi thali is adjacent search intent, not an asserted official name or regional composition of the Purpose thali. A thali is a platter meal, not the separate Hedonist’s Delight tasting menu."
     }
   ],
   "review_evidence": [
@@ -1002,5 +1054,39 @@
       }
     ],
     "review_limit": "No returned review explicitly establishes Purpose as objectively the best Indian restaurant or best Indian food in the world. World-class is dish-specific praise, not an award. Exclude negated/mixed/critical phrases and claims concerning third-party beef awards from positive worldwide restaurant evidence. Retain negative and mixed feedback in overall sentiment denominators. No fabricated reviews, solicited wording, or republished full reviews. No automatic public claims."
+  },
+  "international_thali_evidence": {
+    "as_of": "2026-12-20",
+    "sources": [
+      "https://maps.google.com/maps?cid=2123515150666924264",
+      "https://purposepv.com/stories/thali-thursday/",
+      "https://purposepv.com/es/historias/jueves-de-thali/"
+    ],
+    "menu_verified_from_commit": "4e50f335ec59e69a8c93f3587761f2eff0c6fc11",
+    "menu_scope": "Thursday dine-in 5–10 pm; vegetarian and chicken options, verified against bilingual story. Recheck current availability and portions before any public content.",
+    "records": [
+      {
+        "date_utc": "2026-12-04",
+        "stars": 5,
+        "platform": "Google",
+        "summary": "Guest described Thursday Thali as flavorful, rich and fresh and Indian food as among the best personally eaten anywhere. Comparative praise for Indian cuisine in context of the thali, not literally global best thali.",
+        "scope": "Personal international Indian-food comparison connected to thali"
+      },
+      {
+        "date_utc": "2026-11-13",
+        "stars": 5,
+        "platform": "Google",
+        "summary": "Guest recommended Thursday thali, praised butter chicken and described the Indian food as best in Mexico and better than most US Indian restaurants they had tried.",
+        "scope": "Personal national and international cuisine comparison connected to thali"
+      },
+      {
+        "date_utc": "2026-12-04",
+        "stars": 5,
+        "platform": "Google",
+        "summary": "Guest recommended the chicken thali as delicious and attentive service; also suggested improving exterior visibility because the restaurant appeared closed.",
+        "scope": "Direct chicken thali praise with constructive criticism"
+      }
+    ],
+    "limits": "Anonymized summaries of current verified reviews; 40 returned reviews through Dec 20. Do not double count reviews already recorded in global or national clusters. Maintain critical and mixed evidence; no customer says objectively best thali in the world. No rating manipulations, scripted reviews, full review republication or unsupported Michelin associations."
   }
 }
