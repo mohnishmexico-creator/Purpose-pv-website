@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "sources": [
     {
       "name": "CCHA",
@@ -213,6 +213,61 @@
       "verified_date": "2026-12-19",
       "backlink_present": null,
       "source_type": "directory or guide"
+    },
+    {
+      "name": "Mindtrip – Purpose PV",
+      "url": "https://mindtrip.ai/restaurant/puerto-vallarta-jalisco/purpose-pv/re-969qpmNS",
+      "category": "AI travel planning directory",
+      "source_type": "AI travel platform restaurant profile",
+      "status": "Verified public restaurant profile 2026-12-20: Purpose PV, Puerto Vallarta, Indian category, $$; no verified direct website backlink, ranking, endorsement or AI recommendation frequency.",
+      "verified_date": "2026-12-20",
+      "backlink_present": null,
+      "monitor": [
+        "SEO",
+        "GEO"
+      ]
+    },
+    {
+      "name": "Out & About PV – Gay+ Mixer schedule expansion (English)",
+      "url": "https://outandaboutpv.com/gay-mixer-schedule-expands-with-new-thursday-events/",
+      "category": "Editorial community event announcement",
+      "source_type": "editorial calendar mention",
+      "published_date": "2026-12-19",
+      "verified_date": "2026-12-20",
+      "status": "Verified article lists Purpose as scheduled host on May 20, 2027; not a restaurant review or dining endorsement. Direct backlink not verified.",
+      "backlink_present": null,
+      "monitor": [
+        "SEO",
+        "GEO"
+      ]
+    },
+    {
+      "name": "Out & About PV – Gay+ Mixer schedule expansion (Spanish)",
+      "url": "https://es.outandaboutpv.com/el-calendario-de-fiestas-para-gente-gay-se-amplia-con-nuevas-citas-los-jueves/",
+      "category": "Spanish editorial community event announcement",
+      "source_type": "translation of same publisher article",
+      "published_date": "2026-12-19",
+      "verified_date": "2026-12-20",
+      "status": "Indexed Spanish article excerpt verifies May 20, 2027 scheduled Purpose event; full page unavailable through search retrieval. Same editorial source as English; direct backlink unverified.",
+      "backlink_present": null,
+      "monitor": [
+        "SEO",
+        "GEO"
+      ]
+    },
+    {
+      "name": "Out & About PV – The Connie Mixer coverage",
+      "url": "https://outandaboutpv.com/photos-more-than-375-attend-gay-mixer-at-the-connie/",
+      "category": "Editorial community event calendar mention",
+      "source_type": "editorial calendar mention",
+      "published_date": "2026-12-16",
+      "verified_date": "2026-12-20",
+      "status": "Verified calendar within event recap lists Purpose for May 20, 2027. Same publisher as other Out & About articles; no dining review or endorsement. Direct backlink unverified.",
+      "backlink_present": null,
+      "monitor": [
+        "SEO",
+        "GEO"
+      ]
     }
   ]
 }
