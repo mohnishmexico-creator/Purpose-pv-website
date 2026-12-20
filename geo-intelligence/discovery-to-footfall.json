@@ -1,0 +1,276 @@
+{
+  "title": "Purpose PV — Discovery to Dining: weekly growth intelligence",
+  "approved_on": "2026-12-19",
+  "scope": "Private background intelligence, read-only measurement and actionable proposals; no site, listing, tracking/tag, publication, outreach, Ads or budget changes authorized by this extension.",
+  "primary_intent": "New restaurant discovery first, Spanish first then English. Convert discovery into verified customer visits while distinguishing genuinely recently opened from new-to-the-customer; retain existing January 21 recency review and all prior tracks.",
+  "production_baseline_commit": "af03c3e06508473babec9f977022f6c7dd93e411",
+  "existing_prompt_count": 212,
+  "reference_files": {
+    "integrated": "geo-intelligence/integrated-discovery-authority.json",
+    "strategy": "geo-intelligence/culinary-destination-strategy.json",
+    "prompts": "geo-intelligence/data.json",
+    "local": "geo-intelligence/mexican-local-discovery.json",
+    "competitors": "geo-intelligence/competitive-culinary-intelligence.json",
+    "reviews": "geo-intelligence/review-keyword-evidence.json",
+    "mentions": "geo-intelligence/external-mentions.json",
+    "editorial": "geo-intelligence/editorial-outreach.md",
+    "menu": "geo-intelligence/menu-dish-intelligence.json",
+    "ingredients": "geo-intelligence/ingredient-keyword-intelligence.json"
+  },
+  "tracks": [
+    {
+      "priority": 1,
+      "id": "local_maps",
+      "name": "Google Maps and local search",
+      "intent_pairs": [
+        87,
+        88,
+        89,
+        99,
+        100,
+        101,
+        102,
+        20,
+        86
+      ],
+      "supplemental_queries": [
+        {
+          "en": "new restaurants near me",
+          "es": "restaurantes nuevos cerca de mí"
+        },
+        {
+          "en": "newly opened restaurants in Puerto Vallarta",
+          "es": "restaurantes recién abiertos en Puerto Vallarta"
+        },
+        {
+          "en": "restaurants near Versalles",
+          "es": "restaurantes cerca de Versalles"
+        }
+      ],
+      "actions": [
+        "Check actual Google local pack and Maps separately with recorded search location, device, date, query and surface; use Puerto Vallarta/Versalles context, not an invented precise user location. Near-me diagnostics are location-dependent and non-comparable unless location is held consistent.",
+        "Audit Google Business Profile, Apple Maps and Bing Places listing presence and canonical NAP, hours, categories, menu, directions and accurate opening date. Flag missing or conflicting facts for approval, no unsolicited listing edits.",
+        "Compare tracked GBP performance metrics and independently verify actual opening dates of visible competitors."
+      ],
+      "kpis": [
+        "Google local-pack inclusion and observed position, separate Maps position",
+        "GBP search/maps desktop/mobile impressions where available",
+        "GBP direction requests, website clicks, call clicks; each separately",
+        "Verified profile completeness and NAP discrepancies"
+      ],
+      "guardrails": "No fake locations, fabricated map rankings, category stuffing or assumed equivalence across providers."
+    },
+    {
+      "priority": 2,
+      "id": "conversion",
+      "name": "Conversion and dining visit intelligence",
+      "actions": [
+        "Read available linked Google Business Profile, Google Ads, Google Analytics/Search Console and reservation/POS aggregate reports; verify property/account/date range and metric definition. Identify gaps in event instrumentation and report as proposals, not silently install tags.",
+        "Track menu page views, reservation starts/completions, click-to-call, directions, website clicks and catering inquiries where genuinely measured. Separate paid Google Ads, organic search and social/referral channels using available attribution; maintain existing conversion objective.",
+        "Use anonymized aggregate confirmed reservation counts and actual seated covers or POS transaction counts only if available; reconcile cancellations, no-shows and duplicate records. Covers, parties, orders and estimated foot traffic are different units. Propose an optional voluntary 'How did you hear about us?' question, never claim it has been implemented."
+      ],
+      "kpis": [
+        "GSC web impressions/clicks/CTR/position by query and landing page",
+        "GA4 sessions by channel and menu visits; event count and users if configured",
+        "GBP calls/directions/website clicks separately",
+        "Ads spend, clicks, conversions and cost per conversion for existing objective",
+        "Confirmed reservations, seated covers, POS transactions and revenue only if validated",
+        "Conversion rate from matched population and time period, with numerator denominator and definition"
+      ],
+      "guardrails": "Direction requests, ad conversions, clicks and reservation starts are intent signals, not arrivals. No summing overlapping analytics; no personal customer data in GitHub. No changes to budget, primary objective, tracking scripts or booking system."
+    },
+    {
+      "priority": 3,
+      "id": "social_search",
+      "name": "Social search optimization",
+      "intent_pairs": [
+        87,
+        88,
+        89,
+        99,
+        100,
+        90,
+        91,
+        93,
+        95,
+        96
+      ],
+      "actions": [
+        "Audit existing public Instagram purpose.pv and Facebook posts for natural Spanish-first new restaurant, comida india, Versalles and date-night intent, searchable on-screen text and meaningful captions; monitor TikTok public search only where available, do not create an account.",
+        "Record actual public search appearances, post URLs and genuine engagement; compare captions against existing Stories. Propose authentic chef/food preparation clips, new menu dishes and clear visit/menu CTAs without keyword stuffing.",
+        "Read available account-level analytics and distinguish reach, impressions, profile activity, website taps, video views and engagement; do not equate reach with search traffic."
+      ],
+      "kpis": [
+        "Actual verified social-search appearances",
+        "Reach, profile visits, link taps and measured referral sessions",
+        "Saves/shares and relevant engagement by post where available",
+        "Number of relevant captions with natural verified terms"
+      ],
+      "guardrails": "No auto-posting, fake engagement, scraping private groups, paid promotion or assuming inaccessible analytics."
+    },
+    {
+      "priority": 4,
+      "id": "digital_pr",
+      "name": "Independent editorial authority",
+      "intent_pairs": [
+        87,
+        88,
+        89,
+        99,
+        100,
+        16,
+        18,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28
+      ],
+      "actions": [
+        "Use existing outreach and earned-mentions records, prioritizing current new-opening roundups and tourism/food guides in Spanish and English. Check original source URL, publication date, byline, independence and actual link.",
+        "Track prospect, drafted, approved, sent, response and published separately; do not claim coverage before verifying original publication. Recommend one or two individualized, newsworthy pitches as needed."
+      ],
+      "kpis": [
+        "New distinct independent source domains",
+        "Verified editorial mentions and backlinks; deduplicate syndication",
+        "Actual referral sessions if available",
+        "Original must-try endorsements and qualifying evidence"
+      ],
+      "guardrails": "No outreach or public replies without approval, paid links, fabricated recommendations, mass messaging or promotional Reddit spam."
+    },
+    {
+      "priority": 5,
+      "id": "competitive",
+      "name": "Competitive intelligence",
+      "intent_pairs": [
+        87,
+        88,
+        89,
+        99,
+        100,
+        19,
+        20,
+        21,
+        22,
+        26,
+        90,
+        95
+      ],
+      "actions": [
+        "Reuse the nine established restaurant benchmarks; verify new restaurants appearing in fixed-intent results as they emerge. Rotate oldest comparable observations within current resources.",
+        "Record actual Google organic, Maps, AI and editorial appearances and independently observable differentiators. Compare review counts on same platform/date, current menu/dining attributes, public editorial links, geographic relevance and relevant social discoverability.",
+        "Extract one practical evidence-based opportunity per run; separate observable association from causal ranking claims."
+      ],
+      "kpis": [
+        "Purpose and peer inclusion share on matched completed checks",
+        "Verified competitor new openings and independently sourced citations",
+        "Observed recommendation strength using existing rubric",
+        "Documented actionable evidence gaps"
+      ],
+      "guardrails": "No imitation of proprietary content, speculation about private strategies, or manipulating independent rankings."
+    },
+    {
+      "priority": 6,
+      "id": "topical",
+      "name": "Topical culinary authority",
+      "intent_pairs": [
+        1,
+        3,
+        8,
+        14,
+        15,
+        16,
+        29,
+        30,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        105,
+        106
+      ],
+      "actions": [
+        "Map existing bilingual menu, Stories, chef profile and discovery pages to authentic North Indian cuisine, preparation techniques and menu-backed topics such as tandoor breads, paneer, curry, basmati, garam masala, dal/daal and Thali Thursday.",
+        "Audit internal linking, indexability, originality, source evidence and topical gaps; propose useful answer-first content for existing pages before creating additional pages.",
+        "Measure actual Search Console query clusters, separating menu/dish intent from informational intent and brand terms."
+      ],
+      "kpis": [
+        "Indexed relevant pages where verified",
+        "GSC cluster impressions/clicks/CTR/position",
+        "Eligible AI answers citing Purpose for culinary topics",
+        "Documented content/link gaps"
+      ],
+      "guardrails": "No mass-generated pages, hidden content, unsupported claims about health, halal or chef credentials, or unapproved site publishing."
+    },
+    {
+      "priority": 7,
+      "id": "brand",
+      "name": "Brand recognition and search authority",
+      "actions": [
+        "Track actual Google Search Console branded query variants Purpose PV, Purpose Indian Kitchen, Purpose Indian Kitchen & Catering, Chef Mohnish Malhotra with Puerto Vallarta context; disambiguate unrelated 'purpose' usage and separate former Rico searches.",
+        "Check correct named entity results, brand facts and independent source domains across search and AI. Maintain chef entity association and review conflicts separately.",
+        "Compare branded demand by equal periods and nonbranded discovery separately; do not count branded named prompts as independent recommendations."
+      ],
+      "named_queries": [
+        {
+          "en": "Purpose Indian Kitchen Puerto Vallarta",
+          "es": "Purpose cocina india Puerto Vallarta"
+        },
+        {
+          "en": "Purpose PV restaurant",
+          "es": "restaurante Purpose PV"
+        },
+        {
+          "en": "Chef Mohnish Malhotra Puerto Vallarta",
+          "es": "chef Mohnish Malhotra Puerto Vallarta"
+        }
+      ],
+      "kpis": [
+        "GSC branded impressions and clicks, separate from nonbranded",
+        "Verified distinct independent source domains",
+        "Correct named entity facts / checked facts",
+        "Brand search trend: same-length complete periods"
+      ],
+      "guardrails": "No inflated authority scores or treating third-party domain metrics as Google ranking factors."
+    }
+  ],
+  "weekly_protocol": {
+    "first": "Report new restaurant discovery first on fixed pairs 87–89 and 99–102 with existing unbiased GEO rubric; Spanish then English. Retain all 212 fixed prompts; supplementary diagnostics are not new fixed prompts and not pooled into GEO rates.",
+    "sequence": "Report a compact seven-track growth scorecard plus all previously approved entity, AEO, visual, reputation and other existing monitoring tracks. Rotate additional checks oldest eligible first within current budget; never skip the new-opening priority. Avoid duplicate queries and reuse matched valid source observations across tracks without inflating counts.",
+    "comparison": "Latest complete available 7-day period vs previous 7 days; 28-day comparison vs preceding equal 28 days when available, with dates, timezone/source definition and reporting lag. Label incomplete periods and low volumes; no percentage change with a zero baseline.",
+    "fields": [
+      "track",
+      "metric",
+      "value",
+      "unit",
+      "numerator",
+      "denominator",
+      "period_start",
+      "period_end",
+      "comparison_period",
+      "comparison_value",
+      "source_url_or_report",
+      "account_property",
+      "observed_at",
+      "surface",
+      "query",
+      "language",
+      "location_context",
+      "verification_status",
+      "limitations",
+      "next_action"
+    ],
+    "missing_rule": "Use null/not measured/not available/not applicable, not zero, unless measured zero explicitly reported by source. Every number linked to date and provenance. Baseline values below are pending actual collection; no invented performance targets.",
+    "weekly_recommendations": "Rank up to three actions by evidence, expected benefit and effort; recommend only, no automatic publishing, account or budget changes. Flag verification/access gaps, then report changes verified and backup status.",
+    "backup": "After any GitHub update, create non-shallow full mirror/bundle of all available refs/history, verify independent clone and fsck, upload to existing owner-only Drive recovery folder, verify checksum, size, parent and privacy."
+  },
+  "baseline": {
+    "status": "Pending first measurement under this new protocol; prior historical baseline remains in integrated plan and is not overwritten.",
+    "observations": []
+  },
+  "observations": []
+}

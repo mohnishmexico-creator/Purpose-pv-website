@@ -12,7 +12,8 @@
     "menu_dish_intelligence": "geo-intelligence/menu-dish-intelligence.json",
     "ingredient_keyword_intelligence": "geo-intelligence/ingredient-keyword-intelligence.json",
     "mexican_local_discovery": "geo-intelligence/mexican-local-discovery.json",
-    "integrated_discovery_authority": "geo-intelligence/integrated-discovery-authority.json"
+    "integrated_discovery_authority": "geo-intelligence/integrated-discovery-authority.json",
+    "discovery_to_footfall": "geo-intelligence/discovery-to-footfall.json"
   },
   "priorities": {
     "core": [
@@ -369,5 +370,20 @@
       "106"
     ],
     "total_fixed_prompts": 212
+  },
+  "growth_intelligence_extension": {
+    "approved_on": "2026-12-19",
+    "path": "geo-intelligence/discovery-to-footfall.json",
+    "priority_order": [
+      "local_maps",
+      "conversion",
+      "social_search",
+      "digital_pr",
+      "competitive",
+      "topical",
+      "brand"
+    ],
+    "fixed_prompts_preserved": 212,
+    "scope": "Private background intelligence, read-only measurement and actionable proposals; no site, listing, tracking/tag, publication, outreach, Ads or budget changes authorized by this extension."
   }
 }

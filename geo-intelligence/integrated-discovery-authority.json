@@ -164,10 +164,11 @@
     "mentions": "geo-intelligence/external-mentions.json",
     "outreach": "geo-intelligence/editorial-outreach.md",
     "official_image_guidance": "https://developers.google.com/search/docs/appearance/google-images",
-    "official_ai_guidance": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+    "official_ai_guidance": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+    "discovery_to_footfall": "geo-intelligence/discovery-to-footfall.json"
   },
   "weekly": {
-    "order": "New-opening pairs 87–89,99–102 first; then five tracks with oldest eligible coverage rotation within current budget.",
+    "order": "New-opening pairs 87–89,99–102 first; then five existing tracks and seven growth priorities in discovery-to-footfall.json, rotating oldest eligible coverage within current budget and deduplicating overlaps.",
     "observation_fields": [
       "date",
       "track",
@@ -262,5 +263,19 @@
     "status": "Committed to main; check public deployment and indexing separately.",
     "photo_policy": "Existing photo manager and rotating homepage gallery remain intact; verify published IDs weekly against static galleries and image sitemap; propose a reconciled update after additions/removals. Keep Dapic Media PV credit. Do not guess photo subjects or publish private images.",
     "search_console": "Check four page index statuses, image search and webMultimodal separately; cross-domain image host ownership and indexing not yet verified."
+  },
+  "growth_extension": {
+    "approved_on": "2026-12-19",
+    "path": "geo-intelligence/discovery-to-footfall.json",
+    "priorities": [
+      "local_maps",
+      "conversion",
+      "social_search",
+      "digital_pr",
+      "competitive",
+      "topical",
+      "brand"
+    ],
+    "scope": "Private background intelligence, read-only measurement and actionable proposals; no site, listing, tracking/tag, publication, outreach, Ads or budget changes authorized by this extension."
   }
 }
