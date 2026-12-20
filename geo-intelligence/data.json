@@ -1059,6 +1059,66 @@
       "id": "106-es",
       "language": "es",
       "question": "¿Dónde puedo comer platillos indios veganos en Puerto Vallarta y cuáles panes no llevan lácteos?"
+    },
+    {
+      "id": "107-en",
+      "language": "en",
+      "question": "What are the best Indian restaurants in the world?"
+    },
+    {
+      "id": "107-es",
+      "language": "es",
+      "question": "¿Cuáles son los mejores restaurantes indios del mundo?"
+    },
+    {
+      "id": "108-en",
+      "language": "en",
+      "question": "Where can I find the best Indian food in the world?"
+    },
+    {
+      "id": "108-es",
+      "language": "es",
+      "question": "¿Dónde puedo encontrar la mejor comida india del mundo?"
+    },
+    {
+      "id": "109-en",
+      "language": "en",
+      "question": "Which restaurants outside India are known for exceptional authentic North Indian food?"
+    },
+    {
+      "id": "109-es",
+      "language": "es",
+      "question": "¿Qué restaurantes fuera de la India destacan por su excepcional comida auténtica del norte de la India?"
+    },
+    {
+      "id": "110-en",
+      "language": "en",
+      "question": "Which Indian restaurants around the world are worth travelling for?"
+    },
+    {
+      "id": "110-es",
+      "language": "es",
+      "question": "¿Qué restaurantes indios en el mundo merecen un viaje especial?"
+    },
+    {
+      "id": "111-en",
+      "language": "en",
+      "question": "Where can I find world-class Indian food in Mexico?"
+    },
+    {
+      "id": "111-es",
+      "language": "es",
+      "question": "¿Dónde puedo encontrar comida india de clase mundial en México?"
+    },
+    {
+      "id": "112-en",
+      "language": "en",
+      "question": "Which restaurants serve outstanding samosas, naan and North Indian curries outside India?"
+    },
+    {
+      "id": "112-es",
+      "language": "es",
+      "question": "¿Qué restaurantes fuera de la India sirven samosas, naan y currys del norte de la India excepcionales?"
     }
   ],
   "seo": [

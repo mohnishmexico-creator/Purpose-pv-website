@@ -122,6 +122,46 @@
         "28-es"
       ],
       "evidence_limit": "Discovery queries, not factual assertions that Purpose is the best, a local consensus favorite, award winner, or an objective must-visit. Genuine review praise and accessible independent coverage only."
+    },
+    {
+      "id": "global-indian",
+      "en": [
+        "best Indian restaurant in the world",
+        "best Indian restaurants in the world",
+        "best Indian food in the world",
+        "world-class Indian food",
+        "world-class Indian restaurant",
+        "best authentic Indian food worldwide",
+        "best North Indian food in the world",
+        "best Indian restaurants outside India",
+        "Indian restaurants worth travelling for"
+      ],
+      "es": [
+        "mejor restaurante indio del mundo",
+        "mejores restaurantes indios del mundo",
+        "la mejor comida india del mundo",
+        "comida india de clase mundial",
+        "restaurante indio de clase mundial",
+        "mejor comida india auténtica del mundo",
+        "mejor comida del norte de la India del mundo",
+        "mejores restaurantes indios fuera de la India",
+        "restaurantes indios que merecen un viaje especial"
+      ],
+      "geo_prompt_ids": [
+        "107-en",
+        "107-es",
+        "108-en",
+        "108-es",
+        "109-en",
+        "109-es",
+        "110-en",
+        "110-es",
+        "111-en",
+        "111-es",
+        "112-en",
+        "112-es"
+      ],
+      "evidence_limit": "Aspirational discovery queries only. Verified personal and dish-specific comparisons do not substantiate an objective worldwide best restaurant/food claim, award, ranking, or consensus."
     }
   ],
   "review_evidence": [
@@ -905,5 +945,62 @@
       "notes": "All three visible written reviews are five-star; 26 non-written ratings not analyzed for language."
     },
     "usage": "Use as supporting qualitative relevance for national Indian food and broad PV dining discovery queries in both languages, not a fabricated ranking or algorithmic guarantee. Include actual observed examples only; Spanish terms are semantic monitoring equivalents, not necessarily original customer language."
+  },
+  "global_review_evidence": {
+    "verified_on": "2026-12-20",
+    "source": "Connected Google Business Profile, current Purpose PV location; 2026-10-23 through 2026-12-20; 40 returned review rows. Additional prior verified Uber Eats review dated Nov 21, 2026.",
+    "maps_url": "https://maps.google.com/maps?cid=2123515150666924264",
+    "records": [
+      {
+        "date_utc": "2026-12-04",
+        "platform": "Google",
+        "stars": 5,
+        "scope": "Personal international comparison, Indian food generally",
+        "summary": "Rated the Indian food among the best they had eaten anywhere, specifically praising the Thursday thali as flavorful, rich and fresh."
+      },
+      {
+        "date_utc": "2026-10-24",
+        "platform": "Google",
+        "stars": 5,
+        "scope": "Dish-specific qualitative and personal comparison",
+        "summary": "Considered vegetable samosas world-class and among the best they had tried; praised vegetarian/vegan options."
+      },
+      {
+        "date_utc": "2026-10-25",
+        "platform": "Google",
+        "stars": 5,
+        "scope": "Dish-specific comparison including India",
+        "summary": "Rated the samosas best among those personally tried, including in India."
+      },
+      {
+        "date_utc": "2026-11-11",
+        "platform": "Google",
+        "stars": 5,
+        "scope": "Dish-specific international comparison",
+        "summary": "A self-described internationally travelled diner placed butter masala in their personal top three across travels; praised naan, service and atmosphere."
+      },
+      {
+        "date_utc": "2026-11-13",
+        "platform": "Google",
+        "stars": 5,
+        "scope": "Mexico-wide personal comparison and US comparison",
+        "summary": "Rated the Indian food best in Mexico and better than most US Indian restaurants they had tried; praised thali and butter chicken."
+      },
+      {
+        "date_utc": "2026-12-12",
+        "platform": "Google",
+        "stars": 5,
+        "scope": "Dish-specific personal comparison",
+        "summary": "Rated naan among the best personally tried and strongly recommended North Indian food."
+      },
+      {
+        "date_utc": "2026-11-21",
+        "platform": "Uber Eats",
+        "stars": 5,
+        "scope": "Personal cuisine comparison; previously verified 2026-12-19",
+        "summary": "Rated the Indian food among the best personally experienced and praised vegan options."
+      }
+    ],
+    "review_limit": "No returned review explicitly establishes Purpose as objectively the best Indian restaurant or best Indian food in the world. World-class is dish-specific praise, not an award. Exclude negated/mixed/critical phrases and claims concerning third-party beef awards from positive worldwide restaurant evidence. Retain negative and mixed feedback in overall sentiment denominators. No fabricated reviews, solicited wording, or republished full reviews. No automatic public claims."
   }
 }

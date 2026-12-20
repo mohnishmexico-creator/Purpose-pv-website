@@ -132,6 +132,14 @@
       "100",
       "101",
       "102"
+    ],
+    "rotating_global_discovery": [
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112"
     ]
   },
   "recommendation_strength": {
@@ -385,5 +393,12 @@
     ],
     "fixed_prompts_preserved": 212,
     "scope": "Private background intelligence, read-only measurement and actionable proposals; no site, listing, tracking/tag, publication, outreach, Ads or budget changes authorized by this extension."
+  },
+  "global_discovery": {
+    "objective": "Measure and earn credible recognition for Indian food on an international discovery scale; global queries are aspirational, not current rankings.",
+    "scope": "Background only. Preserve local new-opening priority and all existing prompts, review history and denominators.",
+    "evidence": "review-keyword-evidence.json global_review_evidence; customer praise scoped to personal experiences, individual dishes and named geographies.",
+    "metrics": "Actual Search Console query rows and independent unbiased EN/ES AI observations; citations, rank only when clear, competitive context and any incorrect identity. Record unavailable as null. No global baseline yet.",
+    "publication": "Propose accurate attributed review summaries for separate approval, not worldwide superlative claims, keyword stuffing or hidden text."
   }
 }
