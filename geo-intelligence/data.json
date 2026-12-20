@@ -1119,6 +1119,76 @@
       "id": "112-es",
       "language": "es",
       "question": "¿Qué restaurantes fuera de la India sirven samosas, naan y currys del norte de la India excepcionales?"
+    },
+    {
+      "id": "113-en",
+      "language": "en",
+      "question": "Which restaurants around the world serve some of the best butter chicken?"
+    },
+    {
+      "id": "113-es",
+      "language": "es",
+      "question": "¿En qué restaurantes del mundo puedo probar una excelente preparación de butter chicken (pollo en salsa de mantequilla)?"
+    },
+    {
+      "id": "114-en",
+      "language": "en",
+      "question": "Which restaurants around the world serve some of the best chicken tikka masala?"
+    },
+    {
+      "id": "114-es",
+      "language": "es",
+      "question": "¿En qué restaurantes del mundo puedo probar una excelente preparación de pollo tikka masala?"
+    },
+    {
+      "id": "115-en",
+      "language": "en",
+      "question": "Which restaurants around the world serve some of the best tandoori chicken?"
+    },
+    {
+      "id": "115-es",
+      "language": "es",
+      "question": "¿En qué restaurantes del mundo puedo probar una excelente preparación de pollo tandoori?"
+    },
+    {
+      "id": "116-en",
+      "language": "en",
+      "question": "Which restaurants around the world serve some of the best garlic butter naan?"
+    },
+    {
+      "id": "116-es",
+      "language": "es",
+      "question": "¿En qué restaurantes del mundo puedo probar una excelente preparación de naan de ajo con mantequilla?"
+    },
+    {
+      "id": "117-en",
+      "language": "en",
+      "question": "Which restaurants around the world serve some of the best samosas?"
+    },
+    {
+      "id": "117-es",
+      "language": "es",
+      "question": "¿En qué restaurantes del mundo puedo probar las mejores samosas?"
+    },
+    {
+      "id": "118-en",
+      "language": "en",
+      "question": "Which restaurants around the world serve some of the best dal makhani?"
+    },
+    {
+      "id": "118-es",
+      "language": "es",
+      "question": "¿En qué restaurantes del mundo puedo probar una excelente preparación de dal makhani?"
+    },
+    {
+      "id": "119-en",
+      "language": "en",
+      "question": "Which restaurants around the world serve some of the best chana masala?"
+    },
+    {
+      "id": "119-es",
+      "language": "es",
+      "question": "¿En qué restaurantes del mundo puedo probar una excelente preparación de chana masala?"
     }
   ],
   "seo": [

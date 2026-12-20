@@ -140,6 +140,15 @@
       "110",
       "111",
       "112"
+    ],
+    "rotating_global_dish_discovery": [
+      "113",
+      "114",
+      "115",
+      "116",
+      "117",
+      "118",
+      "119"
     ]
   },
   "recommendation_strength": {
@@ -399,6 +408,7 @@
     "scope": "Background only. Preserve local new-opening priority and all existing prompts, review history and denominators.",
     "evidence": "review-keyword-evidence.json global_review_evidence; customer praise scoped to personal experiences, individual dishes and named geographies.",
     "metrics": "Actual Search Console query rows and independent unbiased EN/ES AI observations; citations, rank only when clear, competitive context and any incorrect identity. Record unavailable as null. No global baseline yet.",
-    "publication": "Propose accurate attributed review summaries for separate approval, not worldwide superlative claims, keyword stuffing or hidden text."
+    "publication": "Propose accurate attributed review summaries for separate approval, not worldwide superlative claims, keyword stuffing or hidden text.",
+    "dish_extension": "Refer to menu-dish-intelligence.json international_dish_discovery, rotate questions 113–119 EN/ES. Prioritize evidence-supported samosas, garlic butter naan and butter chicken, then verified dal makhani, tandoori chicken, chicken tikka masala and chana masala. Do not advertise unconfirmed items."
   }
 }

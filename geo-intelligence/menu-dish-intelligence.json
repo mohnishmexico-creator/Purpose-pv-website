@@ -1980,5 +1980,202 @@
     "Ingredient source halal statement is not restaurant certificate; require current verified documentation before claims; do not infer other protein certification.",
     "No dietary or allergy assurances from menu categories alone. No drinks or older menu items added as current food dishes."
   ],
-  "related_ingredient_intelligence": "geo-intelligence/ingredient-keyword-intelligence.json"
+  "related_ingredient_intelligence": "geo-intelligence/ingredient-keyword-intelligence.json",
+  "international_dish_discovery": {
+    "approved_on": "2026-12-20",
+    "status": "Background-only, no public claims. Existing local dish coverage retained; global questions 113–119 added, 14 bilingual prompts.",
+    "primary_review_supported": [
+      "Samosas",
+      "Garlic Butter Naan",
+      "Butter Chicken"
+    ],
+    "secondary_menu_confirmed": [
+      "Dal Makhani",
+      "Tandoori Chicken",
+      "Chicken Tikka Masala",
+      "Chana Masala"
+    ],
+    "items": [
+      {
+        "dish": "Butter Chicken",
+        "menu_item_id": "dish-06-chicken-thigh",
+        "existing_local_prompt": "14-en",
+        "global_prompt_ids": [
+          "113-en",
+          "113-es"
+        ],
+        "seo_queries": {
+          "en": [
+            "best butter chicken in the world",
+            "best butter chicken outside India",
+            "best butter chicken in Mexico",
+            "world-class butter chicken"
+          ],
+          "es": [
+            "mejor butter chicken (pollo en salsa de mantequilla) del mundo",
+            "mejor butter chicken (pollo en salsa de mantequilla) fuera de la India",
+            "mejor butter chicken (pollo en salsa de mantequilla) en México",
+            "butter chicken (pollo en salsa de mantequilla) de clase mundial"
+          ]
+        },
+        "review_evidence_limit": "13 Nov Google review praised butter chicken; current menu Butter Masala with chicken; distinguish from generic butter masala top-three review."
+      },
+      {
+        "dish": "Chicken Tikka Masala",
+        "menu_item_id": "dish-05-chicken-thigh",
+        "existing_local_prompt": "70-en",
+        "global_prompt_ids": [
+          "114-en",
+          "114-es"
+        ],
+        "seo_queries": {
+          "en": [
+            "best chicken tikka masala in the world",
+            "best chicken tikka masala outside India",
+            "best chicken tikka masala in Mexico",
+            "world-class chicken tikka masala"
+          ],
+          "es": [
+            "mejor pollo tikka masala del mundo",
+            "mejor pollo tikka masala fuera de la India",
+            "mejor pollo tikka masala en México",
+            "pollo tikka masala de clase mundial"
+          ]
+        },
+        "review_evidence_limit": "14 Dec Google review praised chicken tikka masala; no global comparative claim. British-Indian restaurant classic, not a claim of Delhi origin."
+      },
+      {
+        "dish": "Tandoori Chicken",
+        "menu_item_id": "dish-02",
+        "existing_local_prompt": "32-en",
+        "global_prompt_ids": [
+          "115-en",
+          "115-es"
+        ],
+        "seo_queries": {
+          "en": [
+            "best tandoori chicken in the world",
+            "best tandoori chicken outside India",
+            "best tandoori chicken in Mexico",
+            "world-class tandoori chicken"
+          ],
+          "es": [
+            "mejor pollo tandoori del mundo",
+            "mejor pollo tandoori fuera de la India",
+            "mejor pollo tandoori en México",
+            "pollo tandoori de clase mundial"
+          ]
+        },
+        "review_evidence_limit": "Verified current named starter; no worldwide comparative review verified."
+      },
+      {
+        "dish": "Garlic Butter Naan",
+        "menu_item_id": "dish-23",
+        "existing_local_prompt": "53-en",
+        "global_prompt_ids": [
+          "116-en",
+          "116-es"
+        ],
+        "seo_queries": {
+          "en": [
+            "best garlic butter naan in the world",
+            "best garlic butter naan outside India",
+            "best garlic butter naan in Mexico",
+            "world-class garlic butter naan"
+          ],
+          "es": [
+            "mejor naan de ajo con mantequilla del mundo",
+            "mejor naan de ajo con mantequilla fuera de la India",
+            "mejor naan de ajo con mantequilla en México",
+            "naan de ajo con mantequilla de clase mundial"
+          ]
+        },
+        "review_evidence_limit": "11 Nov Google review praised naan generally; 12 Dec rated naan among best personally tried; 14 Dec praised garlic naan specifically."
+      },
+      {
+        "dish": "Samosas",
+        "menu_item_id": "dish-01",
+        "existing_local_prompt": "31-en",
+        "global_prompt_ids": [
+          "117-en",
+          "117-es"
+        ],
+        "seo_queries": {
+          "en": [
+            "best samosas in the world",
+            "best samosas outside India",
+            "best samosas in Mexico",
+            "world-class samosas"
+          ],
+          "es": [
+            "mejor samosas del mundo",
+            "mejor samosas fuera de la India",
+            "mejor samosas en México",
+            "samosas de clase mundial"
+          ]
+        },
+        "review_evidence_limit": "24 Oct world-class vegetable samosas and 25 Oct best personally tried including India; 31 Oct and 14 Dec additional praise."
+      },
+      {
+        "dish": "Dal Makhani",
+        "menu_item_id": "dish-10",
+        "existing_local_prompt": "40-en",
+        "global_prompt_ids": [
+          "118-en",
+          "118-es"
+        ],
+        "seo_queries": {
+          "en": [
+            "best dal makhani in the world",
+            "best dal makhani outside India",
+            "best dal makhani in Mexico",
+            "world-class dal makhani"
+          ],
+          "es": [
+            "mejor dal makhani del mundo",
+            "mejor dal makhani fuera de la India",
+            "mejor dal makhani en México",
+            "dal makhani de clase mundial"
+          ]
+        },
+        "review_evidence_limit": "Verified current menu; 30 Nov mixed review praised dal but did not specify dal makhani; no global comparative claim."
+      },
+      {
+        "dish": "Chana Masala",
+        "menu_item_id": "dish-08",
+        "existing_local_prompt": "38-en",
+        "global_prompt_ids": [
+          "119-en",
+          "119-es"
+        ],
+        "seo_queries": {
+          "en": [
+            "best chana masala in the world",
+            "best chana masala outside India",
+            "best chana masala in Mexico",
+            "world-class chana masala"
+          ],
+          "es": [
+            "mejor chana masala del mundo",
+            "mejor chana masala fuera de la India",
+            "mejor chana masala en México",
+            "chana masala de clase mundial"
+          ]
+        },
+        "review_evidence_limit": "Verified current menu; keep mixed feedback and do not conflate generic chickpea praise with a global dish ranking."
+      }
+    ],
+    "excluded_pending_current_menu_verification": [
+      "Palak Paneer",
+      "Dum Biryani (general rice/biryani guide is not proof of current available item)",
+      "Rogan Josh"
+    ],
+    "evidence_sources": [
+      "https://maps.google.com/maps?cid=2123515150666924264",
+      "https://purposepv.com/menu.html",
+      "https://purposepv.com/menu-es.html",
+      "geo-intelligence/review-keyword-evidence.json"
+    ],
+    "method": "Monitor actual Search Console rows, unbiased independent AI responses and real customer review themes; global terms are discovery targets, not factual superiority claims. Preserve specific ingredient, dish, personal and geographic scopes; no invented awards, no hidden keywords, no new live site claims, no incentivized reviews. Existing local priorities unchanged."
+  }
 }
