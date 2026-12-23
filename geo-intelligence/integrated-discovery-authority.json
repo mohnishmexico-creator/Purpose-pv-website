@@ -45,12 +45,31 @@
         "https://purposepv.com/",
         "https://purposepv.com/es/",
         "https://outandaboutpv.com/purpose-brings-indian-flavors-to-versalles/",
-        "https://es.outandaboutpv.com/purpose-lleva-los-sabores-de-la-india-a-versalles/"
+        "https://es.outandaboutpv.com/purpose-lleva-los-sabores-de-la-india-a-versalles/",
+        "https://purposepv.com/chef-mohnish-malhotra/",
+        "https://purposepv.com/es/chef-mohnish-malhotra/",
+        "https://outandaboutpv.com/rico-indians-summer-menu-authentic-thali-specials-and-tandoor-secrets/",
+        "https://outandaboutpv.com/rico-indian-reaches-three-year-milestone-with-anniversary-festivities/",
+        "https://banderasnews.com/puerto-vallartas-hungry-critic-reviews-rico-indian/",
+        "https://outandaboutpv.com/rico-indian-restaurant-brings-three-men-together-to-offer-authentic-gourmet-indian-food/",
+        "https://www.nytimes.com/2018/06/02/world/asia/gay-in-india-where-progress-has-come-only-with-risk.html",
+        "https://www.reuters.com/article/world/hundreds-march-in-new-delhi-for-gay-pride-in-modis-india-idUSKCN0JE0NE/",
+        "https://www.aljazeera.com/gallery/2012/11/26/indias-gay-pride/",
+        "https://www.dawn.com/news/1082195",
+        "https://amnestypress.se/artiklar/prideparaden-i-indien-praglades-av-gladje/",
+        "https://www.modernghana.com/news/954221/indias-lgbt-community-calls-for-civil-rights-a.html",
+        "https://www.huckmag.com/article/why-we-need-to-pay-attention-to-indias-recent-election",
+        "https://indianexpress.com/article/lifestyle/life-style/equal-under-the-rainbow-flag-pride-queer-parade-delhi-2017-lgbtqi-4936237/",
+        "https://drive.google.com/file/d/1ED5Ro1S_cEIlq1DuTXihgyix8Jus9RW-/view?usp=sharing",
+        "https://globalphilanthropyproject.org/wp-content/uploads/2017/01/Astraea-landscape-analysis_India-04_11_16.pdf",
+        "https://photogallery.indiatimes.com/events/delhi/lgbt-talks-jnu-campus/articleshow/29392267.cms",
+        "https://www.sbs.com.au/news/article/gay-in-india-where-progress-has-only-come-with-risk/l1cwi0q16"
       ],
       "tasks": [
         "Verify organization name, chef role, address, business hours, contact, menu and public profile identity across site/GBP/directories/editorial coverage; track former Rico separately and correct facts only with approval.",
         "Propose visible bilingual chef profile and a stable Person @id associated with Restaurant employee/worksFor only when supported; never fabricate awards, training, sameAs identities or Wikidata entries.",
-        "Check actual entity/knowledge panel results and cited sources, mark unavailable separately."
+        "Check actual entity/knowledge panel results and cited sources, mark unavailable separately.",
+        "Recheck expanded bilingual profile, stable Person ID, founder and worksFor linkage, source attribution, family and temple cooking biography, international travel, professional and community journey. Keep biographical self-report distinct from independent media. Check both profiles for current indexing; record observed evidence, not assumed recognition."
       ],
       "named_diagnostics": [
         {
@@ -64,6 +83,18 @@
         {
           "en": "Who leads the kitchen at Purpose PV?",
           "es": "¿Quién dirige la cocina de Purpose PV?"
+        },
+        {
+          "en": "What is the culinary background of Chef Mohnish Malhotra, founder of Purpose Indian Kitchen & Catering?",
+          "es": "¿Cuál es la trayectoria culinaria de Mohnish Malhotra, fundador de Purpose Indian Kitchen & Catering?"
+        },
+        {
+          "en": "Which international media and academic or institutional publications have referenced Mohnish Kabir Malhotra?",
+          "es": "¿Qué medios internacionales y publicaciones académicas o institucionales han mencionado a Mohnish Kabir Malhotra?"
+        },
+        {
+          "en": "What is the difference between Rico Indian and Purpose in Puerto Vallarta?",
+          "es": "¿Cuál es la diferencia entre Rico Indian y Purpose en Puerto Vallarta?"
         }
       ],
       "metrics": [
@@ -95,7 +126,8 @@
       "tasks": [
         "Audit short bilingual answers around opening date, address, hours, chef, first visit dishes, dietary ingredients and catering. Propose useful answer-first sections on relevant existing pages; no duplicative thin pages, hidden content or special AI markup.",
         "Test actual featured snippet, direct answer, PAA, traditional web result, Google AI Overview/AI Mode separately. Record exact query, language/country context, date, citation and actual surfaced answer. General web search evidence is not proof of Google answer box.",
-        "Check answer accuracy against current public menu. For dietary questions, separate ingredient choices from shared kitchen cross-contact; no unverified allergy/halal claim."
+        "Check answer accuracy against current public menu. For dietary questions, separate ingredient choices from shared kitchen cross-contact; no unverified allergy/halal claim.",
+        "Test chef profile answer accuracy in named diagnostic prompts, both languages: Delhi origin, childhood family/community cooking, team scale, international palate, 2022 Rico vs 2026 Purpose, press attributed to person not restaurant. Treat favourite cuisines as personal tastes, not menu categories. Check /llms.txt availability only as optional documentation, not a ranking signal. No unsupported claims inferred from biography or false location/service associations."
       ],
       "metrics": [
         "Completed eligible answers with Purpose citation / checks",
@@ -111,7 +143,8 @@
       "tasks": [
         "Prioritize independently chosen new-opening roundups, authentic Indian food, chef profile and regional culinary/catering coverage: tourism board, Out & About PV, Tu Ciudad Hoy, Banderas News, PVEverything, food/travel writers and credible community originals.",
         "Verify original article/link/date, publisher and independence; separate bilingual editions, directories, reposts, personal recommendations and paid promotions. Never treat a draft as coverage.",
-        "Prepare individualized pitches for owner approval using verified contacts and genuine news; track draft/sent/replied/published separately."
+        "Prepare individualized pitches for owner approval using verified contacts and genuine news; track draft/sent/replied/published separately.",
+        "Track chef press and academic/institutional mentions separately from restaurant coverage and culinary awards; archived NYT story and SBS republication count as one story, LSE student journal not a qualification, Astraea report not an academic endorsement, JNU photo not a degree. Outbound references are not verified backlinks. Do not contact sources without approval."
       ],
       "metrics": [
         "Verified new independent articles and distinct source domains",
@@ -165,10 +198,12 @@
     "outreach": "geo-intelligence/editorial-outreach.md",
     "official_image_guidance": "https://developers.google.com/search/docs/appearance/google-images",
     "official_ai_guidance": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
-    "discovery_to_footfall": "geo-intelligence/discovery-to-footfall.json"
+    "discovery_to_footfall": "geo-intelligence/discovery-to-footfall.json",
+    "chef_profiles": "https://purposepv.com/chef-mohnish-malhotra/",
+    "optional_ai_index": "https://purposepv.com/llms.txt"
   },
   "weekly": {
-    "order": "New-opening pairs 87–89,99–102 first; then five existing tracks and seven growth priorities in discovery-to-footfall.json, rotating oldest eligible coverage within current budget and deduplicating overlaps.",
+    "order": "New-opening pairs 87–89,99–102 first; then five existing tracks and seven growth priorities in discovery-to-footfall.json, rotating oldest eligible coverage within current budget and deduplicating overlaps. After opening-priority tests, include chef_profile_authority named diagnostics on the existing rotation; keep separate counts.",
     "observation_fields": [
       "date",
       "track",
@@ -277,5 +312,201 @@
       "brand"
     ],
     "scope": "Private background intelligence, read-only measurement and actionable proposals; no site, listing, tracking/tag, publication, outreach, Ads or budget changes authorized by this extension."
+  },
+  "chef_profile_authority": {
+    "updated": "2026-12-23",
+    "production_commit": "aaf2e4ec428ef62af6c72a490b3e55b1c5dab95e",
+    "profile_urls": [
+      "https://purposepv.com/chef-mohnish-malhotra/",
+      "https://purposepv.com/es/chef-mohnish-malhotra/"
+    ],
+    "person_entity_id": "https://purposepv.com/chef-mohnish-malhotra/#person",
+    "restaurant_entity_id": "https://purposepv.com/#restaurant",
+    "optional_ai_index": "https://purposepv.com/llms.txt",
+    "coverage": [
+      {
+        "title": "Purpose Brings Indian Flavors to Versalles",
+        "url": "https://outandaboutpv.com/purpose-brings-indian-flavors-to-versalles/",
+        "publication": "Out & About PV",
+        "date": "2026-10-23",
+        "scope": "Purpose opening editorial",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Rico Indian’s Summer Menu: Authentic Thali Specials and Tandoor Secrets",
+        "url": "https://outandaboutpv.com/rico-indians-summer-menu-authentic-thali-specials-and-tandoor-secrets/",
+        "publication": "Out & About PV",
+        "date": "2026-04-24",
+        "scope": "Historical Rico culinary coverage",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Rico Indian Reaches Three-Year Milestone With Anniversary Festivities",
+        "url": "https://outandaboutpv.com/rico-indian-reaches-three-year-milestone-with-anniversary-festivities/",
+        "publication": "Out & About PV",
+        "date": "2025-12-22",
+        "scope": "Historical Rico culinary coverage",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Puerto Vallarta’s Hungry Critic Reviews Rico Indian",
+        "url": "https://banderasnews.com/puerto-vallartas-hungry-critic-reviews-rico-indian/",
+        "publication": "Banderas News",
+        "date": "2023-07-20",
+        "scope": "Historical Rico culinary coverage",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Rico Indian Restaurant Brings Three Men Together to Offer Authentic Gourmet Indian Food",
+        "url": "https://outandaboutpv.com/rico-indian-restaurant-brings-three-men-together-to-offer-authentic-gourmet-indian-food/",
+        "publication": "Out & About PV",
+        "date": "2022-12-30",
+        "scope": "Historical Rico culinary coverage",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Gay in India, Where Progress Has Come Only With Risk",
+        "url": "https://www.nytimes.com/2018/06/02/world/asia/gay-in-india-where-progress-has-come-only-with-risk.html",
+        "publication": "The New York Times",
+        "date": "2018-06-02",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Hundreds march in New Delhi for gay pride in Modi’s India",
+        "url": "https://www.reuters.com/article/world/hundreds-march-in-new-delhi-for-gay-pride-in-modis-india-idUSKCN0JE0NE/",
+        "publication": "Reuters",
+        "date": "2014-11-30",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "India’s Gay Pride",
+        "url": "https://www.aljazeera.com/gallery/2012/11/26/indias-gay-pride/",
+        "publication": "Al Jazeera",
+        "date": "2012-11-26",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Gays, lesbians to stage protest on India’s Republic Day",
+        "url": "https://www.dawn.com/news/1082195",
+        "publication": "AFP / Dawn",
+        "date": "2014-01-23",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Prideparaden i Indien präglades av glädje",
+        "url": "https://amnestypress.se/artiklar/prideparaden-i-indien-praglades-av-gladje/",
+        "publication": "Amnesty Press",
+        "date": "2010-12-05",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "India’s LGBT community calls for civil rights, a year after decriminalisation",
+        "url": "https://www.modernghana.com/news/954221/indias-lgbt-community-calls-for-civil-rights-a.html",
+        "publication": "RFI / ModernGhana",
+        "date": "2019-09-08",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Why we need to pay attention to India’s election result",
+        "url": "https://www.huckmag.com/article/why-we-need-to-pay-attention-to-indias-recent-election",
+        "publication": "Huck",
+        "date": "2019-06-06",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Equal Under the Rainbow Flag",
+        "url": "https://indianexpress.com/article/lifestyle/life-style/equal-under-the-rainbow-flag-pride-queer-parade-delhi-2017-lgbtqi-4936237/",
+        "publication": "The Indian Express",
+        "date": "2017-11-14",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "LGBT+ rights in India: two steps forward, one step back",
+        "url": "https://drive.google.com/file/d/1ED5Ro1S_cEIlq1DuTXihgyix8Jus9RW-/view?usp=sharing",
+        "publication": "LSE Amnesty International Journal",
+        "date": "2015",
+        "scope": "Historical academic/institutional or campus documentation",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "India LGBTI: Landscape Analysis of Political, Economic & Social Conditions",
+        "url": "https://globalphilanthropyproject.org/wp-content/uploads/2017/01/Astraea-landscape-analysis_India-04_11_16.pdf",
+        "publication": "Astraea Lesbian Foundation for Justice",
+        "date": "2016",
+        "scope": "Historical academic/institutional or campus documentation",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "LGBT Talks at JNU Campus",
+        "url": "https://photogallery.indiatimes.com/events/delhi/lgbt-talks-jnu-campus/articleshow/29392267.cms",
+        "publication": "The Times of India",
+        "date": "2014-01-26",
+        "scope": "Historical academic/institutional or campus documentation",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Gay in India, Where Progress Has Come Only With Risk (SBS republication)",
+        "url": "https://www.sbs.com.au/news/article/gay-in-india-where-progress-has-only-come-with-risk/l1cwi0q16",
+        "publication": "SBS Australia",
+        "date": null,
+        "scope": "Historical personal/community press (republication)",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      }
+    ],
+    "biography_context": {
+      "classification": "Owner-supplied personal biography; do not ascribe independent verification without a source.",
+      "topics": [
+        "Delhi origin",
+        "family cooking and grandmother’s palate",
+        "Indian rail travel and regional cuisines",
+        "volunteer community temple kitchens; up to 15,000 breakfasts in one night as a team",
+        "parents’ former Delhi restaurant",
+        "international travels and favourite Chinese, Georgian, Turkish, Italian, Spanish and French cuisines",
+        "earlier fashion, PR, retail, hospitality and decade of Pride initiatives",
+        "personal self-awareness and private Access Bars sessions since 2015",
+        "move to Mexico around COVID-19",
+        "Rico Indian from 2022, closure following thefts and unresolved lease matters",
+        "Purpose opened October 23, 2026",
+        "culinary team and catering"
+      ]
+    },
+    "guardrails": [
+      "Named checks are entity diagnostics, not unbiased restaurant discovery or ranking tests.",
+      "Keep Purpose's current reviews, restaurant ratings and opening date separate from earlier personal press and Rico.",
+      "No unsupported degrees, culinary credentials, award or restaurant endorsement. No personal website link while inactive.",
+      "No medical or political terminology in search targeting; preserve user's published narrative wording separately.",
+      "Do not count outbound citations as inbound backlinks or multiple syndications as independent stories."
+    ],
+    "measurement": [
+      "Bilingual profile URL index status, GSC queries and impressions when authorized",
+      "Named chef answer accuracy and cited sources in actual surfaces",
+      "New restaurant discovery remains priority; track separately from chef queries",
+      "Log missing access as null."
+    ]
   }
 }

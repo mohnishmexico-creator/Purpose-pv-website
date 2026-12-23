@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-23",
   "sources": [
     {
       "name": "CCHA",
@@ -397,5 +397,168 @@
         "entity"
       ]
     }
-  ]
+  ],
+  "chef_sources": {
+    "scope": "Personal authority and historical culinary records; excluded from current Purpose restaurant source/rating totals. No inbound backlink inferred.",
+    "updated": "2026-12-23",
+    "profile_urls": [
+      "https://purposepv.com/chef-mohnish-malhotra/",
+      "https://purposepv.com/es/chef-mohnish-malhotra/"
+    ],
+    "sources": [
+      {
+        "title": "Purpose Brings Indian Flavors to Versalles",
+        "url": "https://outandaboutpv.com/purpose-brings-indian-flavors-to-versalles/",
+        "publication": "Out & About PV",
+        "date": "2026-10-23",
+        "scope": "Purpose opening editorial",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Rico Indian’s Summer Menu: Authentic Thali Specials and Tandoor Secrets",
+        "url": "https://outandaboutpv.com/rico-indians-summer-menu-authentic-thali-specials-and-tandoor-secrets/",
+        "publication": "Out & About PV",
+        "date": "2026-04-24",
+        "scope": "Historical Rico culinary coverage",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Rico Indian Reaches Three-Year Milestone With Anniversary Festivities",
+        "url": "https://outandaboutpv.com/rico-indian-reaches-three-year-milestone-with-anniversary-festivities/",
+        "publication": "Out & About PV",
+        "date": "2025-12-22",
+        "scope": "Historical Rico culinary coverage",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Puerto Vallarta’s Hungry Critic Reviews Rico Indian",
+        "url": "https://banderasnews.com/puerto-vallartas-hungry-critic-reviews-rico-indian/",
+        "publication": "Banderas News",
+        "date": "2023-07-20",
+        "scope": "Historical Rico culinary coverage",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Rico Indian Restaurant Brings Three Men Together to Offer Authentic Gourmet Indian Food",
+        "url": "https://outandaboutpv.com/rico-indian-restaurant-brings-three-men-together-to-offer-authentic-gourmet-indian-food/",
+        "publication": "Out & About PV",
+        "date": "2022-12-30",
+        "scope": "Historical Rico culinary coverage",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Gay in India, Where Progress Has Come Only With Risk",
+        "url": "https://www.nytimes.com/2018/06/02/world/asia/gay-in-india-where-progress-has-come-only-with-risk.html",
+        "publication": "The New York Times",
+        "date": "2018-06-02",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Hundreds march in New Delhi for gay pride in Modi’s India",
+        "url": "https://www.reuters.com/article/world/hundreds-march-in-new-delhi-for-gay-pride-in-modis-india-idUSKCN0JE0NE/",
+        "publication": "Reuters",
+        "date": "2014-11-30",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "India’s Gay Pride",
+        "url": "https://www.aljazeera.com/gallery/2012/11/26/indias-gay-pride/",
+        "publication": "Al Jazeera",
+        "date": "2012-11-26",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Gays, lesbians to stage protest on India’s Republic Day",
+        "url": "https://www.dawn.com/news/1082195",
+        "publication": "AFP / Dawn",
+        "date": "2014-01-23",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Prideparaden i Indien präglades av glädje",
+        "url": "https://amnestypress.se/artiklar/prideparaden-i-indien-praglades-av-gladje/",
+        "publication": "Amnesty Press",
+        "date": "2010-12-05",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "India’s LGBT community calls for civil rights, a year after decriminalisation",
+        "url": "https://www.modernghana.com/news/954221/indias-lgbt-community-calls-for-civil-rights-a.html",
+        "publication": "RFI / ModernGhana",
+        "date": "2019-09-08",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Why we need to pay attention to India’s election result",
+        "url": "https://www.huckmag.com/article/why-we-need-to-pay-attention-to-indias-recent-election",
+        "publication": "Huck",
+        "date": "2019-06-06",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Equal Under the Rainbow Flag",
+        "url": "https://indianexpress.com/article/lifestyle/life-style/equal-under-the-rainbow-flag-pride-queer-parade-delhi-2017-lgbtqi-4936237/",
+        "publication": "The Indian Express",
+        "date": "2017-11-14",
+        "scope": "Historical personal/community press",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "LGBT+ rights in India: two steps forward, one step back",
+        "url": "https://drive.google.com/file/d/1ED5Ro1S_cEIlq1DuTXihgyix8Jus9RW-/view?usp=sharing",
+        "publication": "LSE Amnesty International Journal",
+        "date": "2015",
+        "scope": "Historical academic/institutional or campus documentation",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "India LGBTI: Landscape Analysis of Political, Economic & Social Conditions",
+        "url": "https://globalphilanthropyproject.org/wp-content/uploads/2017/01/Astraea-landscape-analysis_India-04_11_16.pdf",
+        "publication": "Astraea Lesbian Foundation for Justice",
+        "date": "2016",
+        "scope": "Historical academic/institutional or campus documentation",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "LGBT Talks at JNU Campus",
+        "url": "https://photogallery.indiatimes.com/events/delhi/lgbt-talks-jnu-campus/articleshow/29392267.cms",
+        "publication": "The Times of India",
+        "date": "2014-01-26",
+        "scope": "Historical academic/institutional or campus documentation",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      },
+      {
+        "title": "Gay in India, Where Progress Has Come Only With Risk (SBS republication)",
+        "url": "https://www.sbs.com.au/news/article/gay-in-india-where-progress-has-only-come-with-risk/l1cwi0q16",
+        "publication": "SBS Australia",
+        "date": null,
+        "scope": "Historical personal/community press (republication)",
+        "restaurant_rating_evidence": false,
+        "backlink_to_purpose_verified": null
+      }
+    ]
+  }
 }
