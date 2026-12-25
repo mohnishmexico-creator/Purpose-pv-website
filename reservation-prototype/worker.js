@@ -1,6 +1,6 @@
 import { connect } from "cloudflare:sockets";
 import { chooseTables, overlaps } from "./allocation.mjs";
-import { seatingDuration, weekdayForDate, isArrivalTime, isBeyondBookingWindow } from "./booking-rules.mjs";
+import { seatingDuration, weekdayForDate, isArrivalTime, isGuestBookingDateAllowed } from "./booking-rules.mjs";
 import { thaliRemaining, exceedsThaliLimit } from "./thali-rules.mjs";
 import { validateTableSelection } from "./staff-rules.mjs";
 
@@ -471,15 +471,16 @@ export default {
     const thaliCount=Number(url.searchParams.get("thali_count")||0);
     if(!Number.isInteger(thaliCount)||thaliCount<0||thaliCount>party)
       return json({error:"thali_count must be between 0 and party_size."},400);
-    if(!validDate(date)||isPastDate(date)||!Number.isInteger(party)||party<1||party>8)
-      return json({error:"Choose today or a future date and a party size from 1 to 8."},400);
+    if(date===pvToday()) return json({code:"SAME_DAY_CONTACT",error:"For same-day reservations, please email info@purposepv.com or call +52 322 109 0525."},400);
+    if(!validDate(date)||!isGuestBookingDateAllowed(date,pvToday())||!Number.isInteger(party)||party<1||party>8)
+      return json({error:"Choose a date from tomorrow through the next 28 days and a party size from 1 to 8."},400);
     const weekday=new Date(date+"T12:00:00Z").getUTCDay();
     if(weekday===1) return json({date,party_size:party,available_times:[],message:"Closed Mondays."});
     const isThursday=weekday===4;
     if(thaliCount>0&&!isThursday) return json({error:"Thali reservations are available on Thursdays only."},400);
     const tables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1 ORDER BY id").all();
     const all=await assignedBookings(env.DB,date,date);
-    const times=["17:00","17:30","18:00","18:30","19:00","19:30","20:00","20:15","20:30","20:45","21:00"];
+    const times=["17:00","17:30","18:00","18:30","19:00","19:30","20:00","20:15","20:30","20:45","21:00","21:15"];
     const now=pvDateTime();
     const available_times=[];
     const thali_remaining={};
@@ -501,15 +502,16 @@ export default {
     }
     return json({date,party_size:party,thali_count:thaliCount,available_times,
       thali_hourly_limit:isThursday?20:null,thali_remaining,kitchen_last_order:"21:30",
-      note:"All reservations have 120-minute seating. Last available arrival is 8:00 pm; last kitchen order is at 9:30 pm."});
+      note:"120-minute seating for arrivals through 8:00 pm; shorter seatings thereafter. Last arrival is 9:15 pm; last kitchen order is at 9:30 pm."});
   }
   if(url.pathname==="/api/reservations" && req.method==="POST"){
     let body;try{body=await req.json();}catch{return json({error:"Invalid JSON."},400);}
     const {guest_name,phone,email,party_size,reservation_date,start_time,language="en",special_requests=null,birthday=null}=body||{};
+    if(reservation_date===pvToday()) return json({code:"SAME_DAY_CONTACT",error:language==="es"?"Para reservaciones el mismo día, escribe a info@purposepv.com o llama al +52 322 109 0525.":"For same-day reservations, please email info@purposepv.com or call +52 322 109 0525."},400);
     const party=Number(party_size),thaliCount=Number(body?.thali_count||0);
     if(!guest_name?.trim()||guest_name.trim().length>100||!phone?.trim()||phone.trim().length>40||!email?.trim()||email.trim().length>254||!/^\S+@\S+\.\S+$/.test(email.trim())||!Number.isInteger(party)||party<1||party>8||
        !Number.isInteger(thaliCount)||thaliCount<0||thaliCount>party||
-       !validDate(reservation_date)||isBeyondBookingWindow(reservation_date,pvToday(),28)||!validTime(start_time)||isPastArrival(reservation_date,start_time)||!validBirthday(birthday)||!["en","es"].includes(language)||String(special_requests||"").length>1000)
+       !validDate(reservation_date)||!isGuestBookingDateAllowed(reservation_date,pvToday())||!validTime(start_time)||isPastArrival(reservation_date,start_time)||!validBirthday(birthday)||!["en","es"].includes(language)||String(special_requests||"").length>1000)
       return json({error:"Please provide valid guest details and choose a date within the next 4 weeks, a valid time and a party size (1–8)."},400);
     const normalizedPhone=phone.replace(/[^0-9]/g,"");
     const duplicate=await env.DB.prepare(`SELECT 1 AS found FROM reservations WHERE reservation_date=? AND start_time=? AND status IN ('requested','confirmed','seated') AND (lower(trim(email))=lower(trim(?)) OR (length(?)>=7 AND replace(replace(replace(replace(replace(replace(phone,' ',''),'-',''),'(',''),')',''),'+',''),'.','')=?)) LIMIT 1`).bind(reservation_date,start_time,email,normalizedPhone,normalizedPhone).first();
@@ -518,7 +520,7 @@ export default {
     if(weekday===1) return json({error:"Purpose is closed on Mondays."},400);
     if(thaliCount>0&&weekday!==4) return json({error:"Thali reservations are available on Thursdays only."},400);
     if(!isArrivalTime(start_time))
-      return json({error:"Choose an arrival time between 5:00 pm and 8:00 pm."},400);
+      return json({error:"Choose an available arrival time between 5:00 pm and 9:15 pm."},400);
     const duration=seatingDuration(party,start_time),end=addMinutes(reservation_date,start_time,duration);
     if(isPrivateEventBlocked(reservation_date,start_time,end.date,end.time)) return json({error:"The restaurant is reserved for a private event until 6:30 pm. Please choose 6:30 pm or later."},409);
     if(end.date!==reservation_date||end.time>"22:00")
