@@ -111,6 +111,10 @@ document.getElementById('bookingForm').addEventListener('submit',async e=>{
    (lang==='es'?'Código de confirmación: ':'Confirmation code: ')+data.confirmation_code+'<br>'+
    d+' · '+tm+' · '+p+' '+(lang==='es'?'personas':'guests')+'<br>'+emailText+'<br>'+(lang==='es'?'Guarda tu código. Si no recibes el correo, revisa tu carpeta de correo no deseado. No necesitas reservar otra vez.':'Save your code. If the email does not arrive, check your spam folder. You do not need to book again.');
   booked=true;
+  // Notify the verified first-party parent only after the reservation is saved.
+  if(data.confirmation_code && window.parent!==window){
+   for(const origin of ['https://purposepv.com','https://www.purposepv.com']) window.parent.postMessage({type:'purpose-reservation-confirmed'},origin);
+  }
  }catch(err){result.textContent=err.message||'Could not complete reservation.'}
  finally{btn.disabled=booked;btn.textContent=booked?(lang==='es'?'Reservación confirmada':'Reservation confirmed'):t('submit')}
 });
