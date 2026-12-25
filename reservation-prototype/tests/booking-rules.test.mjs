@@ -1,17 +1,17 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { seatingDuration, weekdayForDate, isArrivalTime, isBeyondBookingWindow } from "../booking-rules.mjs";
+import { seatingDuration, weekdayForDate, isArrivalTime, isBeyondBookingWindow, isGuestBookingDateAllowed } from "../booking-rules.mjs";
 
 test("seating duration follows arrival time",()=>{
   for(const party of [1,2,3,4,5,6,7,8]) assert.equal(seatingDuration(party,"17:00"),120);
   assert.equal(seatingDuration(2,"20:00"),120);
   assert.equal(seatingDuration(8,"20:00"),120);
-  for(const [time,duration] of [["20:15",105],["20:30",90],["20:45",75],["21:00",60]]) for(const party of [1,2,3,4,5,6,7,8]) assert.equal(seatingDuration(party,time),duration);
+  for(const [time,duration] of [["20:15",105],["20:30",90],["20:45",75],["21:00",60],["21:15",45]]) for(const party of [1,2,3,4,5,6,7,8]) assert.equal(seatingDuration(party,time),duration);
 });
 test("arrival times are regular and late arrival slots",()=>{
-  for(const t of ["17:00","17:30","18:00","18:30","19:00","19:30","20:00","20:15","20:30","20:45","21:00"])
+  for(const t of ["17:00","17:30","18:00","18:30","19:00","19:30","20:00","20:15","20:30","20:45","21:00","21:15"])
     assert.equal(isArrivalTime(t),true,t);
-  for(const t of ["16:30","17:15","20:10","21:15","21:30","22:00","bad"])
+  for(const t of ["16:30","17:15","20:10","21:30","22:00","bad"])
     assert.equal(isArrivalTime(t),false,t);
 });
 test("weekday calculation uses the supplied calendar date",()=>{
@@ -26,4 +26,12 @@ test("booking window allows today through 28 days ahead and rejects day 29",()=>
   assert.equal(isBeyondBookingWindow("2026-12-14","2026-11-15"),true);
   assert.equal(isBeyondBookingWindow("2026-11-14","2026-11-15"),true);
   assert.equal(isBeyondBookingWindow("not-a-date","2026-11-15"),true);
+});
+
+test("online dates start tomorrow and staff window stays unchanged",()=>{
+  assert.equal(isGuestBookingDateAllowed("2026-12-25","2026-12-25"),false);
+  assert.equal(isGuestBookingDateAllowed("2026-12-26","2026-12-25"),true);
+  assert.equal(isGuestBookingDateAllowed("2027-01-22","2026-12-25"),true);
+  assert.equal(isGuestBookingDateAllowed("2027-01-23","2026-12-25"),false);
+  assert.equal(isBeyondBookingWindow("2026-12-25","2026-12-25"),false);
 });
