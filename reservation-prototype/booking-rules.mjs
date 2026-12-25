@@ -1,12 +1,12 @@
 export function seatingDuration(party,time){
-  return ({"20:15":105,"20:30":90,"20:45":75,"21:00":60})[time] ?? 120;
+  return ({"20:15":105,"20:30":90,"20:45":75,"21:00":60,"21:15":45})[time] ?? 120;
 }
 export function weekdayForDate(date){
   return new Date(date+"T12:00:00Z").getUTCDay();
 }
 export function isArrivalTime(time){
   if(!/^([01]\d|2[0-3]):[0-5]\d$/.test(time||"")) return false;
-  return (time>="17:00"&&time<="20:00"&&Number(time.slice(3,5))%30===0)||["20:15","20:30","20:45","21:00"].includes(time);
+  return (time>="17:00"&&time<="20:00"&&Number(time.slice(3,5))%30===0)||["20:15","20:30","20:45","21:00","21:15"].includes(time);
 }
 
 export function isBeyondBookingWindow(date,today,maxDays=28){
@@ -15,4 +15,9 @@ export function isBeyondBookingWindow(date,today,maxDays=28){
   if(!Number.isFinite(target)||!Number.isFinite(start)) return true;
   const days=(target-start)/86400000;
   return days<0||days>maxDays;
+}
+
+// Online guest bookings start tomorrow; staff bookings are not restricted.
+export function isGuestBookingDateAllowed(date,today){
+  return date>today && !isBeyondBookingWindow(date,today,28);
 }
