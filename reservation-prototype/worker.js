@@ -1,6 +1,6 @@
 import { connect } from "cloudflare:sockets";
-import { chooseTables, overlaps } from "./allocation.mjs";
-import { seatingDuration, weekdayForDate, isArrivalTime, isGuestBookingDateAllowed } from "./booking-rules.mjs";
+import { chooseCombinedTables, overlaps } from "./allocation.mjs";
+import { seatingDuration, weekdayForDate, isArrivalTime, isGuestBookingDateAllowed, ONLINE_MAX_PARTY, STAFF_MAX_PARTY, validPartySize, largePartyMessage } from "./booking-rules.mjs";
 import { thaliRemaining, exceedsThaliLimit, isThaliArrivalRestricted, thaliCutoffMessage, THALI_CUTOFF_DATE, THALI_CUTOFF_TIME } from "./thali-rules.mjs";
 import { validateTableSelection } from "./staff-rules.mjs";
 
@@ -59,11 +59,18 @@ function sameOrigin(req){const origin=req.headers.get("origin");return !!origin&
 async function assignedBookings(db,date,endDate){
   const r=await db.prepare(`
     SELECT rt.table_id,r.reservation_date,r.start_time,r.end_date,r.end_time,r.status
-    FROM reservations r JOIN reservation_tables rt ON rt.reservation_id=r.id
+    FROM reservations r LEFT JOIN reservation_tables rt ON rt.reservation_id=r.id
     WHERE r.status IN ('requested','confirmed','seated')
       AND r.reservation_date <= ? AND r.end_date >= ?
   `).bind(endDate,date).all();
-  return r.results;
+  const unresolved=await db.prepare(`
+    SELECT NULL AS table_id,r.reservation_date,r.start_time,r.end_date,r.end_time,r.status
+    FROM reservations r LEFT JOIN reservation_tables rt ON rt.reservation_id=r.id
+    LEFT JOIN dining_tables dt ON dt.id=rt.table_id AND dt.is_active=1
+    WHERE r.status IN ('requested','confirmed','seated') AND r.reservation_date<=? AND r.end_date>=?
+    GROUP BY r.id HAVING COALESCE(SUM(dt.capacity),0)<r.party_size
+  `).bind(endDate,date).all();
+  return [...r.results,...unresolved.results];
 }
 function escapeHtml(value){
   return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -331,11 +338,11 @@ export default {
     const special_requests=String(body.special_requests||"").trim()||null;
     if(!guest_name||guest_name.length>100||phone.length<7||phone.length>40||
        (email&&(!/^\S+@\S+\.\S+$/.test(email)||email.length>254))||
-       !Number.isInteger(party)||party<1||party>8||
+       !validPartySize(party,STAFF_MAX_PARTY)||
        !Number.isInteger(thaliCount)||thaliCount<0||thaliCount>party||
        !validDate(date)||!validTime(time)||isPastArrival(date,time)||!isArrivalTime(time)||
        (special_requests&&special_requests.length>1000))
-      return json({error:"Provide valid guest details, date, arrival time and party size (1–8)."},400);
+      return json({error:"Provide valid guest details, date, arrival time and party size (1–36)."},400);
     const weekday=weekdayForDate(date);
     if(weekday===1)return json({error:"Purpose is closed on Mondays."},400);
     if(thaliCount>0&&weekday!==4)return json({error:"Thali reservations are available on Thursdays only."},400);
@@ -345,9 +352,9 @@ export default {
       return json({error:"Choose an available arrival time."},400);
     const all=await assignedBookings(env.DB,date,end.date);
     const tables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1 ORDER BY id").all();
-    const tableIds=chooseTables(tables.results,all,date,time,end.date,end.time,party);
+    const tableIds=body.manual_seating===true?[]:chooseCombinedTables(tables.results,all,date,time,end.date,end.time,party);
     if(isPrivateEventBlocked(date,time,end.date,end.time))return json({error:"The restaurant is reserved for a private event until 6:30 pm. Please choose 6:30 pm or later."},409);
-    if(!tableIds)return json({error:"No single table is available for that party size and time."},409);
+    if(!tableIds)return json({error:"Not enough available seats. If special seating has been arranged, select manual seating."},409);
     if(weekday===4&&thaliCount>0){
       const used=await env.DB.prepare("SELECT COALESCE(SUM(thali_count),0) AS used FROM reservations WHERE reservation_date=? AND substr(start_time,1,2)=? AND status IN ('requested','confirmed','seated')").bind(date,time.slice(0,2)).first();
       if(exceedsThaliLimit(used?.used||0,thaliCount))
@@ -401,9 +408,9 @@ export default {
     let body;try{body=await req.json()}catch{return json({error:"Invalid JSON."},400)}
     const party=Number(body.party_size),thali=Number(body.thali_count||0),date=body.reservation_date,time=body.start_time;
     const name=String(body.guest_name||"Walk-in").trim(),phone=String(body.phone||"").trim();
-    if(!validDate(date)||!validTime(time)||isPastArrival(date,time)||!Number.isInteger(party)||party<1||party>8||
+    if(!validDate(date)||!validTime(time)||isPastArrival(date,time)||!validPartySize(party,STAFF_MAX_PARTY)||
        !Number.isInteger(thali)||thali<0||thali>party||!isArrivalTime(time)||name.length>100||phone.length>40)
-      return json({error:"Provide a valid date, arrival time, party size (1–8) and Thali count."},400);
+      return json({error:"Provide a valid date, arrival time, party size (1–36) and Thali count."},400);
     const weekday=weekdayForDate(date);
     if(weekday===1)return json({error:"Purpose is closed on Mondays."},400);
     if(thali>0&&weekday!==4)return json({error:"Thali is available Thursdays only."},400);
@@ -411,9 +418,9 @@ export default {
     const duration=seatingDuration(party,time),end=addMinutes(date,time,duration);
     const all=await assignedBookings(env.DB,date,end.date);
     const tables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1 ORDER BY id").all();
-    const tableIds=chooseTables(tables.results,all,date,time,end.date,end.time,party);
+    const tableIds=body.manual_seating===true?[]:chooseCombinedTables(tables.results,all,date,time,end.date,end.time,party);
     if(isPrivateEventBlocked(date,time,end.date,end.time))return json({error:"The restaurant is reserved for a private event until 6:30 pm. Please choose 6:30 pm or later."},409);
-    if(!tableIds)return json({error:"No table combination is available for that time."},409);
+    if(!tableIds)return json({error:"Not enough available seats. If special seating has been arranged, select manual seating."},409);
     const id=crypto.randomUUID(),code=crypto.randomUUID().slice(0,8).toUpperCase();
     try{
       await env.DB.batch([
@@ -471,11 +478,12 @@ export default {
   if(url.pathname==="/api/availability" && req.method==="GET"){
     const date=url.searchParams.get("date"),party=Number(url.searchParams.get("party_size"));
     const thaliCount=Number(url.searchParams.get("thali_count")||0);
+    if(Number.isInteger(party)&&party>ONLINE_MAX_PARTY)return json({code:"LARGE_PARTY_CONTACT",error:largePartyMessage()},400);
     if(!Number.isInteger(thaliCount)||thaliCount<0||thaliCount>party)
       return json({error:"thali_count must be between 0 and party_size."},400);
     if(date===pvToday()) return json({code:"SAME_DAY_CONTACT",error:"For same-day reservations, please email info@purposepv.com or call +52 322 109 0525."},400);
-    if(!validDate(date)||!isGuestBookingDateAllowed(date,pvToday())||!Number.isInteger(party)||party<1||party>8)
-      return json({error:"Choose a date from tomorrow through the next 28 days and a party size from 1 to 8."},400);
+    if(!validDate(date)||!isGuestBookingDateAllowed(date,pvToday())||!validPartySize(party,ONLINE_MAX_PARTY))
+      return json({error:"Choose a date from tomorrow through the next 28 days and a party size from 1 to 6."},400);
     const weekday=new Date(date+"T12:00:00Z").getUTCDay();
     if(weekday===1) return json({date,party_size:party,available_times:[],message:"Closed Mondays."});
     const isThursday=weekday===4;
@@ -493,7 +501,7 @@ export default {
       if(end.date!==date || end.time>"22:00") continue;
       if(isPrivateEventBlocked(date,t,end.date,end.time)) continue;
       if(await env.DB.prepare("SELECT 1 FROM reservation_blocks WHERE reservation_date=? AND start_time<? AND end_time>? LIMIT 1").bind(date,end.time,t).first())continue;
-      if(!chooseTables(tables.results,all,date,t,end.date,end.time,party)) continue;
+      if(!chooseCombinedTables(tables.results,all,date,t,end.date,end.time,party)) continue;
       if(isThursday&&thaliCount>0){
         const hour=t.slice(0,2);
         const used=await env.DB.prepare("SELECT COALESCE(SUM(thali_count),0) AS used FROM reservations WHERE reservation_date=? AND substr(start_time,1,2)=? AND status IN ('requested','confirmed','seated')").bind(date,hour).first();
@@ -513,10 +521,11 @@ export default {
     const {guest_name,phone,email,party_size,reservation_date,start_time,language="en",special_requests=null,birthday=null}=body||{};
     if(reservation_date===pvToday()) return json({code:"SAME_DAY_CONTACT",error:language==="es"?"Para reservaciones el mismo día, escribe a info@purposepv.com o llama al +52 322 109 0525.":"For same-day reservations, please email info@purposepv.com or call +52 322 109 0525."},400);
     const party=Number(party_size),thaliCount=Number(body?.thali_count||0);
-    if(!guest_name?.trim()||guest_name.trim().length>100||!phone?.trim()||phone.trim().length>40||!email?.trim()||email.trim().length>254||!/^\S+@\S+\.\S+$/.test(email.trim())||!Number.isInteger(party)||party<1||party>8||
+    if(Number.isInteger(party)&&party>ONLINE_MAX_PARTY)return json({code:"LARGE_PARTY_CONTACT",error:largePartyMessage(language)},400);
+    if(!guest_name?.trim()||guest_name.trim().length>100||!phone?.trim()||phone.trim().length>40||!email?.trim()||email.trim().length>254||!/^\S+@\S+\.\S+$/.test(email.trim())||!validPartySize(party,ONLINE_MAX_PARTY)||
        !Number.isInteger(thaliCount)||thaliCount<0||thaliCount>party||
        !validDate(reservation_date)||!isGuestBookingDateAllowed(reservation_date,pvToday())||!validTime(start_time)||isPastArrival(reservation_date,start_time)||!validBirthday(birthday)||!["en","es"].includes(language)||String(special_requests||"").length>1000)
-      return json({error:"Please provide valid guest details and choose a date within the next 4 weeks, a valid time and a party size (1–8)."},400);
+      return json({error:"Please provide valid guest details and choose a date within the next 4 weeks, a valid time and a party size (1–6)."},400);
     if(isThaliArrivalRestricted(reservation_date,start_time,thaliCount)) return json({code:"THALI_CUTOFF",error:thaliCutoffMessage(language)},409);
     const normalizedPhone=phone.replace(/[^0-9]/g,"");
     const duplicate=await env.DB.prepare(`SELECT 1 AS found FROM reservations WHERE reservation_date=? AND start_time=? AND status IN ('requested','confirmed','seated') AND (lower(trim(email))=lower(trim(?)) OR (length(?)>=7 AND replace(replace(replace(replace(replace(replace(phone,' ',''),'-',''),'(',''),')',''),'+',''),'.','')=?)) LIMIT 1`).bind(reservation_date,start_time,email,normalizedPhone,normalizedPhone).first();
@@ -532,7 +541,7 @@ export default {
       return json({error:"Choose an available arrival time."},400);
     const tables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1 ORDER BY id").all();
     const all=await assignedBookings(env.DB,reservation_date,end.date);
-    const tableIds=chooseTables(tables.results,all,reservation_date,start_time,end.date,end.time,party);
+    const tableIds=chooseCombinedTables(tables.results,all,reservation_date,start_time,end.date,end.time,party);
     if(!tableIds) return json({error:"No table combination is available at that time. Please choose another time."},409);
     if(weekday===4&&thaliCount>0){
       const used=await env.DB.prepare("SELECT COALESCE(SUM(thali_count),0) AS used FROM reservations WHERE reservation_date=? AND substr(start_time,1,2)=? AND status IN ('requested','confirmed','seated')").bind(reservation_date,start_time.slice(0,2)).first();
@@ -549,6 +558,7 @@ export default {
       ]);
     }catch(e){
       if(String(e).includes("RESERVATION_BLOCKED"))return json({error:"Reservations are blocked during this period."},409);
+      if(String(e).includes("MANUAL_SEATING_CONFLICT")) return json({error:"This time is no longer available. Please choose another time."},409);
       if(String(e).includes("TABLE_TIME_CONFLICT")) return json({error:"That table was just booked. Please choose another time."},409);
       if(String(e).includes("THALI_HOURLY_LIMIT")) return json({error:"Only 20 Thali guests are available in this hour. Please choose another hour or reduce the Thali count."},409);
       return json({error:"Booking could not be saved. Please try again."},500);
@@ -607,7 +617,7 @@ export default {
     }else if((body.start_time!==undefined && body.start_time!==current.start_time)||(body.party_size!==undefined && body.party_size!==current.party_size)||(body.thali_count!==undefined && body.thali_count!==current.thali_count)){
       const time=body.start_time??current.start_time,date=current.reservation_date;
       const party=body.party_size??current.party_size,thali=body.thali_count??current.thali_count;
-      if(!Number.isInteger(party)||party<1||party>8||!Number.isInteger(thali)||thali<0||thali>party||(thali>0&&weekdayForDate(date)!==4))return json({error:"Invalid guest or Thali count."},400);
+      if(!validPartySize(party,STAFF_MAX_PARTY)||!Number.isInteger(thali)||thali<0||thali>party||(thali>0&&weekdayForDate(date)!==4))return json({error:"Invalid guest or Thali count."},400);
       if(!validTime(time)||!isArrivalTime(time)||isPastArrival(date,time))return json({error:"Choose a valid future arrival time."},400);
     if(isThaliArrivalRestricted(date,time,thali,current))return json({code:"THALI_CUTOFF",error:thaliCutoffMessage()},409);
       const used=await env.DB.prepare("SELECT COALESCE(SUM(thali_count),0) AS used FROM reservations WHERE id<>? AND reservation_date=? AND substr(start_time,1,2)=? AND status IN ('requested','confirmed','seated')").bind(id,date,time.slice(0,2)).first();
@@ -617,11 +627,13 @@ export default {
       if(end.date!==date||end.time>"22:00"||isPrivateEventBlocked(date,time,end.date,end.time))return json({error:"Choose an available arrival time."},409);
       const tables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1 ORDER BY id").all();
       const occupied=await env.DB.prepare(`SELECT rt.table_id,r.reservation_date,r.start_time,r.end_date,r.end_time,r.status FROM reservations r JOIN reservation_tables rt ON rt.reservation_id=r.id WHERE r.id<>? AND r.status IN ('requested','confirmed','seated') AND r.reservation_date<=? AND r.end_date>=?`).bind(id,end.date,date).all();
-      const chosen=chooseTables(tables.results,occupied.results,date,time,end.date,end.time,party);
+      const chosen=body.manual_seating===true?[]:chooseCombinedTables(tables.results,occupied.results,date,time,end.date,end.time,party);
       if(!chosen)return json({error:"No table available at the new time."},409);
       statements.push(env.DB.prepare("DELETE FROM reservation_tables WHERE reservation_id=?").bind(id));
       statements.push(env.DB.prepare("UPDATE reservations SET start_time=?,duration_minutes=?,end_date=?,end_time=?,party_size=?,thali_count=?,updated_at=CURRENT_TIMESTAMP WHERE id=?").bind(time,duration,end.date,end.time,party,thali,id));
       for(const tableId of chosen)statements.push(env.DB.prepare("INSERT INTO reservation_tables (reservation_id,table_id) VALUES (?,?)").bind(id,tableId));
+    }else if(body.manual_seating===true){
+      statements.push(env.DB.prepare("DELETE FROM reservation_tables WHERE reservation_id=?").bind(id));
     }else if(body.table_ids!==undefined){
       const activeTables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1").all();
       const validation=validateTableSelection(body.table_ids,activeTables.results,current.party_size);
