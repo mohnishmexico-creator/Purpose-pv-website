@@ -1,1 +1,1 @@
-2026-12-26: Verify deployed floor-plan guest form, party limits, staff controls and Thali restriction. No reservations or emails.
+2026-12-26: Verify live party limits and preserved policies; no bookings or emails. Correct script formatting.

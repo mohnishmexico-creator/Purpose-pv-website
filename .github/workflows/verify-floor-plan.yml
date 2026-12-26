@@ -29,7 +29,9 @@ jobs:
           const post=await fetch(base+"/api/reservations",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({reservation_date:today})});
           if(post.status!==400||(await post.json()).code!=="SAME_DAY_CONTACT")throw Error("Same-day POST not blocked");
           const date=new Date(Date.now()+7*86400000).toISOString().slice(0,10);
-          const partySelect=html.match(/<select id="party">([\s\S]*?)<\/select>/)?.[1]||"";\n          console.log("Guest select:",partySelect,"EN notice:",html.includes("For parties of 7 or more"),"ES notice:",html.includes("Para grupos de 7 personas o más"));\n          if(!html.includes("For parties of 7 or more")||!html.includes("Para grupos de 7 personas o más")||!partySelect.includes("<option>6</option>")||partySelect.includes("<option>7</option>"))throw Error("Online party limit notice not deployed");
+          const partySelect=html.match(/<select id="party">([\s\S]*?)<\/select>/)?.[1]||"";
+          console.log("Guest select:",partySelect,"EN notice:",html.includes("For parties of 7 or more"),"ES notice:",html.includes("Para grupos de 7 personas o más"));
+          if(!html.includes("For parties of 7 or more")||!html.includes("Para grupos de 7 personas o más")||!partySelect.includes("<option>6</option>")||partySelect.includes("<option>7</option>"))throw Error("Online party limit notice not deployed");
           const staffHtml=await (await fetch(base+"/staff")).text();
           if(!staffHtml.includes('max="36"')||!staffHtml.includes("Special seating arranged manually"))throw Error("Staff 36-person controls not deployed");
           for(const party of [7,8,36]){
