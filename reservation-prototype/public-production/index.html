@@ -41,8 +41,9 @@ footer{text-align:center;color:var(--muted);padding:16px;font-size:12px}
     <div><label id="alacarteLabel" for="alacarteCount" style="font-weight:700">À la carte</label><select id="alacarteCount"></select><small id="alacarteHelp">Number of guests ordering from the regular menu</small></div>
   </div>
   <small id="mealChoiceNote" style="display:block;margin-top:8px">The two counts must add up to your total party size. Thali availability is limited to 20 guests per hour.</small>
+  <p id="newYearThaliNotice" class="notice" hidden style="margin-top:10px"></p>
 </div>
-<div class="field"><label id="timeLabel">Arrival time</label><select id="time"><option value="17:00">5:00 pm</option><option value="17:30">5:30 pm</option><option value="18:00">6:00 pm</option><option value="18:30">6:30 pm</option><option value="19:00">7:00 pm</option><option value="19:30">7:30 pm</option><option value="20:00">8:00 pm</option><option value="20:15">8:15 pm</option><option value="20:30">8:30 pm</option><option value="20:45">8:45 pm</option><option value="21:00">9:00 pm</option><option value="21:15">9:15 pm</option></select></div>
+<div class="field"><label id="timeLabel">Arrival time</label><select id="time" required><option value="17:00">5:00 pm</option><option value="17:30">5:30 pm</option><option value="18:00">6:00 pm</option><option value="18:30">6:30 pm</option><option value="19:00">7:00 pm</option><option value="19:30">7:30 pm</option><option value="20:00">8:00 pm</option><option value="20:15">8:15 pm</option><option value="20:30">8:30 pm</option><option value="20:45">8:45 pm</option><option value="21:00">9:00 pm</option><option value="21:15">9:15 pm</option></select></div>
 <div class="field"><label id="nameLabel">Name</label><input id="name" required placeholder="Your name"></div>
 <div class="field"><label id="phoneLabel">Phone / WhatsApp</label><input id="phone" required placeholder="+52 ..."></div>
 <div class="field"><label id="emailLabel">Email address</label><input id="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
@@ -69,15 +70,17 @@ function updateThaliField(){
  const options=n=>Array.from({length:p+1},(_,i)=>'<option value="'+i+'">'+i+'</option>').join('');
  thali.innerHTML=options(p);ala.innerHTML=options(p);
  thali.value=String(oldThali);ala.value=String(p-oldThali);
- thali.onchange=()=>{ala.value=String(p-Number(thali.value));};
- ala.onchange=()=>{thali.value=String(p-Number(ala.value));};
+ thali.onchange=()=>{ala.value=String(p-Number(thali.value));updatePastSlots();};
+ ala.onchange=()=>{thali.value=String(p-Number(ala.value));updatePastSlots();};
+ updatePastSlots();
 }
 function pvClock(){const p=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Mexico_City',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());const v=Object.fromEntries(p.map(x=>[x.type,x.value]));return {date:v.year+'-'+v.month+'-'+v.day,time:v.hour+':'+v.minute}}
-function updatePastSlots(){const now=pvClock(),dateField=document.getElementById('date');dateField.min=pvDateOffset(1);dateField.max=pvDateOffset(28);const date=dateField.value,select=document.getElementById('time');Array.from(select.options).forEach(o=>{if(o.value)o.disabled=!!date&&date<=now.date});if(select.selectedOptions[0]?.disabled){const next=Array.from(select.options).find(o=>o.value&&!o.disabled);if(next)select.value=next.value}}
+function updateNewYearThaliNotice(){const el=document.getElementById('newYearThaliNotice');el.hidden=document.getElementById('date').value!=='2026-12-31';el.textContent=lang==='es'?'31 de diciembre: Thali de 5 a 7 pm únicamente. Última llegada para Thali: 6:30 pm. A la carta: horario habitual.':'December 31: Thali from 5 to 7 pm only. Last Thali arrival: 6:30 pm. À la carte: regular hours.';}
+function updatePastSlots(){const now=pvClock(),dateField=document.getElementById('date');dateField.min=pvDateOffset(1);dateField.max=pvDateOffset(28);const date=dateField.value,select=document.getElementById('time');const cutoff=date==='2026-12-31'&&Number(document.getElementById('thaliCount').value||0)>0;Array.from(select.options).forEach(o=>{if(o.value)o.disabled=(!!date&&date<=now.date)||(cutoff&&o.value>='19:00')});if(select.selectedOptions[0]?.disabled){if(cutoff&&select.value>='19:00'){select.selectedIndex=-1}else{const next=Array.from(select.options).find(o=>o.value&&!o.disabled);if(next)select.value=next.value}}updateNewYearThaliNotice()}
 document.getElementById('date').addEventListener('change',()=>{updateThaliField();updatePastSlots()});
 window.addEventListener('focus',updatePastSlots);
 document.getElementById('party').addEventListener('change',updateThaliField);
-function setLang(l){lang=l;document.documentElement.lang=l;document.getElementById('enBtn').classList.toggle('active',l==='en');document.getElementById('esBtn').classList.toggle('active',l==='es');document.getElementById('guestTab').textContent=t('guest');document.getElementById('guestTitle').textContent=t('book');document.getElementById('guestSub').textContent=t('sub');document.getElementById('kitchenNotice').textContent=t('notice');document.getElementById('sameDayNote').textContent=t('sameDay');['date','party','time','name','phone','email','birthday','requests'].forEach(k=>document.getElementById(k+'Label').textContent=t(k));document.getElementById('bookBtn').textContent=t('submit');document.getElementById('duration').textContent=t('duration');document.getElementById('thaliTitle').textContent=t('thaliTitle');document.getElementById('thaliLabel').textContent=t('thaliLabel');document.getElementById('thaliHelp').textContent=t('thaliHelp');document.getElementById('alacarteLabel').textContent=t('alacarteLabel');document.getElementById('alacarteHelp').textContent=t('alacarteHelp');document.getElementById('mealChoiceNote').textContent=t('mealNote');}
+function setLang(l){lang=l;document.documentElement.lang=l;document.getElementById('enBtn').classList.toggle('active',l==='en');document.getElementById('esBtn').classList.toggle('active',l==='es');document.getElementById('guestTab').textContent=t('guest');document.getElementById('guestTitle').textContent=t('book');document.getElementById('guestSub').textContent=t('sub');document.getElementById('kitchenNotice').textContent=t('notice');document.getElementById('sameDayNote').textContent=t('sameDay');['date','party','time','name','phone','email','birthday','requests'].forEach(k=>document.getElementById(k+'Label').textContent=t(k));document.getElementById('bookBtn').textContent=t('submit');document.getElementById('duration').textContent=t('duration');document.getElementById('thaliTitle').textContent=t('thaliTitle');document.getElementById('thaliLabel').textContent=t('thaliLabel');document.getElementById('thaliHelp').textContent=t('thaliHelp');document.getElementById('alacarteLabel').textContent=t('alacarteLabel');document.getElementById('alacarteHelp').textContent=t('alacarteHelp');document.getElementById('mealChoiceNote').textContent=t('mealNote');updateNewYearThaliNotice();}
 window.addEventListener('message',event=>{if(!['https://purposepv.com','https://www.purposepv.com'].includes(event.origin))return;const data=event.data;if(data&&data.type==='purpose-set-language'&&['en','es'].includes(data.lang))setLang(data.lang)});
 document.getElementById('bookingForm').addEventListener('submit',async e=>{
  e.preventDefault();
@@ -88,6 +91,7 @@ document.getElementById('bookingForm').addEventListener('submit',async e=>{
  if(d&&d<=pvToday()){alert(t('sameDay')+' info@purposepv.com / +52 322 109 0525');return}
  if(!d||!n||!ph||!email||!document.getElementById('email').checkValidity()){alert(t('invalid'));return}
  if(thaliCount>0&&new Date(d+'T12:00:00').getDay()!==4){alert('Thali is available Thursdays only.');return}
+ if(d==='2026-12-31'&&thaliCount>0&&tm>='19:00'){alert(lang==='es'?'Elige una llegada antes de las 7 pm para Thali.':'Choose an arrival before 7 pm for Thali.');return}
  if(btn.disabled)return;
  let booked=false;
  btn.disabled=true;btn.textContent=lang==='es'?'Enviando…':'Submitting…';

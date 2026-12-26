@@ -56,4 +56,14 @@ jobs:
           const date=new Date(Date.now()+7*86400000).toISOString().slice(0,10);
           const a=await fetch(base+"/api/availability?date="+date+"&party_size=2");
           if(!a.ok||!Array.isArray((await a.json()).available_times))throw Error("Future availability failed");
+          if(today>="2026-12-03"&&today<"2026-12-31"){
+            const date="2026-12-31";
+            for(const thali of [0,1,2]){
+              const r=await fetch(base+"/api/availability?date="+date+"&party_size=2&thali_count="+thali);
+              const d=await r.json();
+              if(!r.ok||d.thali_service_end!=="19:00"||!Array.isArray(d.available_times))throw Error("Dec 31 availability not deployed");
+              if(thali>0&&(d.available_times.some(t=>t>="19:00")||Object.keys(d.thali_remaining||{}).some(h=>h>="19")))throw Error("Late Thali availability is not blocked");
+              console.log("PASS Dec 31 availability, Thali guests="+thali+", available times="+d.available_times.join(","));
+            }
+          }
           NODE

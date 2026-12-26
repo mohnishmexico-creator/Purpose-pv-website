@@ -1,7 +1,7 @@
 import { connect } from "cloudflare:sockets";
 import { chooseTables, overlaps } from "./allocation.mjs";
 import { seatingDuration, weekdayForDate, isArrivalTime, isGuestBookingDateAllowed } from "./booking-rules.mjs";
-import { thaliRemaining, exceedsThaliLimit } from "./thali-rules.mjs";
+import { thaliRemaining, exceedsThaliLimit, isThaliArrivalRestricted, thaliCutoffMessage, THALI_CUTOFF_DATE, THALI_CUTOFF_TIME } from "./thali-rules.mjs";
 import { validateTableSelection } from "./staff-rules.mjs";
 
 /** Purpose PV reservation API prototype. Test-only. */
@@ -339,6 +339,7 @@ export default {
     const weekday=weekdayForDate(date);
     if(weekday===1)return json({error:"Purpose is closed on Mondays."},400);
     if(thaliCount>0&&weekday!==4)return json({error:"Thali reservations are available on Thursdays only."},400);
+    if(isThaliArrivalRestricted(date,time,thaliCount))return json({code:"THALI_CUTOFF",error:thaliCutoffMessage(language)},409);
     const duration=seatingDuration(party,time),end=addMinutes(date,time,duration);
     if(end.date!==date||end.time>"22:00")
       return json({error:"Choose an available arrival time."},400);
@@ -406,6 +407,7 @@ export default {
     const weekday=weekdayForDate(date);
     if(weekday===1)return json({error:"Purpose is closed on Mondays."},400);
     if(thali>0&&weekday!==4)return json({error:"Thali is available Thursdays only."},400);
+    if(isThaliArrivalRestricted(date,time,thali))return json({code:"THALI_CUTOFF",error:thaliCutoffMessage()},409);
     const duration=seatingDuration(party,time),end=addMinutes(date,time,duration);
     const all=await assignedBookings(env.DB,date,end.date);
     const tables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1 ORDER BY id").all();
@@ -485,6 +487,7 @@ export default {
     const available_times=[];
     const thali_remaining={};
     for(const t of times){
+    if(isThaliArrivalRestricted(date,t,thaliCount)) continue;
       if(date===now.date&&t<=now.time) continue;
       const duration=seatingDuration(party,t),end=addMinutes(date,t,duration);
       if(end.date!==date || end.time>"22:00") continue;
@@ -502,6 +505,7 @@ export default {
     }
     return json({date,party_size:party,thali_count:thaliCount,available_times,
       thali_hourly_limit:isThursday?20:null,thali_remaining,kitchen_last_order:"21:30",
+    thali_service_end:date===THALI_CUTOFF_DATE?THALI_CUTOFF_TIME:null,
       note:"120-minute seating for arrivals through 8:00 pm; shorter seatings thereafter. Last arrival is 9:15 pm; last kitchen order is at 9:30 pm."});
   }
   if(url.pathname==="/api/reservations" && req.method==="POST"){
@@ -513,6 +517,7 @@ export default {
        !Number.isInteger(thaliCount)||thaliCount<0||thaliCount>party||
        !validDate(reservation_date)||!isGuestBookingDateAllowed(reservation_date,pvToday())||!validTime(start_time)||isPastArrival(reservation_date,start_time)||!validBirthday(birthday)||!["en","es"].includes(language)||String(special_requests||"").length>1000)
       return json({error:"Please provide valid guest details and choose a date within the next 4 weeks, a valid time and a party size (1–8)."},400);
+    if(isThaliArrivalRestricted(reservation_date,start_time,thaliCount)) return json({code:"THALI_CUTOFF",error:thaliCutoffMessage(language)},409);
     const normalizedPhone=phone.replace(/[^0-9]/g,"");
     const duplicate=await env.DB.prepare(`SELECT 1 AS found FROM reservations WHERE reservation_date=? AND start_time=? AND status IN ('requested','confirmed','seated') AND (lower(trim(email))=lower(trim(?)) OR (length(?)>=7 AND replace(replace(replace(replace(replace(replace(phone,' ',''),'-',''),'(',''),')',''),'+',''),'.','')=?)) LIMIT 1`).bind(reservation_date,start_time,email,normalizedPhone,normalizedPhone).first();
     if(duplicate)return json({code:"POSSIBLE_DUPLICATE",error:language==="es"?"Es posible que ya tengas una reservación. Revisa tu correo no deseado o contacta a Purpose para confirmar o reservar otra mesa.":"You may already have a reservation. Check your spam folder or contact Purpose to confirm or book another table."},409);
@@ -604,6 +609,7 @@ export default {
       const party=body.party_size??current.party_size,thali=body.thali_count??current.thali_count;
       if(!Number.isInteger(party)||party<1||party>8||!Number.isInteger(thali)||thali<0||thali>party||(thali>0&&weekdayForDate(date)!==4))return json({error:"Invalid guest or Thali count."},400);
       if(!validTime(time)||!isArrivalTime(time)||isPastArrival(date,time))return json({error:"Choose a valid future arrival time."},400);
+    if(isThaliArrivalRestricted(date,time,thali,current))return json({code:"THALI_CUTOFF",error:thaliCutoffMessage()},409);
       const used=await env.DB.prepare("SELECT COALESCE(SUM(thali_count),0) AS used FROM reservations WHERE id<>? AND reservation_date=? AND substr(start_time,1,2)=? AND status IN ('requested','confirmed','seated')").bind(id,date,time.slice(0,2)).first();
       if(exceedsThaliLimit(used?.used||0,thali))return json({error:"Thali hourly limit exceeded."},409);
 
