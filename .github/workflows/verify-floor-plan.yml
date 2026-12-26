@@ -1,0 +1,55 @@
+name: Verify live floor plan and party limits
+on:
+  push:
+    branches: [reservation-deliverability-fix]
+    paths: [reservation-prototype/floor-verification.trigger]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Verify live endpoints without bookings or emails
+        run: |
+          node --input-type=module <<'NODE'
+          const base="https://purpose-reservations-test.mohnishmexico.workers.dev";
+          const staff=await fetch(base+"/staff");
+          if(!staff.ok||!(await staff.text()).includes("Reservation blocks"))throw Error("Staff controls not deployed");
+          const blocks=await fetch(base+"/api/admin/blocks");
+          if(blocks.status!==401)throw Error("Block endpoint authentication failed");
+          const today=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Mexico_City",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+          const form=await fetch(base+"/?floor-verification="+Date.now(),{cache:"no-store"});
+          const html=await form.text();
+          if(!form.ok||!html.includes('value="21:15"')||!html.includes("For same-day reservations"))throw Error("Guest policy not deployed");
+          const todayResponse=await fetch(base+"/api/availability?date="+today+"&party_size=2");
+          if(todayResponse.status!==400||(await todayResponse.json()).code!=="SAME_DAY_CONTACT")throw Error("Same-day availability not blocked");
+          const post=await fetch(base+"/api/reservations",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({reservation_date:today})});
+          if(post.status!==400||(await post.json()).code!=="SAME_DAY_CONTACT")throw Error("Same-day POST not blocked");
+          const date=new Date(Date.now()+7*86400000).toISOString().slice(0,10);
+          const partySelect=html.match(/<select id="party">([\s\S]*?)<\/select>/)?.[1]||"";\n          console.log("Guest select:",partySelect,"EN notice:",html.includes("For parties of 7 or more"),"ES notice:",html.includes("Para grupos de 7 personas o más"));\n          if(!html.includes("For parties of 7 or more")||!html.includes("Para grupos de 7 personas o más")||!partySelect.includes("<option>6</option>")||partySelect.includes("<option>7</option>"))throw Error("Online party limit notice not deployed");
+          const staffHtml=await (await fetch(base+"/staff")).text();
+          if(!staffHtml.includes('max="36"')||!staffHtml.includes("Special seating arranged manually"))throw Error("Staff 36-person controls not deployed");
+          for(const party of [7,8,36]){
+            const a=await fetch(base+"/api/availability?date="+date+"&party_size="+party);
+            if(a.status!==400||(await a.json()).code!=="LARGE_PARTY_CONTACT")throw Error("Online party limit not enforced");
+            const p=await fetch(base+"/api/reservations",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({reservation_date:date,party_size:party})});
+            if(p.status!==400||(await p.json()).code!=="LARGE_PARTY_CONTACT")throw Error("Online POST limit not enforced");
+          }
+          const six=await fetch(base+"/api/availability?date="+date+"&party_size=6");
+          if(!six.ok||!Array.isArray((await six.json()).available_times))throw Error("6-person availability failed");
+          const a=await fetch(base+"/api/availability?date="+date+"&party_size=2");
+          if(!a.ok||!Array.isArray((await a.json()).available_times))throw Error("Future availability failed");
+          if(today>="2026-12-03"&&today<"2026-12-31"){
+            const date="2026-12-31";
+            for(const thali of [0,1,2]){
+              const r=await fetch(base+"/api/availability?date="+date+"&party_size=2&thali_count="+thali);
+              const d=await r.json();
+              if(!r.ok||d.thali_service_end!=="19:00"||!Array.isArray(d.available_times))throw Error("Dec 31 availability not deployed");
+              if(thali>0&&(d.available_times.some(t=>t>="19:00")||Object.keys(d.thali_remaining||{}).some(h=>h>="19")))throw Error("Late Thali availability is not blocked");
+              console.log("PASS Dec 31 availability, Thali guests="+thali+", available times="+d.available_times.join(","));
+            }
+          }
+          NODE
