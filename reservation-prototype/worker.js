@@ -81,43 +81,49 @@ function confirmationEmail(r){
   const name=escapeHtml(r.guest_name),code=escapeHtml(r.confirmation_code);
   const thali=Number(r.thali_count||0),ala=Number(r.party_size)-thali;
   const label=(en,spanish)=>es?spanish:en;
-  const greeting=es?"Hola":"Hello";
+  const greeting=es?"Hola":"Dear";
   const intro=es
-    ?"Tu reservación en Purpose Indian Kitchen está confirmada."
-    :"Your reservation at Purpose Indian Kitchen is confirmed.";
+    ?"Gracias por elegir Purpose. Nos alegra tener la oportunidad de recibirte en nuestra mesa."
+    :"Thank you for choosing Purpose. We are delighted to have the opportunity to welcome you to our table.";
+  const anticipation=es
+    ?"Una experiencia gastronómica memorable merece ilusión, una preparación minuciosa y una gran atención al detalle. Nos encantará compartir contigo la riqueza y diversidad de la herencia culinaria de la India."
+    :"A memorable dining experience deserves anticipation, thoughtful preparation and great attention to detail. We look forward to sharing the richness and diversity of India’s culinary heritage with you.";
   const details=es?[
     ["Código de confirmación",code],["Fecha",date],["Hora de llegada",time],["Personas",String(r.party_size)]
   ]:[
     ["Confirmation code",code],["Date",date],["Arrival",time],["Guests",String(r.party_size)]
   ];
   const rows=details.map(([k,v],i)=>`<tr><td style="padding:10px 12px;border-bottom:1px solid #eee8df;color:#625b53;font-size:14px;">${k}</td><td style="padding:10px 12px;border-bottom:1px solid #eee8df;text-align:right;color:#26221e;font-size:14px;font-weight:600;word-break:break-word;">${v}</td></tr>`).join("");
-  const closing=es?"¡Te esperamos!":"We look forward to welcoming you.";
-  const kitchen=es?"Última orden de cocina a las 9:30 pm.":"Last kitchen order is at 9:30 pm.";
+  const closing=es?"Esperamos que disfrutes nuestros platillos tanto como nosotros disfrutamos prepararlos para ti.":"We hope you find as much joy in enjoying our food as we do in preparing it for you.";
+  const kitchen=es?"Nuestra cocina recibe las últimas órdenes a las 9:30 pm.":"Our kitchen accepts its final orders at 9:30 pm.";
   const address="Roma 193, Versalles, Puerto Vallarta";
-  const contact="WhatsApp: +52 322 109 0525";
+  const contact='<a href="https://purposepv.com" style="color:#625b53;">purposepv.com</a>';
   const content=`<!doctype html><html><body style="margin:0;padding:24px 12px;background:#f6f2eb;font-family:Arial,Helvetica,sans-serif;color:#26221e;">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;margin:0 auto;background:#fff;border:1px solid #e8dfd3;border-radius:8px;">
       <tr><td style="padding:28px 24px 20px;text-align:center;background:#29241f;border-radius:8px 8px 0 0;">
         <div style="font-size:11px;letter-spacing:3px;color:#d8bd8a;font-weight:700;">PURPOSE PV</div>
         <div style="font-size:23px;line-height:1.3;color:#fff;margin-top:8px;font-weight:600;">Purpose Indian Kitchen</div>
-        <div style="font-size:13px;color:#e7ddd0;margin-top:6px;">${label("Reservation confirmation","Confirmación de reservación")}</div>
+        <div style="font-size:13px;color:#e7ddd0;margin-top:6px;">${label("Your reservation is confirmed","Tu reservación está confirmada")}</div>
       </td></tr>
       <tr><td style="padding:26px 24px 8px;font-size:15px;line-height:1.6;">
         <p style="margin:0 0 10px;">${greeting} ${name},</p>
-        <p style="margin:0 0 18px;">${intro}</p>
+        <p style="margin:0 0 10px;">${intro}</p>
+        <p style="margin:0 0 18px;">${anticipation}</p>
+        <p style="margin:0 0 8px;font-weight:600;">${label("Your reservation details","Detalles de tu reservación")}</p>
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid #eee8df;border-radius:6px;border-collapse:separate;">
           ${rows}
         </table>
         <p style="margin:18px 0 6px;font-size:14px;line-height:1.6;"><strong>${label("Thali","Thali")}:</strong> ${thali} &nbsp;·&nbsp; <strong>${label("À la carte","A la carta")}:</strong> ${ala}</p>
-        <p style="margin:14px 0 0;font-size:13px;line-height:1.6;color:#625b53;">${kitchen}</p>
         <div style="margin:18px 0 0;padding:14px;background:#faf8f4;border:1px solid #eee8df;border-radius:6px;font-size:13px;line-height:1.6;color:#625b53;">
-          <strong>${label("Before Your Visit","Antes de su visita")}</strong>
-          <p style="margin:8px 0 0;">${label("Our dining space is limited and does not have stroller parking, high chairs, baby-changing facilities or luggage storage.","Nuestro espacio es limitado y no cuenta con área para carriolas, sillas altas para bebés, cambiadores de pañales ni servicio de resguardo de equipaje.")}</p>
-          <p style="margin:8px 0 0;">${label("Pets are not permitted. Guide dogs and service animals assisting persons with disabilities are welcome in accordance with applicable law.","No se permite el acceso con mascotas. Los perros guía y animales de servicio que asisten a personas con discapacidad son bienvenidos conforme a la legislación aplicable.")}</p>
-          <p style="margin:8px 0 0;">${label("Same-day reservations are not available. Please reserve in advance online.","No aceptamos reservaciones para el mismo día. Por favor, reserva en línea con anticipación.")}</p>
+          <strong>${label("A few notes before your visit","Algunas recomendaciones antes de tu visita")}</strong>
+          <p style="margin:8px 0 0;">${kitchen}</p>
+          <p style="margin:8px 0 0;">${label("To ensure your comfort, please note that our intimate dining space does not offer stroller parking, high chairs, baby-changing facilities or luggage storage.","Para tu comodidad, ten en cuenta que nuestro acogedor espacio no cuenta con área para carriolas, sillas altas para bebés, cambiadores de pañales ni servicio de resguardo de equipaje.")}</p>
+          <p style="margin:8px 0 0;">${label("While we are unable to accommodate pets, guide dogs and service animals are welcome in accordance with applicable law.","Aunque no podemos recibir mascotas, los perros guía y animales de servicio son bienvenidos conforme a la legislación aplicable.")}</p>
+          <p style="margin:8px 0 0;">${label("We kindly ask that any additional reservations be arranged in advance through our website.","Te agradecemos que cualquier reservación adicional se realice con anticipación a través de nuestro sitio web.")}</p>
         </div>
-        <p style="margin:16px 0 0;font-size:14px;line-height:1.7;">${address}<br>${contact}</p>
-        <p style="margin:22px 0 0;font-size:15px;line-height:1.6;">${closing}<br><strong>Purpose PV</strong></p>
+        <p style="margin:22px 0 0;font-size:15px;line-height:1.6;">${closing}</p>
+        <p style="margin:16px 0 0;font-size:15px;line-height:1.6;">${label("With warmth,","Con cariño,")}<br><strong>${label("All of us at Purpose","Todo el equipo de Purpose")}</strong></p>
+        <p style="margin:16px 0 18px;font-size:14px;line-height:1.7;">${address}<br>${contact}</p>
       </td></tr>
       <tr><td style="padding:16px 24px;text-align:center;background:#faf8f4;border-top:1px solid #eee8df;border-radius:0 0 8px 8px;font-size:11px;color:#81786e;">${label("Thank you for choosing Purpose.","Gracias por elegir Purpose.")}</td></tr>
     </table>
