@@ -114,7 +114,7 @@ function confirmationEmail(r){
           <strong>${label("Before Your Visit","Antes de su visita")}</strong>
           <p style="margin:8px 0 0;">${label("Our dining space is limited and does not have stroller parking, high chairs, baby-changing facilities or luggage storage.","Nuestro espacio es limitado y no cuenta con área para carriolas, sillas altas para bebés, cambiadores de pañales ni servicio de resguardo de equipaje.")}</p>
           <p style="margin:8px 0 0;">${label("Pets are not permitted. Guide dogs and service animals assisting persons with disabilities are welcome in accordance with applicable law.","No se permite el acceso con mascotas. Los perros guía y animales de servicio que asisten a personas con discapacidad son bienvenidos conforme a la legislación aplicable.")}</p>
-          <p style="margin:8px 0 0;">${label("For same-day reservations, please email or call us:","Para reservaciones el mismo día, escríbenos o llámanos:")} <a href="mailto:info@purposepv.com">info@purposepv.com</a> · <a href="tel:+523221090525">+52 322 109 0525</a></p>
+          <p style="margin:8px 0 0;">${label("Same-day reservations are not available. Please reserve in advance online.","No aceptamos reservaciones para el mismo día. Por favor, reserva en línea con anticipación.")}</p>
         </div>
         <p style="margin:16px 0 0;font-size:14px;line-height:1.7;">${address}<br>${contact}</p>
         <p style="margin:22px 0 0;font-size:15px;line-height:1.6;">${closing}<br><strong>Purpose PV</strong></p>
@@ -488,7 +488,7 @@ export default {
     if(Number.isInteger(party)&&party>ONLINE_MAX_PARTY)return json({code:"LARGE_PARTY_CONTACT",error:largePartyMessage()},400);
     if(!Number.isInteger(thaliCount)||thaliCount<0||thaliCount>party)
       return json({error:"thali_count must be between 0 and party_size."},400);
-    if(date===pvToday()) return json({code:"SAME_DAY_CONTACT",error:"For same-day reservations, please email info@purposepv.com or call +52 322 109 0525."},400);
+    if(date===pvToday()) return json({code:"SAME_DAY_CONTACT",error:"Same-day reservations are not available. Please reserve in advance online."},400);
     if(!validDate(date)||!isGuestBookingDateAllowed(date,pvToday())||!validPartySize(party,ONLINE_MAX_PARTY))
       return json({error:"Choose a date from tomorrow through the next 28 days and a party size from 1 to 6."},400);
     const weekday=new Date(date+"T12:00:00Z").getUTCDay();
@@ -526,7 +526,7 @@ export default {
   if(url.pathname==="/api/reservations" && req.method==="POST"){
     let body;try{body=await req.json();}catch{return json({error:"Invalid JSON."},400);}
     const {guest_name,phone,email,party_size,reservation_date,start_time,language="en",special_requests=null,birthday=null}=body||{};
-    if(reservation_date===pvToday()) return json({code:"SAME_DAY_CONTACT",error:language==="es"?"Para reservaciones el mismo día, escribe a info@purposepv.com o llama al +52 322 109 0525.":"For same-day reservations, please email info@purposepv.com or call +52 322 109 0525."},400);
+    if(reservation_date===pvToday()) return json({code:"SAME_DAY_CONTACT",error:language==="es"?"No aceptamos reservaciones para el mismo día. Por favor, reserva en línea con anticipación.":"Same-day reservations are not available. Please reserve in advance online."},400);
     const party=Number(party_size),thaliCount=Number(body?.thali_count||0);
     if(Number.isInteger(party)&&party>ONLINE_MAX_PARTY)return json({code:"LARGE_PARTY_CONTACT",error:largePartyMessage(language)},400);
     if(!guest_name?.trim()||guest_name.trim().length>100||!phone?.trim()||phone.trim().length>40||!email?.trim()||email.trim().length>254||!/^\S+@\S+\.\S+$/.test(email.trim())||!validPartySize(party,ONLINE_MAX_PARTY)||

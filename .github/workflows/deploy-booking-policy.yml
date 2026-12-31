@@ -36,6 +36,7 @@ jobs:
           npx --yes wrangler@4 d1 time-travel info purpose-reservations-production-db --config wrangler.production.toml
           npx --yes wrangler@4 d1 execute purpose-reservations-production-db --remote --config wrangler.production.toml --command "SELECT COUNT(*) AS reservations FROM reservations; SELECT COUNT(*) AS tables FROM dining_tables;"
       - name: Apply Thali seating safeguards (preserves reservations)
+        if: ${{ !contains(github.event.head_commit.message, '[copy-only]') }}
         run: npx --yes wrangler@4 d1 execute purpose-reservations-production-db --remote --config wrangler.production.toml --file migrations/0009_thali_seatings.sql
       - name: Deploy to existing production Worker
         run: npx --yes wrangler@4 deploy --config wrangler.production.toml
@@ -50,7 +51,7 @@ jobs:
           const today=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Mexico_City",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
           const form=await fetch(base+"/");
           const html=await form.text();
-          if(!form.ok||!html.includes('value="21:15"')||!html.includes("For same-day reservations"))throw Error("Guest policy not deployed");
+          if(!form.ok||!html.includes('value="21:15"')||!html.includes("Same-day reservations are not available.")||!html.includes("No aceptamos reservaciones para el mismo día."))throw Error("Guest policy not deployed");
           const todayResponse=await fetch(base+"/api/availability?date="+today+"&party_size=2");
           if(todayResponse.status!==400||(await todayResponse.json()).code!=="SAME_DAY_CONTACT")throw Error("Same-day availability not blocked");
           const post=await fetch(base+"/api/reservations",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({reservation_date:today})});

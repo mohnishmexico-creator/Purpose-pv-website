@@ -26,5 +26,5 @@ export const ONLINE_MAX_PARTY=6;
 export const STAFF_MAX_PARTY=36;
 export function validPartySize(party,max){return Number.isInteger(party)&&party>=1&&party<=max;}
 export function largePartyMessage(language="en"){
-  return language==="es"?"Para grupos de 7 personas o más, por favor llámanos con anticipación al +52 322 109 0525. Con gusto te ayudaremos a organizar tu visita.":"For parties of 7 or more, please call us in advance at +52 322 109 0525. We’ll be happy to help arrange your visit.";
+  return language==="es"?"La atención telefónica está reservada exclusivamente para grupos de 7 personas o más. Por favor, llámanos con anticipación al +52 322 109 0525.":"Telephone inquiries are reserved exclusively for parties of 7 or more. Please call in advance at +52 322 109 0525.";
 }
