@@ -41,4 +41,10 @@
   <url><loc>https://purposepv.com/es/prensa/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://purposepv.com/rooms-of-requirements/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://purposepv.com/es/salas-de-los-menesteres/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://purposepv.com/menu-vegetarian</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://purposepv.com/menu-vegan</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://purposepv.com/menu-gluten-free</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://purposepv.com/menu-vegetarian-es</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://purposepv.com/menu-vegan-es</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://purposepv.com/menu-gluten-free-es</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
