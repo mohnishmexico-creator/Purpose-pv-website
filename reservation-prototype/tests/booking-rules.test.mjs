@@ -8,10 +8,10 @@ test("seating duration follows arrival time",()=>{
   assert.equal(seatingDuration(8,"20:00"),120);
   for(const [time,duration] of [["20:15",105],["20:30",90],["20:45",75],["21:00",60],["21:15",45]]) for(const party of [1,2,3,4,5,6,7,8]) assert.equal(seatingDuration(party,time),duration);
 });
-test("arrival times are regular and late arrival slots",()=>{
-  for(const t of ["17:00","17:30","18:00","18:30","19:00","19:30","20:00","20:15","20:30","20:45","21:00","21:15"])
+test("only two arrival times are accepted",()=>{
+  for(const t of ["17:00","19:30"])
     assert.equal(isArrivalTime(t),true,t);
-  for(const t of ["16:30","17:15","20:10","21:30","22:00","bad"])
+  for(const t of ["16:30","17:15","17:30","18:00","18:30","19:00","20:00","20:10","20:15","20:30","20:45","21:00","21:15","21:30","22:00","bad"])
     assert.equal(isArrivalTime(t),false,t);
 });
 test("weekday calculation uses the supplied calendar date",()=>{

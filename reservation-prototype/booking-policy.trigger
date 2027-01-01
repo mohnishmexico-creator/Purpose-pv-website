@@ -1,1 +1,1 @@
-Owner-requested pause: enforce no-cache pause notice at Worker route, verify API first; no database migration.
+2027-01-01: daily thali experience, no separate cap, two seatings, retain booking pause and next-day cutoff.

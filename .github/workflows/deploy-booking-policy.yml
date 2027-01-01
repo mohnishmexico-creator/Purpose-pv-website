@@ -35,9 +35,9 @@ jobs:
           npx --yes wrangler@4 deployments list --config wrangler.production.toml
           npx --yes wrangler@4 d1 time-travel info purpose-reservations-production-db --config wrangler.production.toml
           npx --yes wrangler@4 d1 execute purpose-reservations-production-db --remote --config wrangler.production.toml --command "SELECT COUNT(*) AS reservations FROM reservations; SELECT COUNT(*) AS tables FROM dining_tables;"
-      - name: Apply Thali seating safeguards (preserves reservations)
+      - name: Remove separate Thali capacity and Thursday-only database triggers (preserves reservations)
         if: ${{ !contains(github.event.head_commit.message, '[copy-only]') && !contains(github.event.head_commit.message, '[no-db-migration]') }}
-        run: npx --yes wrangler@4 d1 execute purpose-reservations-production-db --remote --config wrangler.production.toml --file migrations/0009_thali_seatings.sql
+        run: npx --yes wrangler@4 d1 execute purpose-reservations-production-db --remote --config wrangler.production.toml --file migrations/0010_daily_thali.sql
       - name: Deploy to existing production Worker
         run: npx --yes wrangler@4 deploy --config wrangler.production.toml
       - name: Verify live endpoints without bookings or emails
@@ -45,7 +45,8 @@ jobs:
           node --input-type=module <<'NODE'
           const base="https://purpose-reservations-test.mohnishmexico.workers.dev";
           const staff=await fetch(base+"/staff");
-          if(!staff.ok||!(await staff.text()).includes("Reservation blocks"))throw Error("Staff controls not deployed");
+          const staffHtml=await staff.text();
+          if(!staff.ok||!staffHtml.includes("Reservation blocks")||!staffHtml.includes("Thali Experience at Purpose")||!staffHtml.includes('<option value="19:30">'))throw Error("Staff controls not deployed");
           const blocks=await fetch(base+"/api/admin/blocks");
           if(blocks.status!==401)throw Error("Block endpoint authentication failed");
           const health=await fetch(base+"/api/health");

@@ -1,6 +1,15 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { THALI_SEATING_LIMIT,thaliRemaining,exceedsThaliLimit,isThaliArrivalRestricted,thaliWindow,thaliSeatings } from "../thali-rules.mjs";
-test("12 guests per seating",()=>{assert.equal(THALI_SEATING_LIMIT,12);assert.equal(thaliRemaining(8),4);assert.equal(exceedsThaliLimit(8,4),false);assert.equal(exceedsThaliLimit(9,4),true);assert.equal(exceedsThaliLimit(13,0),false);});
-test("Thursday fixed seating times, Dec 31 exception, à la carte unrestricted",()=>{for(const t of ["17:00","17:30","18:00","18:30","19:00","19:30","20:00","20:15","20:30","20:45","21:00","21:15"]){assert.equal(isThaliArrivalRestricted("2027-01-07",t,1),!["17:00","19:00","21:00"].includes(t));assert.equal(isThaliArrivalRestricted("2026-12-31",t,1),t!=="17:00");assert.equal(isThaliArrivalRestricted("2026-12-31",t,0),false);}});
-test("grandfather existing reservations and count legacy arrivals in seating",()=>{const current={reservation_date:"2027-01-07",start_time:"18:00",thali_count:2};assert.equal(isThaliArrivalRestricted("2027-01-07","18:00",2,current),false);assert.equal(isThaliArrivalRestricted("2027-01-07","18:00",3,current),true);assert.deepEqual(thaliWindow("2027-01-07","18:00"),["17:00","19:00"]);assert.deepEqual(thaliWindow("2026-12-31","17:00"),["17:00","22:00"]);assert.deepEqual(thaliSeatings("2026-12-31"),["17:00"]);});
+import {isThaliArrivalRestricted,thaliSeatings} from "../thali-rules.mjs";
+test("daily thali uses two seatings without a separate count limit",()=>{
+ for(const date of ["2027-01-02","2027-01-03","2027-01-05","2027-01-07"]){
+  assert.deepEqual(thaliSeatings(date),["17:00","19:30"]);
+  for(const count of [1,12,20,32,36])for(const time of ["17:00","19:30"])assert.equal(isThaliArrivalRestricted(date,time,count),false);
+  for(const time of ["17:30","19:00","21:00"])assert.equal(isThaliArrivalRestricted(date,time,1),true);
+ }
+});
+test("preserve historical bookings and Dec 31 exception",()=>{
+ const current={reservation_date:"2027-01-07",start_time:"18:00",thali_count:2};
+ assert.equal(isThaliArrivalRestricted("2027-01-07","18:00",2,current),false);
+ assert.deepEqual(thaliSeatings("2026-12-31"),["17:00"]);
+});
