@@ -36,7 +36,7 @@ jobs:
           npx --yes wrangler@4 d1 time-travel info purpose-reservations-production-db --config wrangler.production.toml
           npx --yes wrangler@4 d1 execute purpose-reservations-production-db --remote --config wrangler.production.toml --command "SELECT COUNT(*) AS reservations FROM reservations; SELECT COUNT(*) AS tables FROM dining_tables;"
       - name: Apply Thali seating safeguards (preserves reservations)
-        if: ${{ !contains(github.event.head_commit.message, '[copy-only]') }}
+        if: ${{ !contains(github.event.head_commit.message, '[copy-only]') && !contains(github.event.head_commit.message, '[no-db-migration]') }}
         run: npx --yes wrangler@4 d1 execute purpose-reservations-production-db --remote --config wrangler.production.toml --file migrations/0009_thali_seatings.sql
       - name: Deploy to existing production Worker
         run: npx --yes wrangler@4 deploy --config wrangler.production.toml
@@ -56,6 +56,15 @@ jobs:
           if(todayResponse.status!==400||(await todayResponse.json()).code!=="SAME_DAY_CONTACT")throw Error("Same-day availability not blocked");
           const post=await fetch(base+"/api/reservations",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({reservation_date:today})});
           if(post.status!==400||(await post.json()).code!=="SAME_DAY_CONTACT")throw Error("Same-day POST not blocked");
+          if(!html.includes("Next-day reservations must be made before 2:00 pm")||!html.includes("Las reservaciones para el día siguiente deben realizarse antes de las 2:00 pm"))throw Error("Next-day cutoff notice not deployed");
+          const localTime=new Intl.DateTimeFormat("en-GB",{timeZone:"America/Mexico_City",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(new Date());
+          const tomorrow=new Date(Date.parse(today+"T12:00:00Z")+86400000).toISOString().slice(0,10);
+          const tomorrowResponse=await fetch(base+"/api/availability?date="+tomorrow+"&party_size=2");
+          if(localTime>="14:00"){
+            if(tomorrowResponse.status!==400||(await tomorrowResponse.json()).code!=="NEXT_DAY_CUTOFF")throw Error("Next-day availability cutoff not enforced");
+            const nextPost=await fetch(base+"/api/reservations",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({reservation_date:tomorrow})});
+            if(nextPost.status!==400||(await nextPost.json()).code!=="NEXT_DAY_CUTOFF")throw Error("Next-day POST cutoff not enforced");
+          }else if(!tomorrowResponse.ok)throw Error("Next-day availability unexpectedly blocked");
           const date=new Date(Date.now()+7*86400000).toISOString().slice(0,10);
           const a=await fetch(base+"/api/availability?date="+date+"&party_size=2");
           if(!a.ok||!Array.isArray((await a.json()).available_times))throw Error("Future availability failed");

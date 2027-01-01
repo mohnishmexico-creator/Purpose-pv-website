@@ -1,6 +1,6 @@
 import { connect } from "cloudflare:sockets";
 import { chooseCombinedTables, overlaps } from "./allocation.mjs";
-import { seatingDuration, weekdayForDate, isArrivalTime, isGuestBookingDateAllowed, ONLINE_MAX_PARTY, STAFF_MAX_PARTY, validPartySize, largePartyMessage } from "./booking-rules.mjs";
+import { seatingDuration, weekdayForDate, isArrivalTime, isGuestBookingDateAllowed, isNextDayCutoff, nextDayCutoffMessage, ONLINE_MAX_PARTY, STAFF_MAX_PARTY, validPartySize, largePartyMessage } from "./booking-rules.mjs";
 import { thaliRemaining, exceedsThaliLimit, isThaliArrivalRestricted, thaliCutoffMessage, THALI_CUTOFF_DATE, THALI_CUTOFF_TIME, THALI_SEATING_LIMIT, thaliWindow, thaliSeatings } from "./thali-rules.mjs";
 import { validateTableSelection } from "./staff-rules.mjs";
 
@@ -494,8 +494,10 @@ export default {
     if(Number.isInteger(party)&&party>ONLINE_MAX_PARTY)return json({code:"LARGE_PARTY_CONTACT",error:largePartyMessage()},400);
     if(!Number.isInteger(thaliCount)||thaliCount<0||thaliCount>party)
       return json({error:"thali_count must be between 0 and party_size."},400);
-    if(date===pvToday()) return json({code:"SAME_DAY_CONTACT",error:"Same-day reservations are not available. Please reserve in advance online."},400);
-    if(!validDate(date)||!isGuestBookingDateAllowed(date,pvToday())||!validPartySize(party,ONLINE_MAX_PARTY))
+    const bookingNow=pvDateTime();
+    if(date===bookingNow.date) return json({code:"SAME_DAY_CONTACT",error:"Same-day reservations are not available. Please reserve in advance online."},400);
+    if(isNextDayCutoff(date,bookingNow.date,bookingNow.time)) return json({code:"NEXT_DAY_CUTOFF",error:nextDayCutoffMessage(url.searchParams.get("language"))},400);
+    if(!validDate(date)||!isGuestBookingDateAllowed(date,bookingNow.date,bookingNow.time)||!validPartySize(party,ONLINE_MAX_PARTY))
       return json({error:"Choose a date from tomorrow through the next 28 days and a party size from 1 to 6."},400);
     const weekday=new Date(date+"T12:00:00Z").getUTCDay();
     if(weekday===1) return json({date,party_size:party,available_times:[],message:"Closed Mondays."});
@@ -532,12 +534,14 @@ export default {
   if(url.pathname==="/api/reservations" && req.method==="POST"){
     let body;try{body=await req.json();}catch{return json({error:"Invalid JSON."},400);}
     const {guest_name,phone,email,party_size,reservation_date,start_time,language="en",special_requests=null,birthday=null}=body||{};
-    if(reservation_date===pvToday()) return json({code:"SAME_DAY_CONTACT",error:language==="es"?"No aceptamos reservaciones para el mismo día. Por favor, reserva en línea con anticipación.":"Same-day reservations are not available. Please reserve in advance online."},400);
+    const bookingNow=pvDateTime();
+    if(isNextDayCutoff(reservation_date,bookingNow.date,bookingNow.time)) return json({code:"NEXT_DAY_CUTOFF",error:nextDayCutoffMessage(language)},400);
+    if(reservation_date===bookingNow.date) return json({code:"SAME_DAY_CONTACT",error:language==="es"?"No aceptamos reservaciones para el mismo día. Por favor, reserva en línea con anticipación.":"Same-day reservations are not available. Please reserve in advance online."},400);
     const party=Number(party_size),thaliCount=Number(body?.thali_count||0);
     if(Number.isInteger(party)&&party>ONLINE_MAX_PARTY)return json({code:"LARGE_PARTY_CONTACT",error:largePartyMessage(language)},400);
     if(!guest_name?.trim()||guest_name.trim().length>100||!phone?.trim()||phone.trim().length>40||!email?.trim()||email.trim().length>254||!/^\S+@\S+\.\S+$/.test(email.trim())||!validPartySize(party,ONLINE_MAX_PARTY)||
        !Number.isInteger(thaliCount)||thaliCount<0||thaliCount>party||
-       !validDate(reservation_date)||!isGuestBookingDateAllowed(reservation_date,pvToday())||!validTime(start_time)||isPastArrival(reservation_date,start_time)||!validBirthday(birthday)||!["en","es"].includes(language)||String(special_requests||"").length>1000)
+       !validDate(reservation_date)||!isGuestBookingDateAllowed(reservation_date,bookingNow.date,bookingNow.time)||!validTime(start_time)||isPastArrival(reservation_date,start_time)||!validBirthday(birthday)||!["en","es"].includes(language)||String(special_requests||"").length>1000)
       return json({error:"Please provide valid guest details and choose a date within the next 4 weeks, a valid time and a party size (1–6)."},400);
     if(isThaliArrivalRestricted(reservation_date,start_time,thaliCount)) return json({code:"THALI_CUTOFF",error:thaliCutoffMessage(language,reservation_date)},409);
     const normalizedPhone=phone.replace(/[^0-9]/g,"");

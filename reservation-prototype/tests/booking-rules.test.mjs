@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { seatingDuration, weekdayForDate, isArrivalTime, isBeyondBookingWindow, isGuestBookingDateAllowed } from "../booking-rules.mjs";
+import { seatingDuration, weekdayForDate, isArrivalTime, isBeyondBookingWindow, isGuestBookingDateAllowed, isNextDayCutoff } from "../booking-rules.mjs";
 
 test("seating duration follows arrival time",()=>{
   for(const party of [1,2,3,4,5,6,7,8]) assert.equal(seatingDuration(party,"17:00"),120);
@@ -34,4 +34,18 @@ test("online dates start tomorrow and staff window stays unchanged",()=>{
   assert.equal(isGuestBookingDateAllowed("2027-01-22","2026-12-25"),true);
   assert.equal(isGuestBookingDateAllowed("2027-01-23","2026-12-25"),false);
   assert.equal(isBeyondBookingWindow("2026-12-25","2026-12-25"),false);
+});
+
+
+test("next-day cutoff is 14:00 local time, including across month and year boundaries",()=>{
+  for(const today of ["2026-12-31","2027-01-31","2028-02-29"]){
+    const target=new Date(Date.parse(today+"T12:00:00Z")+86400000).toISOString().slice(0,10);
+    const later=new Date(Date.parse(today+"T12:00:00Z")+2*86400000).toISOString().slice(0,10);
+    assert.equal(isGuestBookingDateAllowed(target,today,"13:59"),true);
+    assert.equal(isGuestBookingDateAllowed(target,today,"14:00"),false);
+    assert.equal(isNextDayCutoff(target,today,"23:59"),true);
+    assert.equal(isGuestBookingDateAllowed(later,today,"23:59"),true);
+    assert.equal(isGuestBookingDateAllowed(today,today,"10:00"),false);
+    assert.equal(isBeyondBookingWindow(target,today),false);
+  }
 });

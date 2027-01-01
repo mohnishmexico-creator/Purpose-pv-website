@@ -1,1 +1,1 @@
-2026-12-31: optional assistance animal accreditation in confirmation email; copy-only; no booking or database changes.
+2026-12-31: next-day online booking cutoff at 14:00 Puerto Vallarta local time; no database migration.

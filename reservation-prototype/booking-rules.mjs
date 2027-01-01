@@ -17,9 +17,15 @@ export function isBeyondBookingWindow(date,today,maxDays=28){
   return days<0||days>maxDays;
 }
 
-// Online guest bookings start tomorrow; staff bookings are not restricted.
-export function isGuestBookingDateAllowed(date,today){
-  return date>today && !isBeyondBookingWindow(date,today,28);
+// Online guest bookings start tomorrow before 14:00 local time; staff bookings are not restricted.
+export function isNextDayCutoff(date,today,time){
+  return time>="14:00" && Date.parse(date+"T12:00:00Z")-Date.parse(today+"T12:00:00Z")===86400000;
+}
+export function nextDayCutoffMessage(language="en"){
+  return language==="es"?"Las reservaciones para el día siguiente deben realizarse antes de las 2:00 pm, hora de Puerto Vallarta.":"Next-day reservations must be made before 2:00 pm, Puerto Vallarta time.";
+}
+export function isGuestBookingDateAllowed(date,today,time="00:00"){
+  return date>today && !isBeyondBookingWindow(date,today,28) && !isNextDayCutoff(date,today,time);
 }
 
 export const ONLINE_MAX_PARTY=6;
