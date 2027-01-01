@@ -11,6 +11,8 @@ on:
       - "*.html"
       - "es/**"
       - "menu/**"
+      - "rooms-of-requirements/**"
+      - "llms.txt"
       - "*.pdf"
       - "robots.txt"
       - "sitemap.xml"
@@ -39,6 +41,8 @@ jobs:
           test -f reservations.html
           test -f menu/index.html
           test -f es/menu/index.html
+          test -f rooms-of-requirements/index.html
+          test -f es/salas-de-los-menesteres/index.html
           ! grep -R "purpose-reservations-staging" index.html es/index.html reservations.html menu/index.html es/menu/index.html
           grep -q "purpose-reservations-test.mohnishmexico.workers.dev" reservations.html
           ! grep -R "tableagent.com" reservations.html
@@ -73,5 +77,9 @@ jobs:
           const spanish = await fetch(base + "/es/");
           const esHtml = await spanish.text();
           if (!spanish.ok || !esHtml.includes("/reservations.html")) throw new Error("Live Spanish homepage reservation links are not available");
-          console.log("PASS live English and Spanish website pages point to the production reservation system");
+          for (const [path, heading] of [["/rooms-of-requirements/", "Know more about our Rooms of Requirements"], ["/es/salas-de-los-menesteres/", "Conoce más sobre nuestras Salas de los Menesteres"]]) {
+            const page = await fetch(base + path + "?deploy-check=" + Date.now());
+            if (!page.ok || !(await page.text()).includes(heading)) throw new Error("Rooms of Requirements page unavailable: " + path);
+          }
+          console.log("PASS live English and Spanish website pages and Rooms of Requirements");
           NODE
