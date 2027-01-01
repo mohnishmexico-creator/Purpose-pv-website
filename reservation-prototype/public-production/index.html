@@ -26,23 +26,104 @@ footer{text-align:center;color:var(--muted);padding:16px;font-size:12px}
 <header><small>PURPOSE INDIAN KITCHEN · VERSALLES</small><h1>Reservations</h1><p>A hedonist’s delight</p></header>
 <main>
 <div class="top"><div class="tabs"><button id="guestTab" class="active" onclick="showView('guest')">Guest booking</button></div><div class="lang"><button id="enBtn" class="active" onclick="setLang('en')">English</button><button id="esBtn" onclick="setLang('es')">Español</button></div></div>
-<section id="guestView" class="panel" role="status">
-<h2 data-en="Reservations temporarily paused" data-es="Reservaciones temporalmente suspendidas">Reservations temporarily paused</h2>
-<p data-en="We are not accepting new reservations at the moment. Thank you for your patience and understanding." data-es="Por el momento no estamos aceptando nuevas reservaciones. Agradecemos su paciencia y comprensión.">We are not accepting new reservations at the moment. Thank you for your patience and understanding.</p>
-<p data-en="Existing confirmed reservations remain unchanged." data-es="Las reservaciones ya confirmadas permanecen sin cambios.">Existing confirmed reservations remain unchanged.</p>
+<section id="guestView" class="panel">
+<h2 id="guestTitle">Book a table</h2><p class="sub" id="guestSub">Choose your date and party size to check availability.</p>
+<div class="notice" id="kitchenNotice">Last kitchen order at 9:30 pm.</div>
+<p class="notice"><span id="sameDayNote">Same-day reservations are not available. Next-day reservations must be made before 2:00 pm, Puerto Vallarta time. Please reserve in advance online.</span></p>
+<form id="bookingForm">
+<div class="grid">
+<div class="field"><label id="dateLabel">Date</label><input id="date" type="date" required></div>
+<div class="field"><label id="partyLabel">Number of guests</label><select id="party"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></div>
+<div class="field" id="thaliField" hidden>
+  <div id="thaliTitle" style="font-weight:700;margin-bottom:8px">Dining choice · Choose for your party</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <div><label id="thaliLabel" for="thaliCount" style="font-weight:700">Thali</label><select id="thaliCount"></select><small id="thaliHelp">Number of guests having Thali</small></div>
+    <div><label id="alacarteLabel" for="alacarteCount" style="font-weight:700">À la carte</label><select id="alacarteCount"></select><small id="alacarteHelp">Number of guests ordering from the regular menu</small></div>
+  </div>
+  <small id="mealChoiceNote" style="display:block;margin-top:8px">The two counts must add up to your total party size. Thali Experience at Purpose: every dining day, 5:00 and 7:30 pm.</small>
+  <p id="newYearThaliNotice" class="notice" hidden style="margin-top:10px"></p>
+</div>
+<div class="field"><label id="timeLabel">Arrival time</label><select id="time" required><option value="17:00">5:00 pm</option><option value="19:30">7:30 pm</option></select></div>
+<div class="field"><label id="nameLabel">Name</label><input id="name" required placeholder="Your name"></div>
+<div class="field"><label id="phoneLabel">Phone / WhatsApp</label><input id="phone" required placeholder="+52 ..."></div>
+<div class="field"><label id="emailLabel">Email address</label><input id="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+<div class="field"><label id="birthdayLabel">Birthday (optional · MM-DD)</label><input id="birthday" type="text" inputmode="numeric" autocomplete="bday" placeholder="MM-DD" pattern="(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])" maxlength="5"><small class="muted">Month and day only — no birth year.</small></div>
+</div>
+<p id="largePartyNote" class="notice" style="margin:14px 0 0"><span class="large-party-en">For parties of more than 12 guests, please call us in advance so we can discuss your visit. </span><span class="large-party-es">Para grupos de más de 12 personas, por favor llámanos con anticipación para conversar sobre tu visita. </span><a href="tel:+523221090525">+52 322 109 0525</a>.</p>
+<div class="field" style="margin-top:14px"><label id="requestsLabel">Special requests (optional)</label><textarea id="requests" rows="2"></textarea></div>
+<div class="actions"><button class="primary" id="bookBtn" type="submit">Request reservation</button><span class="muted" id="duration">Two 120-minute seatings: 5:00 and 7:30 pm. 32 seats per seating.</span></div>
+<div class="result" id="bookingResult" role="status"></div>
+</form>
 </section>
 
 </main><footer>Purpose PV · Roma 193 · Versalles · Puerto Vallarta</footer>
 <script>
-function showView(){}
-function setLang(lang){
- document.documentElement.lang=lang;
- document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.getAttribute('data-'+lang));
- document.getElementById('guestTab').textContent=lang==='es'?'Reservaciones':'Reservations';
- document.getElementById('enBtn').classList.toggle('active',lang==='en');
- document.getElementById('esBtn').classList.toggle('active',lang==='es');
+const copy={en:{guest:"Guest booking",book:"Book a table",sub:"Choose your date and party size to check availability.",notice:"Last kitchen order at 9:30 pm.",sameDay:"Same-day reservations are not available. Next-day reservations must be made before 2:00 pm, Puerto Vallarta time. Please reserve in advance online.",date:"Date",party:"Number of guests",time:"Arrival time",name:"Name",phone:"Phone / WhatsApp",email:"Email address",birthday:"Birthday (optional · MM-DD)",largeParty:"For parties of more than 12 guests, please call us in advance so we can discuss your visit. ",requests:"Special requests (optional)",thaliTitle:"Dining choice · Choose for your party",thaliLabel:"Thali",thaliHelp:"Number of guests having Thali",alacarteLabel:"À la carte",alacarteHelp:"Number of guests ordering from the regular menu",mealNote:"The two counts must add up to your total party size. Thali Experience at Purpose: every dining day, 5:00 and 7:30 pm.",submit:"Request reservation",duration:"Two 120-minute seatings: 5:00 and 7:30 pm. 32 seats per seating.",confirm:"Reservation saved.",closed:"Purpose is closed on Mondays.",guestName:"Guest",status:"Confirmed",seat:"Mark seated",done:"Complete",cancel:"Cancel",table:"Table",seats:"seats",walkin:"Walk-in",invalid:"Please complete the required fields."},es:{guest:"Reservar mesa",staff:"Panel del personal",book:"Reservar una mesa",sub:"Elige la fecha y el número de personas para consultar disponibilidad.",notice:"Última orden de cocina a las 9:30 pm.",sameDay:"No aceptamos reservaciones para el mismo día. Las reservaciones para el día siguiente deben realizarse antes de las 2:00 pm, hora de Puerto Vallarta. Por favor, reserva en línea con anticipación.",date:"Fecha",party:"Número de personas",time:"Hora de llegada",name:"Nombre",phone:"Teléfono / WhatsApp",email:"Correo electrónico",birthday:"Cumpleaños (opcional · MM-DD)",largeParty:"Para grupos de más de 12 personas, por favor llámanos con anticipación para conversar sobre tu visita. ",requests:"Solicitudes especiales (opcional)",thaliTitle:"Experiencia de thali · Elige para tu grupo",thaliLabel:"Thali",thaliHelp:"Número de personas que elegirán Thali",alacarteLabel:"A la carta",alacarteHelp:"Número de personas que pedirán del menú regular",mealNote:"Las cantidades deben sumar el total de personas. Experiencia de thali: todos los días de servicio, 5:00 y 7:30 pm.",submit:"Solicitar reservación",duration:"Dos turnos de 120 minutos: 5:00 y 7:30 pm. 32 lugares por turno.",staffsub:"Reservaciones.",confirm:"Reservación guardada.",closed:"Purpose cierra los lunes.",guestName:"Cliente",status:"Confirmada",seat:"Marcar sentado",done:"Completar",cancel:"Cancelar",table:"Mesa",seats:"lugares",walkin:"Sin reservación",invalid:"Completa los campos obligatorios."}};
+let lang='en';
+function t(k){return copy[lang][k]}
+function updateThaliField(){
+ const d=document.getElementById('date').value,p=Number(document.getElementById('party').value);
+ const thursday=d&&new Date(d+'T12:00:00').getDay()!==1,field=document.getElementById('thaliField');
+ const thali=document.getElementById('thaliCount'),ala=document.getElementById('alacarteCount');
+ field.hidden=!thursday;
+ const oldThali=Math.min(Number(thali.value||0),p);
+ const options=n=>Array.from({length:p+1},(_,i)=>'<option value="'+i+'">'+i+'</option>').join('');
+ thali.innerHTML=options(p);ala.innerHTML=options(p);
+ thali.value=String(oldThali);ala.value=String(p-oldThali);
+ thali.onchange=()=>{ala.value=String(p-Number(thali.value));updatePastSlots();};
+ ala.onchange=()=>{thali.value=String(p-Number(ala.value));updatePastSlots();};
+ updatePastSlots();
 }
+function pvClock(){const p=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Mexico_City',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());const v=Object.fromEntries(p.map(x=>[x.type,x.value]));return {date:v.year+'-'+v.month+'-'+v.day,time:v.hour+':'+v.minute}}
+function updateNewYearThaliNotice(){const el=document.getElementById('newYearThaliNotice');el.hidden=document.getElementById('date').value!=='2026-12-31';el.textContent=lang==='es'?'31 de diciembre: Thali disponible únicamente en el horario de las 5 pm. A la carta: horario habitual.':'December 31: Thali available at the 5 pm seating only. À la carte: regular hours.';}
+function updatePastSlots(){const now=pvClock(),dateField=document.getElementById('date');dateField.min=pvDateOffset(now.time>="14:00"?2:1);dateField.max=pvDateOffset(28);const date=dateField.value,select=document.getElementById('time');const thali=!!date&&new Date(date+'T12:00:00').getDay()!==1&&Number(document.getElementById('thaliCount').value||0)>0;const allowed=date==='2026-12-31'?['17:00']:['17:00','19:30'];Array.from(select.options).forEach(o=>{if(o.value)o.disabled=(!!date&&date<dateField.min)||(thali&&!allowed.includes(o.value))});if(select.selectedOptions[0]?.disabled){const next=Array.from(select.options).find(o=>o.value&&!o.disabled);if(next)select.value=next.value;else select.selectedIndex=-1;}updateNewYearThaliNotice()}
+document.getElementById('date').addEventListener('change',()=>{updateThaliField();updatePastSlots()});
+window.addEventListener('focus',updatePastSlots);
+setInterval(updatePastSlots,30000);
+document.getElementById('party').addEventListener('change',updateThaliField);
+function setLang(l){lang=l;document.documentElement.lang=l;document.getElementById('enBtn').classList.toggle('active',l==='en');document.getElementById('esBtn').classList.toggle('active',l==='es');document.getElementById('guestTab').textContent=t('guest');document.getElementById('guestTitle').textContent=t('book');document.getElementById('guestSub').textContent=t('sub');document.getElementById('kitchenNotice').textContent=t('notice');document.getElementById('sameDayNote').textContent=t('sameDay');['date','party','time','name','phone','email','birthday','requests'].forEach(k=>document.getElementById(k+'Label').textContent=t(k));document.getElementById('bookBtn').textContent=t('submit');document.getElementById('duration').textContent=t('duration');document.getElementById('thaliTitle').textContent=t('thaliTitle');document.getElementById('thaliLabel').textContent=t('thaliLabel');document.getElementById('thaliHelp').textContent=t('thaliHelp');document.getElementById('alacarteLabel').textContent=t('alacarteLabel');document.getElementById('alacarteHelp').textContent=t('alacarteHelp');document.getElementById('mealChoiceNote').textContent=t('mealNote');updateNewYearThaliNotice();}
 window.addEventListener('message',event=>{if(!['https://purposepv.com','https://www.purposepv.com'].includes(event.origin))return;const data=event.data;if(data&&data.type==='purpose-set-language'&&['en','es'].includes(data.lang))setLang(data.lang)});
-setLang('en');
+document.getElementById('bookingForm').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const d=document.getElementById('date').value,p=Number(document.getElementById('party').value),tm=document.getElementById('time').value;
+ const n=document.getElementById('name').value.trim(),ph=document.getElementById('phone').value.trim(),email=document.getElementById('email').value.trim();
+ const result=document.getElementById('bookingResult'),btn=document.getElementById('bookBtn');
+ const thaliCount=d&&new Date(d+'T12:00:00').getDay()!==1?Number(document.getElementById('thaliCount').value||0):0;
+ updatePastSlots();
+ if(d&&d<document.getElementById('date').min){alert(t('sameDay'));return}
+ if(!d||!n||!ph||!email||!document.getElementById('email').checkValidity()){alert(t('invalid'));return}
+ if(thaliCount>0&&new Date(d+'T12:00:00').getDay()===1){alert('Purpose is closed on Mondays.');return}
+ if(thaliCount>0&&!(d==='2026-12-31'?['17:00']:['17:00','19:30']).includes(tm)){alert(lang==='es'?'Elige un horario de Thali disponible.':'Choose an available Thali seating.');return}
+ if(btn.disabled)return;
+ let booked=false;
+ btn.disabled=true;btn.textContent=lang==='es'?'Enviando…':'Submitting…';
+ result.style.display='block';result.textContent=lang==='es'?'Comprobando disponibilidad…':'Checking availability…';
+ try{
+  const av=await fetch('/api/availability?date='+encodeURIComponent(d)+'&party_size='+p+'&thali_count='+thaliCount+'&language='+lang);
+  const availability=await av.json();
+  if(!av.ok) throw new Error(availability.error||'Availability check failed');
+  if(!availability.available_times.includes(tm)) throw new Error(lang==='es'?'Ese horario ya no está disponible. Elige otro.':'That time is not available. Please choose another time.');
+  result.textContent=lang==='es'?'Guardando reservación…':'Saving reservation…';
+  const response=await fetch('/api/reservations',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({
+   guest_name:n,phone:ph,email,birthday:document.getElementById("birthday").value.trim()||null,party_size:p,thali_count:thaliCount,reservation_date:d,start_time:tm,
+   language:lang,special_requests:document.getElementById('requests').value.trim()||null
+  })});
+  const data=await response.json();
+  if(!response.ok||!data.ok) throw new Error(data.error||'Reservation failed');
+  const emailText=data.email_status==='sent'?(lang==='es'?'Correo de confirmación enviado.':'Confirmation email sent.')
+   :data.email_status==='queued'?(lang==='es'?'El correo de confirmación se está enviando.':'Confirmation email is being sent.')
+   :(lang==='es'?'Estado del correo: '+data.email_status+'.':'Email status: '+data.email_status+'.');
+  result.innerHTML='<strong>'+(lang==='es'?'¡Reservación confirmada!':'Reservation confirmed!')+'</strong><br>'+
+   (lang==='es'?'Código de confirmación: ':'Confirmation code: ')+data.confirmation_code+'<br>'+
+   d+' · '+tm+' · '+p+' '+(lang==='es'?'personas':'guests')+'<br>'+emailText+'<br>'+(lang==='es'?'Guarda tu código. Si no recibes el correo, revisa tu carpeta de correo no deseado. No necesitas reservar otra vez.':'Save your code. If the email does not arrive, check your spam folder. You do not need to book again.');
+  booked=true;
+  // Notify the verified first-party parent only after the reservation is saved.
+  if(data.confirmation_code && window.parent!==window){
+   for(const origin of ['https://purposepv.com','https://www.purposepv.com']) window.parent.postMessage({type:'purpose-reservation-confirmed'},origin);
+  }
+ }catch(err){result.textContent=err.message||'Could not complete reservation.'}
+ finally{btn.disabled=booked;btn.textContent=booked?(lang==='es'?'Reservación confirmada':'Reservation confirmed'):t('submit')}
+});
+function pvToday(){return pvClock().date}function pvDateOffset(days){const [y,m,d]=pvToday().split('-').map(Number);return new Date(Date.UTC(y,m-1,d+days)).toISOString().slice(0,10)}updatePastSlots();updateThaliField();setLang('en');
 </script>
 </body></html>

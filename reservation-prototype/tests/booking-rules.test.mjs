@@ -49,3 +49,6 @@ test("next-day cutoff is 14:00 local time, including across month and year bound
     assert.equal(isBeyondBookingWindow(target,today),false);
   }
 });
+
+import {ONLINE_MAX_PARTY,SEATING_CAPACITY,validPartySize,largePartyMessage} from "../booking-rules.mjs";
+test("12 guests online, 32 seats per seating",()=>{assert.equal(ONLINE_MAX_PARTY,12);assert.equal(SEATING_CAPACITY,32);assert.equal(validPartySize(12,ONLINE_MAX_PARTY),true);assert.equal(validPartySize(13,ONLINE_MAX_PARTY),false);assert.match(largePartyMessage(),/more than 12/);assert.match(largePartyMessage("es"),/más de 12/);});

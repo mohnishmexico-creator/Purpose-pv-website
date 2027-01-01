@@ -1,1 +1,1 @@
-2027-01-01: daily thali experience, no separate cap, two seatings, retain booking pause and next-day cutoff.
+2027-01-01 pooled capacity, online party limit 12; keep reservations paused

@@ -1,6 +1,5 @@
 import { connect } from "cloudflare:sockets";
-import { chooseCombinedTables, overlaps } from "./allocation.mjs";
-import { seatingDuration, weekdayForDate, ARRIVAL_TIMES, isArrivalTime, isGuestBookingDateAllowed, isNextDayCutoff, nextDayCutoffMessage, ONLINE_MAX_PARTY, STAFF_MAX_PARTY, validPartySize, largePartyMessage } from "./booking-rules.mjs";
+import { seatingDuration, weekdayForDate, ARRIVAL_TIMES, isArrivalTime, isGuestBookingDateAllowed, isNextDayCutoff, nextDayCutoffMessage, ONLINE_MAX_PARTY, STAFF_MAX_PARTY, SEATING_CAPACITY, validPartySize, largePartyMessage } from "./booking-rules.mjs";
 import { isThaliArrivalRestricted, thaliCutoffMessage, THALI_CUTOFF_DATE, THALI_CUTOFF_TIME, thaliSeatings } from "./thali-rules.mjs";
 import { validateTableSelection } from "./staff-rules.mjs";
 
@@ -56,21 +55,9 @@ async function isAdmin(req,env){
  try{const data=JSON.parse(atob(payload.replace(/-/g,"+").replace(/_/g,"/")+"=".repeat((4-payload.length%4)%4)));return data.exp>Date.now()&&data.role==="staff";}catch{return false;}
 }
 function sameOrigin(req){const origin=req.headers.get("origin");return !!origin&&origin===new URL(req.url).origin;}
-async function assignedBookings(db,date,endDate){
-  const r=await db.prepare(`
-    SELECT rt.table_id,r.reservation_date,r.start_time,r.end_date,r.end_time,r.status
-    FROM reservations r LEFT JOIN reservation_tables rt ON rt.reservation_id=r.id
-    WHERE r.status IN ('requested','confirmed','seated')
-      AND r.reservation_date <= ? AND r.end_date >= ?
-  `).bind(endDate,date).all();
-  const unresolved=await db.prepare(`
-    SELECT NULL AS table_id,r.reservation_date,r.start_time,r.end_date,r.end_time,r.status
-    FROM reservations r LEFT JOIN reservation_tables rt ON rt.reservation_id=r.id
-    LEFT JOIN dining_tables dt ON dt.id=rt.table_id AND dt.is_active=1
-    WHERE r.status IN ('requested','confirmed','seated') AND r.reservation_date<=? AND r.end_date>=?
-    GROUP BY r.id HAVING COALESCE(SUM(dt.capacity),0)<r.party_size
-  `).bind(endDate,date).all();
-  return [...r.results,...unresolved.results];
+async function remainingSeats(db,date,start,endDate,endTime){
+ const row=await db.prepare("SELECT COALESCE(SUM(party_size),0) AS booked FROM reservations WHERE status IN ('requested','confirmed','seated') AND (reservation_date||'T'||start_time) < ? AND (end_date||'T'||end_time) > ?").bind(endDate+"T"+endTime,date+"T"+start).first();
+ return Math.max(0, SEATING_CAPACITY-Number(row?.booked||0));
 }
 function escapeHtml(value){
   return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -264,7 +251,7 @@ export default {
   if(req.method==="GET" && url.pathname==="/staff" && env.ASSETS)
     return env.ASSETS.fetch(new Request(new URL("/staff.html",req.url),req));
   if(req.method==="GET" && (url.pathname==="/" || url.pathname==="/index.html") && env.RESERVATIONS_PAUSED==="true")
-    return new Response("<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Purpose PV · Reservations</title>\n<style>\n:root{--ink:#262720;--green:#263d2d;--gold:#ad8b54;--paper:#f7f3e9;--line:#ddd5c5;--muted:#6c6b61}\nhtml[lang=\"en\"] .large-party-es{display:none}html[lang=\"es\"] .large-party-en{display:none}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Arial,sans-serif}\nheader{background:var(--green);color:#fff;padding:22px 18px;text-align:center}header small{letter-spacing:.18em;font-size:11px}header h1{font:normal 30px Georgia,serif;margin:5px 0}header p{margin:0;color:#e8e1d2}\nmain{max-width:980px;margin:24px auto;padding:0 16px}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}\n.tabs{display:flex;gap:8px}.tabs button,.lang button{border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;border-radius:4px;cursor:pointer}.tabs button.active{background:var(--green);color:#fff;border-color:var(--green)}\n.lang button.active{border-color:var(--gold);background:#efe6d5}\n.panel{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px;margin:18px 0;box-shadow:0 4px 16px #382b1710}\nh2{font:normal 25px Georgia,serif;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 20px}.notice{background:#f5efe2;border-left:3px solid var(--gold);padding:12px 14px;margin:14px 0 20px}\n.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field label{display:block;font-size:13px;color:var(--muted);margin-bottom:5px}.field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:4px;background:#fff;font:inherit;color:var(--ink)}\n.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:18px}.primary{background:var(--green);color:white;border:0;border-radius:4px;padding:12px 18px;font:inherit;cursor:pointer}.secondary{background:white;color:var(--green);border:1px solid var(--green);border-radius:4px;padding:10px 15px;cursor:pointer}\n.result{padding:12px;background:#edf3eb;border:1px solid #d1dfce;border-radius:4px;margin-top:14px;display:none}\nsmall.muted,.muted{color:var(--muted)}.pill{display:inline-block;padding:3px 8px;border-radius:20px;background:#f0eadf;font-size:12px}\ntable{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:600}\n.tablegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.tablecard{border:1px solid var(--line);border-radius:6px;padding:12px;background:#fff}.tablecard strong{display:block;font:normal 20px Georgia,serif}.tablecard span{font-size:13px;color:var(--muted)}\nfooter{text-align:center;color:var(--muted);padding:16px;font-size:12px}\n@media(max-width:600px){.grid{grid-template-columns:1fr}.panel{padding:16px}.tablegrid{grid-template-columns:repeat(2,1fr)}table{font-size:12px}th,td{padding:8px 4px}}\n</style>\n</head>\n<body>\n<header><small>PURPOSE INDIAN KITCHEN · VERSALLES</small><h1>Reservations</h1><p>A hedonist’s delight</p></header>\n<main>\n<div class=\"top\"><div class=\"tabs\"><button id=\"guestTab\" class=\"active\" onclick=\"showView('guest')\">Guest booking</button></div><div class=\"lang\"><button id=\"enBtn\" class=\"active\" onclick=\"setLang('en')\">English</button><button id=\"esBtn\" onclick=\"setLang('es')\">Español</button></div></div>\n<section id=\"guestView\" class=\"panel\" role=\"status\">\n<h2 data-en=\"Reservations temporarily paused\" data-es=\"Reservaciones temporalmente suspendidas\">Reservations temporarily paused</h2>\n<p data-en=\"We are not accepting new reservations at the moment. Thank you for your patience and understanding.\" data-es=\"Por el momento no estamos aceptando nuevas reservaciones. Agradecemos su paciencia y comprensión.\">We are not accepting new reservations at the moment. Thank you for your patience and understanding.</p>\n<p data-en=\"Existing confirmed reservations remain unchanged.\" data-es=\"Las reservaciones ya confirmadas permanecen sin cambios.\">Existing confirmed reservations remain unchanged.</p>\n</section>\n\n</main><footer>Purpose PV · Roma 193 · Versalles · Puerto Vallarta</footer>\n<script>\nfunction showView(){}\nfunction setLang(lang){\n document.documentElement.lang=lang;\n document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.getAttribute('data-'+lang));\n document.getElementById('guestTab').textContent=lang==='es'?'Reservaciones':'Reservations';\n document.getElementById('enBtn').classList.toggle('active',lang==='en');\n document.getElementById('esBtn').classList.toggle('active',lang==='es');\n}\nwindow.addEventListener('message',event=>{if(!['https://purposepv.com','https://www.purposepv.com'].includes(event.origin))return;const data=event.data;if(data&&data.type==='purpose-set-language'&&['en','es'].includes(data.lang))setLang(data.lang)});\nsetLang('en');\n</script>\n</body></html>", {headers:{"content-type":"text/html; charset=utf-8","cache-control":"no-store","x-content-type-options":"nosniff"}});
+    return new Response("<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Purpose PV · Reservations</title>\n<style>\n:root{--ink:#262720;--green:#263d2d;--gold:#ad8b54;--paper:#f7f3e9;--line:#ddd5c5;--muted:#6c6b61}\nhtml[lang=\"en\"] .large-party-es{display:none}html[lang=\"es\"] .large-party-en{display:none}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Arial,sans-serif}\nheader{background:var(--green);color:#fff;padding:22px 18px;text-align:center}header small{letter-spacing:.18em;font-size:11px}header h1{font:normal 30px Georgia,serif;margin:5px 0}header p{margin:0;color:#e8e1d2}\nmain{max-width:980px;margin:24px auto;padding:0 16px}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}\n.tabs{display:flex;gap:8px}.tabs button,.lang button{border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;border-radius:4px;cursor:pointer}.tabs button.active{background:var(--green);color:#fff;border-color:var(--green)}\n.lang button.active{border-color:var(--gold);background:#efe6d5}\n.panel{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px;margin:18px 0;box-shadow:0 4px 16px #382b1710}\nh2{font:normal 25px Georgia,serif;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 20px}.notice{background:#f5efe2;border-left:3px solid var(--gold);padding:12px 14px;margin:14px 0 20px}\n.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field label{display:block;font-size:13px;color:var(--muted);margin-bottom:5px}.field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:4px;background:#fff;font:inherit;color:var(--ink)}\n.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:18px}.primary{background:var(--green);color:white;border:0;border-radius:4px;padding:12px 18px;font:inherit;cursor:pointer}.secondary{background:white;color:var(--green);border:1px solid var(--green);border-radius:4px;padding:10px 15px;cursor:pointer}\n.result{padding:12px;background:#edf3eb;border:1px solid #d1dfce;border-radius:4px;margin-top:14px;display:none}\nsmall.muted,.muted{color:var(--muted)}.pill{display:inline-block;padding:3px 8px;border-radius:20px;background:#f0eadf;font-size:12px}\ntable{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:600}\n.tablegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.tablecard{border:1px solid var(--line);border-radius:6px;padding:12px;background:#fff}.tablecard strong{display:block;font:normal 20px Georgia,serif}.tablecard span{font-size:13px;color:var(--muted)}\nfooter{text-align:center;color:var(--muted);padding:16px;font-size:12px}\n@media(max-width:600px){.grid{grid-template-columns:1fr}.panel{padding:16px}.tablegrid{grid-template-columns:repeat(2,1fr)}table{font-size:12px}th,td{padding:8px 4px}}\n</style>\n</head>\n<body>\n<header><small>PURPOSE INDIAN KITCHEN · VERSALLES</small><h1>Reservations</h1><p>A hedonist’s delight</p></header>\n<main>\n<div class=\"top\"><div class=\"tabs\"><button id=\"guestTab\" class=\"active\" onclick=\"showView('guest')\">Guest booking</button></div><div class=\"lang\"><button id=\"enBtn\" class=\"active\" onclick=\"setLang('en')\">English</button><button id=\"esBtn\" onclick=\"setLang('es')\">Español</button></div></div>\n<section id=\"guestView\" class=\"panel\" role=\"status\">\n<h2 data-en=\"Reservations temporarily paused\" data-es=\"Reservaciones temporalmente suspendidas\">Reservations temporarily paused</h2>\n<p data-en=\"We are not accepting new reservations at the moment. Thank you for your patience and understanding.\" data-es=\"Por el momento no estamos aceptando nuevas reservaciones. Agradecemos su paciencia y comprensión.\">We are not accepting new reservations at the moment. Thank you for your patience and understanding.</p>\n<p data-en=\"Existing confirmed reservations remain unchanged.\" data-es=\"Las reservaciones ya confirmadas permanecen sin cambios.\">Existing confirmed reservations remain unchanged.</p>\n<p data-en=\"When reservations reopen, online bookings will be available for up to 12 guests, subject to availability. For larger parties, please call us in advance so we can discuss your visit.\" data-es=\"Al reabrir, aceptaremos reservaciones en línea para grupos de hasta 12 personas, sujetas a disponibilidad. Para grupos más grandes, por favor llámanos con anticipación para conversar sobre tu visita.\">When reservations reopen, online bookings will be available for up to 12 guests, subject to availability. For larger parties, please call us in advance so we can discuss your visit.</p>\n</section>\n\n</main><footer>Purpose PV · Roma 193 · Versalles · Puerto Vallarta</footer>\n<script>\nfunction showView(){}\nfunction setLang(lang){\n document.documentElement.lang=lang;\n document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.getAttribute('data-'+lang));\n document.getElementById('guestTab').textContent=lang==='es'?'Reservaciones':'Reservations';\n document.getElementById('enBtn').classList.toggle('active',lang==='en');\n document.getElementById('esBtn').classList.toggle('active',lang==='es');\n}\nwindow.addEventListener('message',event=>{if(!['https://purposepv.com','https://www.purposepv.com'].includes(event.origin))return;const data=event.data;if(data&&data.type==='purpose-set-language'&&['en','es'].includes(data.lang))setLang(data.lang)});\nsetLang('en');\n</script>\n</body></html>", {headers:{"content-type":"text/html; charset=utf-8","cache-control":"no-store","x-content-type-options":"nosniff"}});
   if(req.method==="GET" && (url.pathname==="/" || url.pathname==="/index.html") && env.ASSETS)
     return env.ASSETS.fetch(new Request(new URL("/index.html",req.url),req));
   if(!env.DB) return json({error:"D1 binding DB is not configured."},503);
@@ -364,11 +351,9 @@ export default {
     const duration=seatingDuration(party,time),end=addMinutes(date,time,duration);
     if(end.date!==date||end.time>"22:00")
       return json({error:"Choose an available arrival time."},400);
-    const all=await assignedBookings(env.DB,date,end.date);
-    const tables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1 ORDER BY id").all();
-    const tableIds=body.manual_seating===true?[]:chooseCombinedTables(tables.results,all,date,time,end.date,end.time,party);
+    const tableIds=[];
+    if(await remainingSeats(env.DB,date,time,end.date,end.time)<party)return json({error:"Not enough seats remain for this seating."},409);
     if(isPrivateEventBlocked(date,time,end.date,end.time))return json({error:"The restaurant is reserved for a private event until 6:30 pm. Please choose the 7:30 pm seating."},409);
-    if(!tableIds)return json({error:"Not enough available seats. If special seating has been arranged, select manual seating."},409);
     const id=crypto.randomUUID(),code=crypto.randomUUID().slice(0,8).toUpperCase();
     try{
       await env.DB.batch([
@@ -380,6 +365,7 @@ export default {
       ]);
     }catch(e){
       const detail=String(e?.message||e||"");
+      if(detail.includes("SEATING_CAPACITY"))return json({error:"Not enough seats remain for this seating."},409);
       if(detail.includes("RESERVATION_BLOCKED"))return json({error:"Reservations are blocked during this period."},409);
       if(detail.includes("TABLE_TIME_CONFLICT"))return json({error:"That table was just booked. Please choose another time."},409);
       if(detail.includes("THALI_SEATING_TIME"))return json({error:thaliCutoffMessage("en",date)},409);
@@ -424,11 +410,9 @@ export default {
     if(weekday===1)return json({error:"Purpose is closed on Mondays."},400);
     if(isThaliArrivalRestricted(date,time,thali))return json({code:"THALI_CUTOFF",error:thaliCutoffMessage("en",date)},409);
     const duration=seatingDuration(party,time),end=addMinutes(date,time,duration);
-    const all=await assignedBookings(env.DB,date,end.date);
-    const tables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1 ORDER BY id").all();
-    const tableIds=body.manual_seating===true?[]:chooseCombinedTables(tables.results,all,date,time,end.date,end.time,party);
+    const tableIds=[];
+    if(await remainingSeats(env.DB,date,time,end.date,end.time)<party)return json({error:"Not enough seats remain for this seating."},409);
     if(isPrivateEventBlocked(date,time,end.date,end.time))return json({error:"The restaurant is reserved for a private event until 6:30 pm. Please choose the 7:30 pm seating."},409);
-    if(!tableIds)return json({error:"Not enough available seats. If special seating has been arranged, select manual seating."},409);
     const id=crypto.randomUUID(),code=crypto.randomUUID().slice(0,8).toUpperCase();
     try{
       await env.DB.batch([
@@ -440,6 +424,7 @@ export default {
       ]);    }catch(e){
       console.error("Walk-in save failed:",e);
       const detail=String(e?.message||e||"Unknown database error");
+      if(detail.includes("SEATING_CAPACITY"))return json({error:"Not enough seats remain for this seating."},409);
       let conflicts=[];
       if(detail.includes("TABLE_TIME_CONFLICT")&&tableIds.length){
         const marks=tableIds.map(()=>"?").join(",");
@@ -490,18 +475,16 @@ export default {
   if(url.pathname==="/api/availability" && req.method==="GET"){
     const date=url.searchParams.get("date"),party=Number(url.searchParams.get("party_size"));
     const thaliCount=Number(url.searchParams.get("thali_count")||0);
-    if(Number.isInteger(party)&&party>ONLINE_MAX_PARTY)return json({code:"LARGE_PARTY_CONTACT",error:largePartyMessage()},400);
+    if(Number.isInteger(party)&&party>ONLINE_MAX_PARTY)return json({code:"LARGE_PARTY_CONTACT",error:largePartyMessage(url.searchParams.get("language"))},400);
     if(!Number.isInteger(thaliCount)||thaliCount<0||thaliCount>party)
       return json({error:"thali_count must be between 0 and party_size."},400);
     const bookingNow=pvDateTime();
     if(date===bookingNow.date) return json({code:"SAME_DAY_CONTACT",error:"Same-day reservations are not available. Please reserve in advance online."},400);
     if(isNextDayCutoff(date,bookingNow.date,bookingNow.time)) return json({code:"NEXT_DAY_CUTOFF",error:nextDayCutoffMessage(url.searchParams.get("language"))},400);
     if(!validDate(date)||!isGuestBookingDateAllowed(date,bookingNow.date,bookingNow.time)||!validPartySize(party,ONLINE_MAX_PARTY))
-      return json({error:"Choose a date from tomorrow through the next 28 days and a party size from 1 to 6."},400);
+      return json({error:"Choose a date from tomorrow through the next 28 days and a party size from 1 to 12."},400);
     const weekday=new Date(date+"T12:00:00Z").getUTCDay();
     if(weekday===1) return json({date,party_size:party,available_times:[],message:"Closed Mondays."});
-    const tables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1 ORDER BY id").all();
-    const all=await assignedBookings(env.DB,date,date);
     const times=ARRIVAL_TIMES;
     const now=pvDateTime();
     const available_times=[];
@@ -512,13 +495,13 @@ export default {
       if(end.date!==date || end.time>"22:00") continue;
       if(isPrivateEventBlocked(date,t,end.date,end.time)) continue;
       if(await env.DB.prepare("SELECT 1 FROM reservation_blocks WHERE reservation_date=? AND start_time<? AND end_time>? LIMIT 1").bind(date,end.time,t).first())continue;
-      if(!chooseCombinedTables(tables.results,all,date,t,end.date,end.time,party)) continue;
+      if(await remainingSeats(env.DB,date,t,end.date,end.time)<party) continue;
       available_times.push(t);
     }
     return json({date,party_size:party,thali_count:thaliCount,available_times,
       thali_seating_limit:null,thali_seatings:thaliSeatings(date),thali_remaining:{},kitchen_last_order:"21:30",
     thali_service_end:date===THALI_CUTOFF_DATE?THALI_CUTOFF_TIME:null,
-      note:"Two seatings: 5:00 pm and 7:30 pm, 120 minutes each. Last kitchen order is at 9:30 pm."});
+      note:"Two seatings: 5:00 pm and 7:30 pm, 32 seats each, 120 minutes each. Last kitchen order is at 9:30 pm."});
   }
   if(url.pathname==="/api/reservations" && req.method==="POST"){
     let body;try{body=await req.json();}catch{return json({error:"Invalid JSON."},400);}
@@ -531,7 +514,7 @@ export default {
     if(!guest_name?.trim()||guest_name.trim().length>100||!phone?.trim()||phone.trim().length>40||!email?.trim()||email.trim().length>254||!/^\S+@\S+\.\S+$/.test(email.trim())||!validPartySize(party,ONLINE_MAX_PARTY)||
        !Number.isInteger(thaliCount)||thaliCount<0||thaliCount>party||
        !validDate(reservation_date)||!isGuestBookingDateAllowed(reservation_date,bookingNow.date,bookingNow.time)||!validTime(start_time)||isPastArrival(reservation_date,start_time)||!validBirthday(birthday)||!["en","es"].includes(language)||String(special_requests||"").length>1000)
-      return json({error:"Please provide valid guest details and choose a date within the next 4 weeks, a valid time and a party size (1–6)."},400);
+      return json({error:"Please provide valid guest details and choose a date within the next 4 weeks, a valid time and a party size (1–12)."},400);
     if(isThaliArrivalRestricted(reservation_date,start_time,thaliCount)) return json({code:"THALI_CUTOFF",error:thaliCutoffMessage(language,reservation_date)},409);
     const normalizedPhone=phone.replace(/[^0-9]/g,"");
     const duplicate=await env.DB.prepare(`SELECT 1 AS found FROM reservations WHERE reservation_date=? AND start_time=? AND status IN ('requested','confirmed','seated') AND (lower(trim(email))=lower(trim(?)) OR (length(?)>=7 AND replace(replace(replace(replace(replace(replace(phone,' ',''),'-',''),'(',''),')',''),'+',''),'.','')=?)) LIMIT 1`).bind(reservation_date,start_time,email,normalizedPhone,normalizedPhone).first();
@@ -544,10 +527,8 @@ export default {
     if(isPrivateEventBlocked(reservation_date,start_time,end.date,end.time)) return json({error:"The restaurant is reserved for a private event until 6:30 pm. Please choose the 7:30 pm seating."},409);
     if(end.date!==reservation_date||end.time>"22:00")
       return json({error:"Choose an available arrival time."},400);
-    const tables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1 ORDER BY id").all();
-    const all=await assignedBookings(env.DB,reservation_date,end.date);
-    const tableIds=chooseCombinedTables(tables.results,all,reservation_date,start_time,end.date,end.time,party);
-    if(!tableIds) return json({error:"No table combination is available at that time. Please choose another time."},409);
+    if(await remainingSeats(env.DB,reservation_date,start_time,end.date,end.time)<party) return json({error:"Not enough seats remain for this seating. Please choose another time."},409);
+    const tableIds=[];
     const id=crypto.randomUUID(),code=crypto.randomUUID().slice(0,8).toUpperCase();
     try{
       await env.DB.batch([
@@ -558,6 +539,7 @@ export default {
         ...tableIds.map(tableId=>env.DB.prepare("INSERT INTO reservation_tables (reservation_id,table_id) VALUES (?,?)").bind(id,tableId))
       ]);
     }catch(e){
+      if(String(e).includes("SEATING_CAPACITY"))return json({error:"Not enough seats remain for this seating."},409);
       if(String(e).includes("RESERVATION_BLOCKED"))return json({error:"Reservations are blocked during this period."},409);
       if(String(e).includes("MANUAL_SEATING_CONFLICT")) return json({error:"This time is no longer available. Please choose another time."},409);
       if(String(e).includes("TABLE_TIME_CONFLICT")) return json({error:"That table was just booked. Please choose another time."},409);
@@ -624,13 +606,9 @@ export default {
 
       const duration=time===current.start_time?current.duration_minutes:seatingDuration(party,time),end=addMinutes(date,time,duration);
       if(end.date!==date||end.time>"22:00"||isPrivateEventBlocked(date,time,end.date,end.time))return json({error:"Choose an available arrival time."},409);
-      const tables=await env.DB.prepare("SELECT id,capacity FROM dining_tables WHERE is_active=1 ORDER BY id").all();
-      const occupied=await env.DB.prepare(`SELECT rt.table_id,r.reservation_date,r.start_time,r.end_date,r.end_time,r.status FROM reservations r JOIN reservation_tables rt ON rt.reservation_id=r.id WHERE r.id<>? AND r.status IN ('requested','confirmed','seated') AND r.reservation_date<=? AND r.end_date>=?`).bind(id,end.date,date).all();
-      const chosen=body.manual_seating===true?[]:chooseCombinedTables(tables.results,occupied.results,date,time,end.date,end.time,party);
-      if(!chosen)return json({error:"No table available at the new time."},409);
+      // New and changed bookings remain unassigned; staff can arrange seating at service.
       statements.push(env.DB.prepare("DELETE FROM reservation_tables WHERE reservation_id=?").bind(id));
       statements.push(env.DB.prepare("UPDATE reservations SET start_time=?,duration_minutes=?,end_date=?,end_time=?,party_size=?,thali_count=?,updated_at=CURRENT_TIMESTAMP WHERE id=?").bind(time,duration,end.date,end.time,party,thali,id));
-      for(const tableId of chosen)statements.push(env.DB.prepare("INSERT INTO reservation_tables (reservation_id,table_id) VALUES (?,?)").bind(id,tableId));
     }else if(body.manual_seating===true){
       statements.push(env.DB.prepare("DELETE FROM reservation_tables WHERE reservation_id=?").bind(id));
     }else if(body.table_ids!==undefined){
@@ -648,6 +626,7 @@ export default {
     try{
       if(statements.length) await env.DB.batch(statements);
     }catch(e){
+      if(String(e).includes("SEATING_CAPACITY"))return json({error:"Not enough seats remain for this seating."},409);
       if(String(e).includes("RESERVATION_BLOCKED"))return json({error:"Reservations are blocked during this period."},409);
       if(String(e).includes("TABLE_TIME_CONFLICT")) return json({error:"That table is already assigned to an overlapping reservation."},409);
       if(String(e).includes("THALI_SEATING_TIME")) return json({error:"Select an allowed Thali seating."},409);

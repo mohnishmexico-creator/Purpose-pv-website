@@ -26,9 +26,10 @@ export function isGuestBookingDateAllowed(date,today,time="00:00"){
   return date>today && !isBeyondBookingWindow(date,today,28) && !isNextDayCutoff(date,today,time);
 }
 
-export const ONLINE_MAX_PARTY=6;
+export const ONLINE_MAX_PARTY=12;
+export const SEATING_CAPACITY=32;
 export const STAFF_MAX_PARTY=36;
 export function validPartySize(party,max){return Number.isInteger(party)&&party>=1&&party<=max;}
 export function largePartyMessage(language="en"){
-  return language==="es"?"La atención telefónica está reservada exclusivamente para grupos de 7 personas o más. Por favor, llámanos con anticipación al +52 322 109 0525.":"Telephone inquiries are reserved exclusively for parties of 7 or more. Please call in advance at +52 322 109 0525.";
+  return language==="es"?"Para grupos de más de 12 personas, por favor llámanos con anticipación para conversar sobre tu visita. +52 322 109 0525.":"For parties of more than 12 guests, please call us in advance so we can discuss your visit. +52 322 109 0525.";
 }
