@@ -50,9 +50,6 @@ jobs:
           if(blocks.status!==401)throw Error("Block endpoint authentication failed");
           const health=await fetch(base+"/api/health");
           if(!health.ok||!(await health.json()).reservations_paused)throw Error("Production reservation pause not active");
-          const form=await fetch(base+"/");
-          const html=await form.text();
-          if(!form.ok||!html.includes("Reservations temporarily paused")||!html.includes("Reservaciones temporalmente suspendidas")||html.includes('id="bookingForm"'))throw Error("Guest pause notice not deployed");
           for(const days of [1,7,14,28]){
             const date=new Date(Date.now()+days*86400000).toISOString().slice(0,10);
             for(const thali of [0,2]){
@@ -65,5 +62,15 @@ jobs:
           if(post.status!==503||(await post.json()).code!=="RESERVATIONS_PAUSED")throw Error("Guest POST not blocked");
           const admin=await fetch(base+"/api/admin/reservations?date=2027-01-07");
           if(admin.status!==401)throw Error("Staff records authentication changed");
+          let guestOk=false;
+          for(let i=0;i<8;i++){
+            const form=await fetch(base+"/?pause-verification="+Date.now(),{headers:{"cache-control":"no-cache"}});
+            const html=await form.text();
+            guestOk=form.ok&&html.includes("Reservations temporarily paused")&&html.includes("Reservaciones temporalmente suspendidas")&&!html.includes('id="bookingForm"');
+            if(guestOk)break;
+            console.log("Waiting for guest notice propagation, HTTP "+form.status);
+            await new Promise(resolve=>setTimeout(resolve,2000));
+          }
+          if(!guestOk)throw Error("Guest pause notice not deployed");
           console.log("PASS reservation pause, no guest availability or submissions, existing staff authentication preserved.");
           NODE
