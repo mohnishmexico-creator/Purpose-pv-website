@@ -52,6 +52,7 @@ jobs:
       - name: Dry-run production website deployment
         uses: cloudflare/wrangler-action@v3
         with:
+          wranglerVersion: "4.177.0"
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: "2541ff27a2bb36f951d9b3c6fbc0045a"
           command: deploy --dry-run
@@ -59,6 +60,7 @@ jobs:
       - name: Deploy production website
         uses: cloudflare/wrangler-action@v3
         with:
+          wranglerVersion: "4.177.0"
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: "2541ff27a2bb36f951d9b3c6fbc0045a"
           command: deploy
