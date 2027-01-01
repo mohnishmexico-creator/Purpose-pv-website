@@ -312,7 +312,7 @@ export default {
   if(url.pathname==="/api/admin/session"&&req.method==="GET")
     return json({authenticated:await isAdmin(req,env)});
   if(url.pathname==="/api/health" && req.method==="GET")
-    return json({ok:true,service:"purpose-reservations",mode:env.DEPLOYMENT_MODE||"private-prototype"});
+    return json({ok:true,service:"purpose-reservations",mode:env.DEPLOYMENT_MODE||"private-prototype",reservations_paused:env.RESERVATIONS_PAUSED==="true"});
   if(url.pathname==="/api/admin/reservations" && req.method==="GET"){
     if(!await isAdmin(req,env)) return json({error:"Unauthorized"},401);
     const date=url.searchParams.get("date");
@@ -342,6 +342,7 @@ export default {
   if(url.pathname==="/api/admin/reservations"&&req.method==="POST"){
     if(!await isAdmin(req,env))return json({error:"Unauthorized"},401);
     if(!sameOrigin(req))return json({error:"Invalid origin."},403);
+    if(env.RESERVATIONS_PAUSED==="true")return json({code:"RESERVATIONS_PAUSED",error:"New reservations are temporarily paused."},503);
     let body;try{body=await req.json()}catch{return json({error:"Invalid JSON."},400)}
     const guest_name=String(body.guest_name||"").trim(),phone=String(body.phone||"").trim();
     const email=String(body.email||"").trim(),party=Number(body.party_size);
@@ -487,6 +488,12 @@ export default {
       return json({ok:true});
     }
     return json({error:"Method not allowed"},405);
+  }
+  // Temporary production reservation pause; existing reservations remain untouched.
+  if(env.RESERVATIONS_PAUSED==="true" &&
+     ((url.pathname==="/api/availability" && req.method==="GET") ||
+      (url.pathname==="/api/reservations" && req.method==="POST"))){
+    return json({code:"RESERVATIONS_PAUSED",error:"Reservations are temporarily paused. Thank you for your understanding.",available_times:[]},503);
   }
   if(url.pathname==="/api/availability" && req.method==="GET"){
     const date=url.searchParams.get("date"),party=Number(url.searchParams.get("party_size"));

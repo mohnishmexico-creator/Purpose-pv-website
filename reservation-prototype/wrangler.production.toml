@@ -17,3 +17,4 @@ binding = "ASSETS"
 [vars]
 DEPLOYMENT_MODE = "production"
 SUPPRESS_EMAILS = "false"
+RESERVATIONS_PAUSED = "true"

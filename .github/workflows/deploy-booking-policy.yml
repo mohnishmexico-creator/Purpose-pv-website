@@ -48,34 +48,22 @@ jobs:
           if(!staff.ok||!(await staff.text()).includes("Reservation blocks"))throw Error("Staff controls not deployed");
           const blocks=await fetch(base+"/api/admin/blocks");
           if(blocks.status!==401)throw Error("Block endpoint authentication failed");
-          const today=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Mexico_City",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+          const health=await fetch(base+"/api/health");
+          if(!health.ok||!(await health.json()).reservations_paused)throw Error("Production reservation pause not active");
           const form=await fetch(base+"/");
           const html=await form.text();
-          if(!form.ok||!html.includes('value="21:15"')||!html.includes("Same-day reservations are not available.")||!html.includes("No aceptamos reservaciones para el mismo día."))throw Error("Guest policy not deployed");
-          const todayResponse=await fetch(base+"/api/availability?date="+today+"&party_size=2");
-          if(todayResponse.status!==400||(await todayResponse.json()).code!=="SAME_DAY_CONTACT")throw Error("Same-day availability not blocked");
-          const post=await fetch(base+"/api/reservations",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({reservation_date:today})});
-          if(post.status!==400||(await post.json()).code!=="SAME_DAY_CONTACT")throw Error("Same-day POST not blocked");
-          if(!html.includes("Next-day reservations must be made before 2:00 pm")||!html.includes("Las reservaciones para el día siguiente deben realizarse antes de las 2:00 pm"))throw Error("Next-day cutoff notice not deployed");
-          const localTime=new Intl.DateTimeFormat("en-GB",{timeZone:"America/Mexico_City",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(new Date());
-          const tomorrow=new Date(Date.parse(today+"T12:00:00Z")+86400000).toISOString().slice(0,10);
-          const tomorrowResponse=await fetch(base+"/api/availability?date="+tomorrow+"&party_size=2");
-          if(localTime>="14:00"){
-            if(tomorrowResponse.status!==400||(await tomorrowResponse.json()).code!=="NEXT_DAY_CUTOFF")throw Error("Next-day availability cutoff not enforced");
-            const nextPost=await fetch(base+"/api/reservations",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({reservation_date:tomorrow})});
-            if(nextPost.status!==400||(await nextPost.json()).code!=="NEXT_DAY_CUTOFF")throw Error("Next-day POST cutoff not enforced");
-          }else if(!tomorrowResponse.ok)throw Error("Next-day availability unexpectedly blocked");
-          const date=new Date(Date.now()+7*86400000).toISOString().slice(0,10);
-          const a=await fetch(base+"/api/availability?date="+date+"&party_size=2");
-          if(!a.ok||!Array.isArray((await a.json()).available_times))throw Error("Future availability failed");
-          if(today>="2026-12-03"&&today<"2026-12-31"){
-            const date="2026-12-31";
-            for(const thali of [0,1,2]){
+          if(!form.ok||!html.includes("Reservations temporarily paused")||!html.includes("Reservaciones temporalmente suspendidas")||html.includes('id="bookingForm"'))throw Error("Guest pause notice not deployed");
+          for(const days of [1,7,14,28]){
+            const date=new Date(Date.now()+days*86400000).toISOString().slice(0,10);
+            for(const thali of [0,2]){
               const r=await fetch(base+"/api/availability?date="+date+"&party_size=2&thali_count="+thali);
               const d=await r.json();
-              if(!r.ok||d.thali_seating_limit!==12||d.thali_service_end!=="19:00"||!Array.isArray(d.available_times))throw Error("Dec 31 availability not deployed");
-              if(thali>0&&(d.available_times.some(t=>t!=="17:00")||Object.keys(d.thali_remaining||{}).some(t=>t!=="17:00")))throw Error("Late Thali availability is not blocked");
-              console.log("PASS Dec 31 availability, Thali guests="+thali+", available times="+d.available_times.join(","));
+              if(r.status!==503||d.code!=="RESERVATIONS_PAUSED"||d.available_times.length!==0)throw Error("Availability not paused");
             }
           }
+          const post=await fetch(base+"/api/reservations",{method:"POST",headers:{"content-type":"application/json"},body:"{}"});
+          if(post.status!==503||(await post.json()).code!=="RESERVATIONS_PAUSED")throw Error("Guest POST not blocked");
+          const admin=await fetch(base+"/api/admin/reservations?date=2027-01-07");
+          if(admin.status!==401)throw Error("Staff records authentication changed");
+          console.log("PASS reservation pause, no guest availability or submissions, existing staff authentication preserved.");
           NODE
