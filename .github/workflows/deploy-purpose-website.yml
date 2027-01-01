@@ -17,6 +17,7 @@ on:
       - "robots.txt"
       - "sitemap.xml"
       - "wrangler.toml"
+      - "maintenance-worker.mjs"
 
 permissions:
   contents: read
@@ -62,10 +63,23 @@ jobs:
           accountId: "2541ff27a2bb36f951d9b3c6fbc0045a"
           command: deploy
 
-      - name: Verify production reservation page and static site
+      - name: Verify production website mode
         run: |
+          export PURPOSE_MAINTENANCE="$(sed -n 's/^MAINTENANCE_MODE = "\([^"]*\)"/\1/p' wrangler.toml)"
           node --input-type=module <<'NODE'
           const base = "https://purposepv.com";
+          if (process.env.PURPOSE_MAINTENANCE === "on") {
+            for (const path of ["/","/es/","/menu","/menu-es","/menu-vegan","/drinks","/reservations.html","/PurposePV_Menu.pdf","/stories/thali-thursday/","/sitemap.xml"]) {
+              const response = await fetch(base + path + "?deploy-check=" + Date.now(), {redirect:"manual"});
+              const body = await response.text();
+              if (response.status !== 503 || response.headers.get("x-purpose-maintenance") !== "active" || !body.includes("preparing our next chapter")) {
+                throw new Error("Public route not in maintenance mode: " + path + " status " + response.status);
+              }
+            }
+            console.log("PASS public maintenance mode, including old menu and PDF routes");
+            process.exit(0);
+          }
+
           const reservation = await fetch(base + "/reservations.html?deploy-check=" + Date.now());
           const html = await reservation.text();
           if (!reservation.ok || !html.includes("purpose-reservations-test.mohnishmexico.workers.dev") || html.includes("tableagent.com") || html.includes("purpose-reservations-staging")) {

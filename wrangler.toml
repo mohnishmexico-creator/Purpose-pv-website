@@ -3,5 +3,12 @@ compatibility_date = "2026-09-03"
 preview_urls = true
 previews = { }
 
+main = "maintenance-worker.mjs"
+
+[vars]
+MAINTENANCE_MODE = "on"
+
 [assets]
 directory = "./"
+binding = "ASSETS"
+run_worker_first = true

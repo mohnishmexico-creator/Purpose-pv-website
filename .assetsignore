@@ -6,3 +6,4 @@ node_modules/
 reservation-prototype/
 .git/
 .wrangler/
+maintenance-worker.mjs
