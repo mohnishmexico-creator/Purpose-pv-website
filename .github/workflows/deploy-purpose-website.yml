@@ -70,9 +70,14 @@ jobs:
           node --input-type=module <<'NODE'
           const base = "https://purposepv.com";
           for (const [path, lang] of [["/","en"],["/es/","es"],["/hi/","hi"],["/fr/","fr"]]) {
-            const response = await fetch(base + path + "?deploy-check=" + Date.now(), {redirect:"manual"});
-            const body = await response.text();
-            for (const marker of ['<html lang="' + lang + '"', 'id="team"', "Mohnish Malhotra", "Carlos Flores", "María Piña", "Alejandro", "Antonio", "Nestor", "Angela", "César", "Pinche Luis", "8,800", "mailto:info@purposepv.com"]) {
+            let response, body;
+            for (let attempt = 0; attempt < 12; attempt++) {
+              response = await fetch(base + path + "?deploy-check=" + Date.now(), {redirect:"manual"});
+              body = await response.text();
+              if (response.ok && body.includes('id="team"')) break;
+              await new Promise(resolve => setTimeout(resolve, 5000));
+            }
+            for (const marker of ['<html lang="' + lang + '"', 'id="team"', "Mohnish Malhotra", "Carlos Flores", "María Piña", "Alejandro", "Antonio", "Nestor", "Angela", "César", "Pinche Luis", lang === "fr" ? "8 800" : "8,800", "mailto:info@purposepv.com"]) {
               if (!response.ok || !body.includes(marker)) throw new Error("Public page check failed: " + path + " (" + marker + "), status " + response.status);
             }
           }
