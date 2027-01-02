@@ -65,37 +65,22 @@ jobs:
           accountId: "2541ff27a2bb36f951d9b3c6fbc0045a"
           command: deploy
 
-      - name: Verify production website mode
+      - name: Verify production multilingual dining website
         run: |
-          export PURPOSE_MAINTENANCE="$(sed -n 's/^MAINTENANCE_MODE = "\([^"]*\)"/\1/p' wrangler.toml)"
           node --input-type=module <<'NODE'
           const base = "https://purposepv.com";
-          if (process.env.PURPOSE_MAINTENANCE === "on") {
-            for (const path of ["/","/es/","/menu","/menu-es","/menu-vegan","/drinks","/reservations.html","/PurposePV_Menu.pdf","/stories/thali-thursday/","/sitemap.xml"]) {
-              const response = await fetch(base + path + "?deploy-check=" + Date.now(), {redirect:"manual"});
-              const body = await response.text();
-              if (response.status !== 503 || response.headers.get("x-purpose-maintenance") !== "active" || !body.includes("preparing our next chapter")) {
-                throw new Error("Public route not in maintenance mode: " + path + " status " + response.status);
-              }
+          for (const [path, lang] of [["/","en"],["/es/","es"],["/hi/","hi"],["/fr/","fr"]]) {
+            const response = await fetch(base + path + "?deploy-check=" + Date.now(), {redirect:"manual"});
+            const body = await response.text();
+            for (const marker of ['<html lang="' + lang + '"', 'id="team"', "Mohnish Malhotra", "Carlos Flores", "María Piña", "Alejandro", "Antonio", "Nestor", "Angela", "César", "Pinche Luis", "8,800", "mailto:info@purposepv.com"]) {
+              if (!response.ok || !body.includes(marker)) throw new Error("Public page check failed: " + path + " (" + marker + "), status " + response.status);
             }
-            console.log("PASS public maintenance mode, including old menu and PDF routes");
-            process.exit(0);
           }
-
-          const reservation = await fetch(base + "/reservations.html?deploy-check=" + Date.now());
-          const html = await reservation.text();
-          if (!reservation.ok || !html.includes("purpose-reservations-test.mohnishmexico.workers.dev") || html.includes("tableagent.com") || html.includes("purpose-reservations-staging")) {
-            throw new Error("Live reservations page did not switch to the production booking Worker");
-          }
-          const home = await fetch(base + "/");
-          const homeHtml = await home.text();
-          if (!home.ok || !homeHtml.includes("/reservations.html")) throw new Error("Live homepage reservation links are not available");
-          const spanish = await fetch(base + "/es/");
-          const esHtml = await spanish.text();
-          if (!spanish.ok || !esHtml.includes("/reservations.html")) throw new Error("Live Spanish homepage reservation links are not available");
-          for (const [path, heading] of [["/rooms-of-requirements/", "Know more about our Rooms of Requirements"], ["/es/salas-de-los-menesteres/", "Conoce más sobre nuestras Salas de los Menesteres"]]) {
-            const page = await fetch(base + path + "?deploy-check=" + Date.now());
-            if (!page.ok || !(await page.text()).includes(heading)) throw new Error("Rooms of Requirements page unavailable: " + path);
-          }
-          console.log("PASS live English and Spanish website pages and Rooms of Requirements");
+          const menu = await fetch(base + "/menu", {redirect:"manual"});
+          if (menu.status !== 301 || menu.headers.get("location") !== "/#menu") throw new Error("Menu redirect failed");
+          const retired = await fetch(base + "/drinks", {redirect:"manual"});
+          if (retired.status !== 410) throw new Error("Retired page should return 410");
+          const sitemap = await fetch(base + "/sitemap.xml");
+          if (!sitemap.ok || !(await sitemap.text()).includes("https://purposepv.com/fr/")) throw new Error("Multilingual sitemap failed");
+          console.log("PASS four public language pages, team, price, email, redirects and sitemap");
           NODE
